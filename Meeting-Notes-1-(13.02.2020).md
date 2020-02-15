@@ -1,51 +1,80 @@
-## Details:
+## 1. Details :
 __Date:__ 13 February 2020
 
 __Location:__ Cmpe Student Lounge
 
 __Time:__ 17:30 - 18:30
 
-Attendees:
- [x] Alaaddin Furkan Varol
- [x] Aleyna Kara
- [ ] Burak Çetin
- [x] Furkan Nane
- [x] Hande Şirikçi
- [x] Hüseyin Seyyid Kaplan
- [x] Mehdi Saffar
- [x] Mehmet Umut Öksüz
- [x] Ömer Faruk Deniz
- [x] Özdeniz Dolu
- [ ] Tuna Çetindamar
+### Attendees :
+
+ 👍  Alaaddin Furkan Varol
+
+ 👍  Aleyna Kara
+
+ 👎  Burak Çetin *(Abroad)*
+
+ 👍  Furkan Nane
+
+ 👍  Hande Şirikçi
+
+ 👍  Hüseyin Seyyid Kaplan
+
+ 👍  Mehdi Saffar
+
+ 👍  Mehmet Umut Öksüz
+
+ 👍  Ömer Faruk Deniz
+
+ 👍  Özdeniz Dolu
+
+ 👎  Tuna Çetindamar *(No contact.)*
  
-## Agenda
-* Getting know each other, introducing
-* Setting the weekly date and meeting place 
-* Deciding on the communication channel
-* Planning the creation process of the README.md document and Wiki page.
-* Deciding the colors and tags of our project.
-* Giving assignments to each member to write their personal documents in the Wiki page.
-* Giving assignments to each member to discover some repositories as they like and explain why they like it.
+## 2. Agenda :
 
-## Discussions
-* 1. * We introduced ourselves.
-* 1. * As weekly meeting date and place, Wednesday 18:00 and CMPE lounge or classes in BM (If it is available).
-* 1. * We decided on Slack to communicate.
-* 1. * We assigned the creation of README.md document to Mehdi Saffar.
-* 1. * We assigned tags arrangement task to Omer Faruk Deniz and Huseyin Seyyid Kaplan.
-* 1. * Furkan Varol and Hande Sirikci will create the Wiki structure. 
-* 1. * Aleyna Kara will create and design the home page.
-* 1. * Furkan Nane and Umut Oksuz will design meeting notes in Git site.
-* 1. * Everyone create their own personal wiki page.
-## Tasks
-* class arrangement-ozdeniz
-* slack - mehdi
-* design of meeting notes- furkan nane, umut oksuz
-* read me- mehdi saffar
-* wiki homepage - aleyna kara
-* lerning git- everyone 
-* wiki structure- furkan varol, hande sirikci
-* own wiki page-everyone
-* design meeting notes- furkan nane, umut oksuz
+**2.1** Getting know each other, introducing ownself.
 
-Burak cetin(abroad), Tuna cetindamar(no contact)
+**2.2** Setting the weekly date and meeting place.
+ 
+**2.3** Deciding on the communication channel.
+
+**2.4** Planning the creation process of the README.md document and Wiki page.
+
+**2.5** Deciding the colors and tags of our project.
+
+**2.6** Giving assignments to each member to write their personal documents in the Wiki page.
+
+**2.7** Giving assignments to each member to discover some repositories as they like and explain why they like it.
+
+**2.8** Research about Github repos.
+
+## 3. Discussions :
+
+**3.1** We introduced ourselves.
+
+**3.2** As weekly meeting date and place, Wednesday 18:00 and CMPE lounge or classes in BM *(If it is available)*.
+
+**3.3** We decided on Slack to communicate.
+
+**3.4** The creation of README.md document is assigned to Mehdi Saffar.
+
+**3.5** Tags arrangement task is assigned to Omer Faruk Deniz and Hüseyin Seyyid Kaplan.
+
+**3.6** The creation of Wiki Structure is assigned to Furkan Varol and Hande Şirikçi. 
+
+**3.7** The creation and design of the home page is assigned to Aleyna Kara.
+
+**3.8** Furkan Nane and Umut Oksuz will prepare pages of all meeting notes in Git site.
+
+**3.9** Everyone create their own personal wiki page.
+
+## 4. Actions :
+
+|Id     | Who       | What           | Deadline  |
+|-------|:---------:|:--------------:|---------:|
+| 1     | **Özdeniz Dolu**       | Class arrangement         | -  |
+| 2     | **Mehdi Saffar**       | Creation of Slack channels  | 17.02.2020 Monday @23.59  |
+| 3     | **Furkan Nane, Mehmet Umut Öksüz**       | The design of meeting notes          | 17.02.2020 Monday @23.59  |
+| 4     | **Aleyna Kara**       | Wiki Home Page           | 17.02.2020 Monday @23.59  |
+| 5     | **Hande Şirikçi , Alaaddin Furkan Varol**      | Wiki Structure           | 17.02.2020 Monday @23.59 |
+| 6     | **Everyone**       | Learning GitHub           | 17.02.2020 Monday @23.59  |
+| 7     | **Everyone**       | Creation of personal Wiki page           | 17.02.2020 Monday @23.59  |
