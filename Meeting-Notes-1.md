@@ -15,9 +15,9 @@
 * 1. * We assigned the creation of README.md document to Mehdi Saffar.
 * 1. * We assigned tags arrangement task to Omer Faruk Deniz and Huseyin Seyyid Kaplan.
 * 1. * Furkan Varol and Hande Sirikci will create the Wiki structure. 
-* 1. * Everyone create their own personal wiki page.
+* 1. * Aleyna Kara will create and design the home page.
 * 1. * Furkan Nane and Umut Oksuz will design meeting notes in Git site.
-
+* 1. * Everyone create their own personal wiki page.
 ## Tasks
 * class arrangement-ozdeniz
 * slack - mehdi
