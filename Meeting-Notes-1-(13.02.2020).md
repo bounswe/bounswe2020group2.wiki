@@ -5,18 +5,18 @@ __Location:__ Cmpe Student Lounge
 
 __Time:__ 17:30 - 18:30
 
-### Attendees:
-[x] Alaaddin Furkan Varol
-[x] Aleyna Kara
-[ ] Burak Çetin
-[x] Furkan Nane
-[x] Hande Şirikçi
-[x] Hüseyin Seyyid Kaplan
-[x] Mehdi Saffar
-[x] Mehmet Umut Öksüz
-[x] Ömer Faruk Deniz
-[x] Özdeniz Dolu
-[ ] Tuna Çetindamar
+Attendees:
+ [x] Alaaddin Furkan Varol
+ [x] Aleyna Kara
+ [ ] Burak Çetin
+ [x] Furkan Nane
+ [x] Hande Şirikçi
+ [x] Hüseyin Seyyid Kaplan
+ [x] Mehdi Saffar
+ [x] Mehmet Umut Öksüz
+ [x] Ömer Faruk Deniz
+ [x] Özdeniz Dolu
+ [ ] Tuna Çetindamar
  
 ## Agenda
 * Getting know each other, introducing
