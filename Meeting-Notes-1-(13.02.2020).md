@@ -1,4 +1,23 @@
-13.02.2020
+## Details:
+__Date:__ 13 February 2020
+
+__Location:__ Cmpe Student Lounge
+
+__Time:__ 17:30 - 18:30
+
+### Attendees:
+[x] Alaaddin Furkan Varol
+[x] Aleyna Kara
+[ ] Burak Çetin
+[x] Furkan Nane
+[x] Hande Şirikçi
+[x] Hüseyin Seyyid Kaplan
+[x] Mehdi Saffar
+[x] Mehmet Umut Öksüz
+[x] Ömer Faruk Deniz
+[x] Özdeniz Dolu
+[ ] Tuna Çetindamar
+ 
 ## Agenda
 * Getting know each other, introducing
 * Setting the weekly date and meeting place 
