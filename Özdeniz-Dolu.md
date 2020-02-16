@@ -1,4 +1,4 @@
-<img alt="Özdeniz Dolu" src="https://github.com/bounswe/bounswe2020group2/blob/master/images/OzdenizDolu.jpg" width="35%" />
+<img alt="Özdeniz Dolu" src="https://github.com/bounswe/bounswe2020group2/blob/master/images/OzdenizDolu.jpg" width="45%" />
 
 # About
 I am a computer engineering and mathematics double major student from Boğaziçi University. I am mainly interested in theoretical computer science but I, like most of my peers in the department, have a general experience in programming and software development.
