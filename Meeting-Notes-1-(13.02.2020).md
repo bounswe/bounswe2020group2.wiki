@@ -70,7 +70,7 @@ __Time:__ 17:30 - 18:30
 
 |Id     | Who       | Task          | Deadline  |
 |-------|:---------:|:--------------:|---------:|
-| 1     | **Özdeniz Dolu**       | Class arrangement         | -  |
+| 1     | **Özdeniz Dolu**       | Class arrangement         | 17.02.2020 Tuesday @23.59  |
 | 2     | **Mehdi Saffar**       | Creation of Slack channels  | 17.02.2020 Monday @23.59  |
 | 3     | **Furkan Nane, Mehmet Umut Öksüz**       | The design of meeting notes          | 17.02.2020 Monday @23.59  |
 | 4     | **Aleyna Kara**       | Wiki Home Page           | 17.02.2020 Monday @23.59  |
