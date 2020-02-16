@@ -23,7 +23,7 @@ It's me Aleyna. I am currently a Computer Engineering student and also double ma
 
 ## Contact
 
-* [Email](aleynakara98@gmail.com "Email")
+* [Email](<aleynakara98@gmail.com "Email">)
 * [GitHub](https://github.com/karalleyna "GitHub")
 * [LinkedIn](https://www.linkedin.com/in/aleyna-kara-74ab8a17a/ "LinkedIn")
 
