@@ -56,7 +56,7 @@ __Time:__ 17:30 - 18:30
 
 **3.4** The creation of README.md document is assigned to Mehdi Saffar.
 
-**3.5** Tags arrangement task is assigned to Omer Faruk Deniz and Hüseyin Seyyid Kaplan.
+**3.5** The creation of labels is assigned to Ömer Faruk Deniz and Hüseyin Seyyid Kaplan.
 
 **3.6** The creation of Wiki Structure is assigned to Furkan Varol and Hande Şirikçi. 
 
@@ -73,7 +73,8 @@ __Time:__ 17:30 - 18:30
 | 1     | **Özdeniz Dolu**       | Class arrangement         | 17.02.2020 Tuesday @23.59  |
 | 2     | **Mehdi Saffar**       | Creation of Slack channels  | 17.02.2020 Monday @23.59  |
 | 3     | **Furkan Nane, Mehmet Umut Öksüz**       | The design of meeting notes          | 17.02.2020 Monday @23.59  |
-| 4     | **Aleyna Kara**       | Wiki Home Page           | 17.02.2020 Monday @23.59  |
-| 5     | **Hande Şirikçi , Alaaddin Furkan Varol**      | Wiki Structure           | 17.02.2020 Monday @23.59 |
-| 6     | **Everyone**       | Learning GitHub           | 17.02.2020 Monday @23.59  |
-| 7     | **Everyone**       | Creation of personal Wiki page           | 17.02.2020 Monday @23.59  |
+| 4     | **Ömer Faruk Deniz, Hüseyin Seyyid Kaplan**       | The creation of labels          | 17.02.2020 Monday @23.59  |
+| 5     | **Aleyna Kara**       | Wiki Home Page           | 17.02.2020 Monday @23.59  |
+| 6     | **Hande Şirikçi , Alaaddin Furkan Varol**      | Wiki Structure           | 17.02.2020 Monday @23.59 |
+| 7     | **Everyone**       | Learning GitHub           | 17.02.2020 Monday @23.59  |
+| 8     | **Everyone**       | Creation of personal Wiki page           | 17.02.2020 Monday @23.59  |
