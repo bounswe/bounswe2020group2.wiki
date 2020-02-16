@@ -10,7 +10,7 @@ __Time:__ 17:30 - 18:30
 
 - [x] Aleyna Kara
 
-- [ ] Burak Çetin *(Abroad)*
+- [ ] Burak Çetin *(Abroad.)*
 
 - [x] Furkan Nane
 
