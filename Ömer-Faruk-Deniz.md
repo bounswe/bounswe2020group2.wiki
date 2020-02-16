@@ -11,8 +11,8 @@ Hey, I'm Ömer. I am a junior Computer Engineering Student at Boğaziçi Univers
 * Machine Learning and Data Science frameworks such as scikit-learn, tensorflow, keras, numpy and pandas
 * Python
 * Java
-* C++
 * Scala
+* C,C++
 
 ## **Contact**
 * [Email](mailto:omerfaruk:deniz@gmail.com)
