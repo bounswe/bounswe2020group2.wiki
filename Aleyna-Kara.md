@@ -1,5 +1,4 @@
-# Aleyna Kara
-
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/AleynaKara.JPG)
 
 Hi,
 
