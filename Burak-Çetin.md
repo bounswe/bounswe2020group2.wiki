@@ -8,7 +8,7 @@ I am a Computer Engineering student and also double major student at Department 
 
 * Games
 * French
-* French Fries
+* French Fries 🍟
 
 ## Tools & Technologies 
 
