@@ -2,7 +2,7 @@
 
 Hi,
 
-It's me Aleyna. I am currently a Computer Engineering student and also double major student at Department of Mathematics at Bogazici University.
+It's me, Aleyna. I am currently a Computer Engineering student and also double major student at Department of Mathematics at Bogazici University.
 
 ## Interests
 
