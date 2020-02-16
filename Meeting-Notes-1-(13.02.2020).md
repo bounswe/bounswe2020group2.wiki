@@ -6,28 +6,27 @@ __Location:__ Cmpe Student Lounge
 __Time:__ 17:30 - 18:30
 
 ### Attendees :
+- [x] Alaaddin Furkan Varol
 
- 👍  Alaaddin Furkan Varol
+- [x] Aleyna Kara
 
- 👍  Aleyna Kara
+- [ ] Burak Çetin *(Abroad)*
 
- 👎  Burak Çetin *(Abroad)*
+- [x] Furkan Nane
 
- 👍  Furkan Nane
+- [x] Hande Şirikçi
 
- 👍  Hande Şirikçi
+- [x] Hüseyin Seyyid Kaplan
 
- 👍  Hüseyin Seyyid Kaplan
+- [x] Mehdi Saffar
 
- 👍  Mehdi Saffar
+- [x] Mehmet Umut Öksüz
 
- 👍  Mehmet Umut Öksüz
+- [x] Ömer Faruk Deniz
 
- 👍  Ömer Faruk Deniz
+- [x] Özdeniz Dolu
 
- 👍  Özdeniz Dolu
-
- 👎  Tuna Çetindamar *(No contact.)*
+- [ ] Tuna Çetindamar *(No contact.)*
  
 ## 2. Agenda :
 
@@ -69,7 +68,7 @@ __Time:__ 17:30 - 18:30
 
 ## 4. Actions :
 
-|Id     | Who       | What           | Deadline  |
+|Id     | Who       | Task          | Deadline  |
 |-------|:---------:|:--------------:|---------:|
 | 1     | **Özdeniz Dolu**       | Class arrangement         | -  |
 | 2     | **Mehdi Saffar**       | Creation of Slack channels  | 17.02.2020 Monday @23.59  |
