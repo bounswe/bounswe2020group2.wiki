@@ -1,6 +1,7 @@
 ### Group Members
 * [Furkan Nane](https://github.com/bounswe/bounswe2019group6/wiki/Furkan-Nane)
 * [Aleyna Kara](https://github.com/bounswe/bounswe2020group2/wiki/Aleyna-Kara)
+* [Özdeniz Dolu](https://github.com/bounswe/bounswe2020group2/wiki/%C3%96zdeniz-Dolu)
 
 
 
