@@ -1,4 +1,4 @@
-Hey, I'm Ömer. I am junior Computer Engineering Student at Boğaziçi University, Istanbul. Apart from my studies, I utilize my time for new tastes of historic restaurants in Istanbul and discovering historic places of Great Aegean region nowadays.
+Hey, I'm Ömer. I am a junior Computer Engineering Student at Boğaziçi University, Istanbul. Apart from my studies, I utilize my time for new tastes of historic restaurants in Istanbul and discovering historic places of Great Aegean region nowadays.
 
 ## **Interests**
 * Machine Learning
