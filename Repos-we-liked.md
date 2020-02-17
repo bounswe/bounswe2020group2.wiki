@@ -43,7 +43,7 @@ What I liked about this repository:
 # [How to Secure a Linux Server](https://github.com/imthenachoman/How-To-Secure-A-Linux-Server) - [Furkan Nane]
 This repo is all about security and protection of a given Linux system and one of the benefits and aims of this repo is to give an idea about protection of a system in general. One of the great points of this repo is that it is designed not only for experienced engineers but also for beginners.
 
-### [Glide](https://github.com/bumptech/glide#glide) - [Hande Sirikci](https://github.com/handesirikci)
+# [Glide](https://github.com/bumptech/glide#glide) - [Hande Sirikci](https://github.com/handesirikci)
    Glide is a fast and efficient open source media management and image loading framework for Android that wraps media decoding, memory and disk caching, and resource pooling into a simple and easy to use interface.  
    Seems to be a good example for a GitHub repo, because;
 * Unlike some other open source projects' repos, authors use this repo actively (check out some of the latest PRs and issues)
