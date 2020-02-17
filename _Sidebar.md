@@ -4,6 +4,7 @@
 * [Özdeniz Dolu](https://github.com/bounswe/bounswe2020group2/wiki/%C3%96zdeniz-Dolu)
 * [Burak Çetin](https://github.com/bounswe/bounswe2020group2/wiki/Burak-Çetin)
 * [Ömer Faruk Deniz](https://github.com/bounswe/bounswe2020group2/wiki/%C3%96mer-Faruk-Deniz)
+* [Furkan Varol](https://github.com/bounswe/bounswe2020group2/wiki/Furkan-Varol)
 
 ### Meeting Notes
 
