@@ -39,3 +39,8 @@ What I liked about this repository:
 * Even if you are someone who has no idea what TensorFlow is, you can find your way around the 'README.md' to the references you need.
 * It has a great documentation website.
 * It has guidelines for those who want to contribute to the framework, so it's a welcoming open source project.
+
+# [How to Secure a Linux Server](https://github.com/imthenachoman/How-To-Secure-A-Linux-Server)
+This repo is all about security and protection of a given Linux system and one of the benefits and aims of this repo is to give an idea about protection of a system in general. One of the great points of this repo is that it is designed not only for experienced engineers but also for beginners.
+
+-Furkan Nane
