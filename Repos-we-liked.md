@@ -76,4 +76,24 @@ Kotlin is a great fit for developing Android applications, bringing all of the a
 * **Interoperability:** Kotlin is 100% interoperable with Java, allowing to use all existing Android libraries in a Kotlin application. This includes annotation processing, so databinding and Dagger work too.
 * **Learning Curve:** For a Java developer, getting started with Kotlin is very easy. The automated Java to Kotlin converter included in the Kotlin plugin helps with the first steps. Kotlin Koans offer a guide through the key features of the language with a series of interactive exercises.
 
+# [Flutter](https://github.com/flutter/flutter "Flutter") - [Aleyna Kara](https://github.com/bounswe/bounswe2020group2/wiki/Aleyna-Kara "Aleyna Kara")
+
+Flutter is an open source Software Development Kit (SDK) by **Google**, for creating high-performance, high-fidelity mobile apps for *iOS* and *Android*. The Flutter makes it easy for developers to develop user interfaces that interact smoothly in the app while reducing the amount of code required to synchronize and update the app’s view.
+
+* The first thing come to mind whenever someone talks about Flutter is it's team. The team of Flutter can experiment with new features and improvise them continuously. Thus, this feature enables developers and designers to have complete freedom and boosts their creativity further.
+
+* Flutter is cross-platform framework. Needless to say, CPD saves time, energy and money. With Flutter, you need to write the code once, maintain and can use that for two apps. The need has gone for developing a different code for a different platform. With Flutter, you can try developing for the Fuchsia platform which is a trial OS in process at **Google.**
+
+_**Therefore,**_
+
+* You can be highly productive.
+  * Develop for *iOS* and *Android* from a single codebase.
+  * Do more with less code, even on a single OS, with a modern, expressive language and a declarative approach
+  * Prototype and iterate easily.
+    * Experiment by changing code and reloading as your app runs *(with hot reload)*.
+    * Fix crashes and continue debugging from where the app left off.
+* You can create beautiful, highly-customized user experiences.
+  * Benefit from a rich set of Material Design and Cupertino *(iOS-flavor)* widgets built using Flutter’s own framework.
+  * Realize custom, beautiful, brand-driven designs, without the limitations of OEM widget sets.
+
 
