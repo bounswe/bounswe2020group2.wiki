@@ -48,11 +48,11 @@ Furthermore, TensorFlow allows you to explore the majority of them including sen
 
 So, TensorFlow gives us an interactive multi-platform programming interface which is scalable and much stable when compared to other deep learning libraries available, which are still very experimental.
 
-Let discuss some features of TensorFlow.
+Some features of TensorFlow.
 
-* First of all,  TensorFlow is flexible in it's operability, meaning it has modularity and the parts of it which you want to make standalone, it offers you that option
+* TensorFlow is flexible in it's operability, meaning it has modularity and the parts of it which you want to make standalone, it offers you that option
 
-* Needless to say, since it is developed by **Google**, it has a large team of software engineers who work on stability improvements continuously. 
+* It is developed by **Google** thus, it has a large team of software engineers who work on stability improvements continuously. 
 
 * The most important feature of TensorFlow comes from being open source project on **GitHub**. Anyone can use it whenever he or she wants.
 
