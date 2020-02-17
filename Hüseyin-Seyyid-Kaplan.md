@@ -9,4 +9,4 @@
 * JavaScript
 
 # İletişim
-Elektronik Posta: hseyyyidkaplan@gmail.com
+[Elektronik Posta](hseyyyidkaplan@gmail.com)
