@@ -8,19 +8,19 @@
 * [Mehmet Umut Öksüz](https://github.com/bounswe/bounswe2020group2/wiki/Mehmet-Umut-%C3%96ks%C3%BCz)
 * [Hande Şirikci](https://github.com/bounswe/bounswe2020group2/wiki/hande-sirikci#group-members)
 
-### Project
+### 💻 Project
 * ### Diagrams
 
-### Meeting Notes
+### 📆 Meeting Notes
 
 * [Meeting Notes #1](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-1-(13.02.2020))
 
 
-### Milestones
+### 📜 Milestones
 
 ### Assignments
 
-### Research
+### 📄 Research
 
 
 
