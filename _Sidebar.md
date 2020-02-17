@@ -8,6 +8,7 @@
 * [Mehmet Umut Öksüz](https://github.com/bounswe/bounswe2020group2/wiki/Mehmet-Umut-%C3%96ks%C3%BCz)
 * [Hande Şirikci](https://github.com/bounswe/bounswe2020group2/wiki/hande-sirikci#group-members)
 * [Mehdi Saffar](https://github.com/bounswe/bounswe2020group2/wiki/Mehdi-Saffar) (communicator)
+* [Hüseyin Seyyid Kaplan](https://github.com/bounswe/bounswe2020group2/wiki/H%C3%BCseyin-Seyyid-Kaplan)
 
 ### 💻 Project
 * **Diagrams** 
