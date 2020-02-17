@@ -1,5 +1,7 @@
 # Mehdi Saffar
 
+<img src="https://raw.githubusercontent.com/bounswe/bounswe2020group2/master/images/MehdiSaffar.jpg" height="400"/>
+
 ## Hi!
 
 My name is Mehdi. I am an international student in Boğaziçi University. I am originally from Tunisia. I am studying for a Bachelor Degree in Computer Engineering.
