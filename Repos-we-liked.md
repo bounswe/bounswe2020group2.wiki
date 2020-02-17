@@ -40,6 +40,8 @@ What I liked about this repository:
 * It has a great documentation website.
 * It has guidelines for those who want to contribute to the framework, so it's a welcoming open source project.
 
+### More about TensorFlow
+
 TensorFlow is an open source library for machine learning that was released by **Google**. With TensorFlow, developers can build intelligent systems using the same tools used by **Google** for *Search, Gmail* and *Photos*.
 
 Furthermore, TensorFlow allows you to explore the majority of them including sentiment analysis, google translate, text summarization and the one for which it is quite famous for, image recognition which uses by major companies all over the world, including *Airbnb, eBay, Dropbox, Snapchat, Twitter, Uber, SAP, Qualcomm, IBM, Intel, and of course, Google, Facebook, Instagram,* and even *Amazon* for various purposes. 
