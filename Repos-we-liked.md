@@ -13,3 +13,18 @@ It is an incredibly versatile code editor that I use daily, both for heavy codin
 * They organize volunteer's efforts with a general roadmap and more focused monthly iteration plans, which keeps everybody aware of what is happening and what areas need improvement
 * All pull requests are handled quickly, duplicates are removed and finished tasks are closed pretty quickly. A bot helps with keeping the issues/pull requests from turning into a mess.
 * The admins/mods are quick to respond.
+
+# [Scikit-Learn: Machine Learning in Python](https://github.com/scikit-learn/scikit-learn) - [Ömer Faruk Deniz](https://github.com/bounswe/bounswe2020group2/wiki/%C3%96mer-Faruk-Deniz)
+
+scikit-learn is a Python library for Machine Learning built on top of Scipy started in 2007.
+
+It is a widely used Machine Learning library for performance of its built-in algorithms, clear documentation and smooth syntax.
+
+Still many volunteers contribute to scikit-learn and it still remains as a simple and efficient ML library with also with following features:
+
+* Fast and easy-to use algorithms for splitting the data, statistical computation, matrix operations, data preprocessing
+* Many machine learning algorithms are included from K-means clustering to logistic regression with clear syntax
+* Great community support which helps it stay updated
+* Still used by many big tech companies for conventional machine learning experiments and data science projects
+
+For all of these reasons, scikit-learn remains as the #1 library for conventional machine learning and data science projects.
