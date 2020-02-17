@@ -9,7 +9,7 @@
 * [Hande Şirikci](https://github.com/bounswe/bounswe2020group2/wiki/hande-sirikci#group-members)
 
 ### Project
-*# Diagrams
+* # Diagrams
 
 ### Meeting Notes
 
