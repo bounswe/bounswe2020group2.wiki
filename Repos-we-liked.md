@@ -29,7 +29,7 @@ Still many volunteers contribute to scikit-learn and it still remains as a simpl
 
 For all of these reasons, scikit-learn remains as the #1 library for conventional machine learning and data science projects.
 
-# [TensorFlow](https://github.com/tensorflow/tensorflow) - [Özdeniz Dolu]
+# [TensorFlow](https://github.com/tensorflow/tensorflow) - [Özdeniz Dolu](https://github.com/bounswe/bounswe2020group2/wiki/%C3%96zdeniz-Dolu)
 
 TensorFlow is a popular open source framework for machine learning. It has a large community.
 
