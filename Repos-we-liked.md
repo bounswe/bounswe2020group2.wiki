@@ -28,3 +28,14 @@ Still many volunteers contribute to scikit-learn and it still remains as a simpl
 * Still used by many big tech companies for many ML-related projects
 
 For all of these reasons, scikit-learn remains as the #1 library for conventional machine learning and data science projects.
+
+# [TensorFlow](https://github.com/tensorflow/tensorflow) - [Özdeniz Dolu]
+
+TensorFlow is a popular open source framework for machine learning. It has a large community.
+
+What I liked about this repository:
+
+* It has a large and active community. 
+* Even if you are someone who has no idea what TensorFlow is, you can find your way around the 'README.md' to the references you need.
+* It has a great documentation website.
+* It has guidelines for those who want to contribute to the framework, so it's a welcoming open source project.
