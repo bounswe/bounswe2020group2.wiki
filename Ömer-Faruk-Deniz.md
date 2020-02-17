@@ -14,6 +14,10 @@ Hey, I'm Ömer. I am a junior Computer Engineering Student at Boğaziçi Univers
 * Scala
 * C,C++
 
+## **Researches**
+* [Git as a Version Management System](https://github.com/bounswe/bounswe2020group2/wiki/%C3%96mer-Faruk-Deniz)
+* [Scikit-Learn: Machine Learning in Python](https://github.com/bounswe/bounswe2020group2/wiki/%C3%96mer-Faruk-Deniz)
+
 ## **Contact**
 * [Email](mailto:omerfaruk:deniz@gmail.com)
 * [Github](https://github.com/omerfdeniz)
