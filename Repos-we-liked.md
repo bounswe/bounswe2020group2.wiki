@@ -40,6 +40,22 @@ What I liked about this repository:
 * It has a great documentation website.
 * It has guidelines for those who want to contribute to the framework, so it's a welcoming open source project.
 
+TensorFlow is an open source library for machine learning that was released by **Google**. With TensorFlow, developers can build intelligent systems using the same tools used by **Google** for *Search, Gmail* and *Photos*.
+
+Furthermore, TensorFlow allows you to explore the majority of them including sentiment analysis, google translate, text summarization and the one for which it is quite famous for, image recognition which uses by major companies all over the world, including *Airbnb, eBay, Dropbox, Snapchat, Twitter, Uber, SAP, Qualcomm, IBM, Intel, and of course, Google, Facebook, Instagram,* and even *Amazon* for various purposes. 
+
+So, TensorFlow gives us an interactive multi-platform programming interface which is scalable and much stable when compared to other deep learning libraries available, which are still very experimental.
+
+Let discuss some features of TensorFlow.
+
+* First of all,  TensorFlow is flexible in it's operability, meaning it has modularity and the parts of it which you want to make standalone, it offers you that option
+
+* Needless to say, since it is developed by **Google**, it has a large team of software engineers who work on stability improvements continuously. 
+
+* The most important feature of TensorFlow comes from being open source project on **GitHub**. Anyone can use it whenever he or she wants.
+
+* TensorFlow has the advantage of the seamless performance, quick updates and frequent new releases with new features.
+
 # [How to Secure a Linux Server](https://github.com/imthenachoman/How-To-Secure-A-Linux-Server) - [Furkan Nane](https://github.com/bounswe/bounswe2020group2/wiki/Furkan-Nane)
 This repo is all about security and protection of a given Linux system and one of the benefits and aims of this repo is to give an idea about protection of a system in general. One of the great points of this repo is that it is designed not only for experienced engineers but also for beginners.
 
