@@ -97,4 +97,22 @@ _**Therefore,**_
   * Benefit from a rich set of Material Design and Cupertino *(iOS-flavor)* widgets built using Flutter’s own framework.
   * Realize custom, beautiful, brand-driven designs, without the limitations of OEM widget sets.
 
+# [EbookFoundation](https://github.com/EbookFoundation/free-programming-books) - [Hüseyin Seyyid Kaplan](https://github.com/bounswe/bounswe2020group2/wiki/H%C3%BCseyin-Seyyid-Kaplan)
+
+**There are  basic reasons to like this repository:**
+
+1. It is huge free source for programming learners.
+2. You can contribute this library.
+3. Good explanation how to contribute.
+4. Several shortcuts to share in different mediums.
+5. Each file included in this repository is licensed under the CC BY License. So it is trustable.
+6. More than 30+ languages written sources and 10+ languages online courses are included. There is also Turkish language written resources. Maybe we can contribute this source and most of the students don't suffer from learning with different languages' sources as we faced in future. So, it may possible to educate from Computer Sciences in Turkish language in Turkey!!
+
+**Here is brief explanation about EbookFoundation:**
+
+_This list was originally a clone of stackoverflow - List of Freely Available Programming Books with contributions from Karan Bhangui and George Stocker._
+
+_The list was moved to GitHub by Victor Felder for collaborative updating and maintenance. It has grown to become one of the most popular repositories on Github, with over 100,000 stars, over 4500 commits, over 950 contributors, and over 25,000 forks._
+
+_The repo is now administered by the Free Ebook Foundation, a not-for-profit organization devoted to promoting the creation, distribution, archiving and sustainability of free ebooks. Donations to the Free Ebook Foundation are tax-deductible in the US._
 
