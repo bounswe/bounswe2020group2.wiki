@@ -45,4 +45,8 @@ __Time:__ 18:00 - 19:00
 |Id     | Who       | Task          | Deadline  |
 |-------|:---------:|:--------------:|---------:|
 | 1     | **Furkan Nane**       | Communication plan         | 24.02.2020 Tuesday @23.59  |
+| 2     | **Huseyin Seyyid Kaplan,Aleyna Kara, Hande Sirikci,Omer Faruk Deniz,Mehdi Saffar,Burak Cetin**   | Revision of requirements   | 24.02.2020 Tuesday @23.59  |
+| 3     | **Furkan Nane**       | User requirements completion  | 22.02.2020 Tuesday @23.59  |
+| 4     | **Ozdeniz Dolu**       | System requirements completion  | 22.02.2020 Tuesday @23.59  |
+| 5     | **Umut Oksuz**       | Non-functional requirements completion  | 22.02.2020 Tuesday @23.59  |
 
