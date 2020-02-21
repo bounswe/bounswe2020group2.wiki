@@ -27,5 +27,7 @@
 * [Repos we liked](https://github.com/bounswe/bounswe2020group2/wiki/Repos-we-liked)
 * [Git and Github](https://github.com/bounswe/bounswe2020group2/wiki/Git-and-Github)
 
+### 📞 Communication Plan
+* [Communication Plan](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-1-(13.02.2020))
 
 
