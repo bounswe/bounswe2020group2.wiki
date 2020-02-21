@@ -1,3 +1,11 @@
+## Glossary
+* **User:** a person who is using this application or web service
+* **Product:** a thing that can be bought and sold
+* **Customer:** a registered user who wants to buy some products
+* **Vendor:** a registered user who wants to sell some products
+* **Guest:** an unregistered user who wants to look for some products
+* **Admin:** a ground user that is controlling the system
+
 ## Functional requirements
 
 ### 1. User requirements
