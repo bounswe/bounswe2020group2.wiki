@@ -5,6 +5,9 @@
 * **Vendor:** a registered user who wants to sell some products
 * **Guest:** an unregistered user who wants to look for some products
 * **Admin:** a ground user that is controlling the system
+* **List:** a list of products that is created by a user
+* **Shopping Cart:** a section where the users add products they want to buy and checkout all together, analogous to a real shopping cart.
+* **Semantic Search:** a type of search where the contextual information is prioritized over the exact sentence that is being searched.
 
 ## Functional requirements
 
@@ -70,39 +73,49 @@
     * **1.10.1** Customers shall be able to choose to get notifications for price changes for a specific product via lists
     * **1.10.2** Customers shall be able to choose to set an alarm for a certain price threshold and choose to be notified about it.
 
-## System requirements
+## 2. System requirements
+* **2.1** Signup functionality
+    * **2.1.1** The system provides a conventional signup functionality.
+    * **2.1.2** The system provides signup functionality via Google accounts, for both customers and vendors.
 
-1. Signup
-    1. With Google account (customer/vendor)
-1. Search
-    1. Filter
-    1. Sort
-    1. Semantic search
-        1. Find Semantically similar products and vendors based on context information.
-1. Discover/suggest categories
-1. Distinguish between product sold by different vendors
-1. User types
-    1. Guest
-    1. Customer
-    1. Vendor
-    1. Admin
-1. List
-    1. User lists should be private
-1. Shopping cart
-1. Order
-    1. Show sufficient information about the orders
-        1. Order date
-        1. Product price
-        1. Cargo information
-        1. Delivery date
-1. Price tracker
-    1. The system shall track the prices of the products
-1. Notifications
-    1. Should notify users of direct messages
-    1. Should notify users of price changes
-    1. Should notify users of their price alarms
-1. Recommendation system
-    1. The system should  recommend certain products to the users based on their interactions on the platform.
+* **2.2** Search functionality
+    * **2.2.1** Products in the system may be filtered through various filters such as average customer review, price range, brand and type.
+    * **2.2.2** Products in the system may be sorted with regard to several properties such as arrival time, average customer review, price, popularity and rating.
+    * **2.2.3** The system shall provide a semantic search functionality which finds products and vendors based on contextual information that is given.
+
+* **2.3** Products in the system may be discovered in various categories such as electronics, books, clothing, sports etc.
+
+* **2.4** The system shall distinguish between same products that is sold by different vendors.
+
+* **2.5** The system shall have 4 different user types
+    * **2.5.1** Guest
+    * **2.5.2** Customer
+    * **2.5.3** Vendor
+    * **2.5.4** Admin
+* **2.6** List functionality
+    * **2.6.1** Lists created by users shall be private.
+
+* **2.6** The system shall have a shopping cart functionality.
+
+* **2.7** Order functionality
+    * **2.7.1** System shall show sufficient information about the past orders. Information such as:
+        * Order date
+        * Product price
+        * Cargo information
+        * Delivery date
+        * Order status
+
+* **2.8** Price Tracking
+    * **2.8.1** The system shall be tracking changes in the prices of the products and alert users as if requested.
+
+* **2.9** Notification functionality
+    * **2.9.1** The system shall notify users of direct messages.
+    * **2.9.2** The system shall, if requested, notify users of price changes.
+    * **2.9.3** The system shall, if it is set, notify users of price alarms.
+    * **2.9.4** The system shall notify users of changes in order status.
+
+* **2.10** Recommendation functionality
+    * **2.9.1** The system shall recommend certain products to the users based on their interactions on the platform.
 
 
 
