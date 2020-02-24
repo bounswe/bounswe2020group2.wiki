@@ -1,4 +1,5 @@
-## Glossary
+## **Glossary**
+
 * **User:** a person who is using this application or web service
 * **Product:** a thing that can be bought and sold
 * **Customer:** a registered user who wants to buy some products
@@ -9,143 +10,168 @@
 * **Shopping Cart:** a section where the users add products they want to buy and checkout all together, analogous to a real shopping cart.
 * **Semantic Search:** a type of search where the contextual information is prioritized over the exact sentence that is being searched.
 
-## Functional requirements
+## **1.Functional requirements**
 
-### 1. User requirements
+### **1.1. User requirements**
 
-* **1.1 Signup**
-    * **1.1.1** Customer and Vendor users shall be able to signup to the system by providing their:
-      * Username
-      * Password
-      * E-mail
-    * **1.1.2** Customer, Vendor and Admin users shall be able to signup to the system via their google account
-    * **1.1.3** Vendor users shall be able to provide their location through Google Maps during the signup process
-    * **1.1.4** Customer and Vendor users shall be able to verify their account via a link sent by the system to their e-mails
+* **1.1.1 Signup**
 
-* **1.2 Login**
-  * **1.2.1** Customer, Vendor and Admin users shall be able to login to the system by their google account or entering their:
-      * Username
-      * Password
+  * **1.1.1.1** Customer and Vendor users shall be able to signup to the system by providing their:
 
-* **1.3 Search**
-    * **1.3.1 Filter**
-        * **1.3.1.1** Guest and Customer users shall be able to filter the products according to:       
-            *  Average customer review of the product
-            *  Vendor of the product
-            *  Brand of the product
-            *  Price range of the product
-    * **1.3.2 Sort**
-        * **1.3.1.1** Guest and Customer users shall be able to sort the products according to:       
-            *  Best sellers
-            *  Newest arrivals
-            *  Price
-            *  Avg customer review
-            *  Number of comments
-            *  Rating
-    * **1.3.3** Guest and Customer users shall be able to see all the information about the products and vendors
-    * **1.3.4** Guest and Customer users shall be able to semantically search a product or a vendor    
+    * **1.1.1.1.1** Username
+    * **1.1.1.1.2** Password
+    * **1.1.1.1.3** E-mail
+
+  * **1.1.1.2** Customer, Vendor and Admin users shall be able to signup to the system via their google account.
+
+  * **1.1.1.3** Vendor users shall be able to provide their location through Google Maps during the signup process.
+
+  * **1.1.1.4** Customer and Vendor users shall be able to verify their account via a link sent by the system to their e-mails.
+
+* **1.1.2 Login**
+
+  * **1.1.2.1** Customer, Vendor and Admin users shall be able to login to the system by their google account or entering their:
+    * **1.1.2.1.1** Username
+    * **1.1.2.1.2** Password
+
+* **1.1.3 Search**
+
+  * **1.1.3.1 Filter**
+   
+    * **1.1.3.1.1** Guest and Customer users shall be able to filter the products according to:       
+      * **1.1.3.1.1.1**  Average customer review of the product
+      * **1.1.3.1.1.2**  Vendor of the product
+      * **1.1.3.1.1.3**  Brand of the product
+      * **1.1.3.1.1.4**  Price range of the product
+
+  * **1.1.3.2 Sort**
+
+    * **1.1.3.1.1** Guest and Customer users shall be able to sort the products according to:  
+     
+      * **1.1.3.1.1.1**  Best sellers
+      * **1.1.3.1.1.2**  Newest arrivals
+      * **1.1.3.1.1.3**  Price
+      * **1.1.3.1.1.4**  Avg customer review
+      * **1.1.3.1.1.5**  Number of comments
+      * **1.1.3.1.1.6**  Rating
+
+  * **1.1.3.3** Guest and Customer users shall be able to see all the information about the products and vendors
+  * **1.1.3.4** Guest and Customer users shall be able to semantically search a product or a vendor    
     
-    
-* **1.4 Product Details**
-    * **1.4.1** Guest and Customer users shall be able to see a product's or a vendor's information even if they did not search for the product
-* **1.5 Comment**
-    * **1.5.1** Customer users shall be able to comment on a product or a vendor
-    * **1.5.2** Guest and Customer users shall be able to see the comments about a product or a vendor
-* **1.6 List**
-    * **1.6.1** Customer users shall be able to create a list of products they would like to keep an eye on
-    * **1.6.2** Customer users shall be able to name their lists
-    * **1.6.3** Customer users shall be able to edit their lists
-    * **1.6.4** Customer users shall be able to delete their lists
+* **1.1.4 Product Details**
+  * **1.1.4.1** Guest and Customer users shall be able to see a product's or a vendor's information even if they did not search for the product.
 
-* **1.7 Shopping Cart**
-    * **1.7.1** Customer users shall be able to add products to their carts to order the whole cart
-    * **1.7.2** Customer users shall be able to edit their shopping carts
-* **1.8 Order**
-    * **1.8.1** Customers shall be able to see their active (not delivered) orders
-    * **1.8.2** Customers shall be able to see their delivered orders
-    * **1.8.3** Customers shall be able to cancel their active orders
-    * **1.8.4** Customers shall be able to return their delivered orders
-    * **1.8.5** Customers shall be able to see the total amount they spent on orders
-* **1.9 Direct messaging**
-    * **1.9.1** Customers shall be able to communicate with the vendors about orders
-    * **1.9.2** Vendors shall be able to communicate with the platform admins about a certain product or order
-* **1.10 Notifications**
-    * **1.10.1** Customers shall be able to choose to get notifications for price changes for a specific product via lists
-    * **1.10.2** Customers shall be able to choose to set an alarm for a certain price threshold and choose to be notified about it.
+* **1.1.5 Comment**
+  * **1.1.5.1** Customer users shall be able to comment on a product or a vendor
+  * **1.1.5.2** Guest and Customer users shall be able to see the comments about a product or a vendor
 
-## 2. System requirements
-* **2.1** Signup functionality
-    * **2.1.1** The system provides a conventional signup functionality.
-    * **2.1.2** The system provides signup functionality via Google accounts, for both customers and vendors.
+* **1.1.6 List**
 
-* **2.2** Search functionality
-    * **2.2.1** Products in the system may be filtered through various filters such as average customer review, price range, brand and type.
-    * **2.2.2** Products in the system may be sorted with regard to several properties such as arrival time, average customer review, price, popularity and rating.
-    * **2.2.3** The system shall provide a semantic search functionality which finds products and vendors based on contextual information that is given.
+  * **1.1.6.1** Customer users shall be able to create a list of products they would like to keep an eye on
+  * **1.1.6.2** Customer users shall be able to name their lists
+  * **1.1.6.3** Customer users shall be able to edit their lists
+  * **1.1.6.4** Customer users shall be able to delete their lists
 
-* **2.3** Products in the system may be discovered in various categories such as electronics, books, clothing, sports etc.
+* **1.1.7 Shopping Cart**
+  * **1.1.7.1** Customer users shall be able to add products to their carts to order the whole cart
+  * **1.1.7.2** Customer users shall be able to edit their shopping carts
 
-* **2.4** The system shall distinguish between same products that is sold by different vendors.
+* **1.1.8 Order**
+  * **1.1.8.1** Customers shall be able to see their active (not delivered) orders
+  * **1.1.8.2** Customers shall be able to see their delivered orders
+  * **1.1.8.3** Customers shall be able to cancel their active orders
+  * **1.1.8.4** Customers shall be able to return their delivered orders
+  * **1.1.8.5** Customers shall be able to see the total amount they spent on orders
 
-* **2.5** The system shall have 4 different user types
-    * **2.5.1** Guest
-    * **2.5.2** Customer
-    * **2.5.3** Vendor
-    * **2.5.4** Admin
-* **2.6** List functionality
-    * **2.6.1** Lists created by users shall be private.
+* **1.1.9 Direct messaging**
 
-* **2.6** The system shall have a shopping cart functionality.
+  * **1.1.9.1** Customers shall be able to communicate with the vendors about orders
+  * **1.1.9.2** Vendors shall be able to communicate with the platform admins about a certain product or order
 
-* **2.7** Order functionality
-    * **2.7.1** System shall show sufficient information about the past orders. Information such as:
-        * Order date
-        * Product price
-        * Cargo information
-        * Delivery date
-        * Order status
+* **1.1.10 Notifications**
 
-* **2.8** Price Tracking
-    * **2.8.1** The system shall be tracking changes in the prices of the products and alert users as if requested.
+  * **1.1.10.1** Customers shall be able to choose to get notifications for price changes for a specific product via lists
+  * **1.1.10.2** Customers shall be able to choose to set an alarm for a certain price threshold and choose to be notified about it.
 
-* **2.9** Notification functionality
-    * **2.9.1** The system shall notify users of direct messages.
-    * **2.9.2** The system shall, if requested, notify users of price changes.
-    * **2.9.3** The system shall, if it is set, notify users of price alarms.
-    * **2.9.4** The system shall notify users of changes in order status.
-    * **2.9.5** The system shall, if requested, notify users of sales and campaigns.
+### **1.2. System requirements**
 
-* **2.10** Recommendation functionality
-    * **2.9.1** The system shall recommend certain products to the users based on their interactions on the platform.
+* **1.2.1** Signup functionality
 
+  * **1.2.1.1** The system provides a conventional signup functionality.
+  * **1.2.1.2** The system provides signup functionality via Google accounts, for both customers and vendors.
 
-## Non-Functional requirements
+* **1.2.2** Search functionality
 
-* **1 Availability and Accessibility**
-    * **1.1** System should work on web browsers.
-    * **1.2** The app shall be developed natively for Android 7 and newer versions.
-    * **1.3** Vendor users shall be able to provide their location through Google Maps during the signup process
-    * **1.4** Customer and Vendor users shall be able to verify their account via a link sent by the system to their e-mails
+  * **1.2.2.1** Products in the system may be filtered through various filters such as average customer review, price range, brand and type.
+  * **1.2.2.2** Products in the system may be sorted with regard to several properties such as arrival time, average customer review, price, popularity and rating.
+  * **1.2.2.3** The system shall provide a semantic search functionality which finds products and vendors based on contextual information that is given.
 
-* **2 Performance**
-  * **2.1** System should be responsive (not making users wait too much for responses).
-  * **2.2** Android application should be optimized well to work with lower hardware resources.
+* **1.2.3** Products in the system may be discovered in various categories such as electronics, books, clothing, sports etc.
 
-* **3 Security**
-  * **3.1** Authorization shall always be done in the server side.
-  * **3.2** Passwords should be hashed and salted to prevent accounts to be stolen in a database injection.
-  * **3.3** Input validation shall be used in the system.
+* **1.2.4** The system shall distinguish between same products that is sold by different vendors.
 
-* **4 Protocols and Privacy**
-  * **4.1** Rules defined by KVKK and GDPR shall be followed strictly when developing the system.
-  * **4.2** The implementation of the system should follow the standards introduced by the World
-Wide Web Consortium (W3C)
-  * **4.3** W3C Activity Streams protocol should be supported by the system.
-  * **4.4** Privacy policy should be defined exacty and shown to users in registration process.
+* **1.2.5** The system shall have 4 different user types:
 
+  * **1.2.5.1** Guest
+  * **1.2.5.2** Customer
+  * **1.2.5.3** Vendor
+  * **1.2.5.4** Admin
 
-  
+* **1.2.6** List functionality
 
+  * **1.2.6.1** Lists created by users shall be private.
 
+* **1.2.7** The system shall have a shopping cart functionality.
 
+* **1.2.8** Order functionality
 
+  * **1.2.8.1** System shall show sufficient information about the past orders. Information such as:
+
+    * **1.2.8.1.1** Order date
+    * **1.2.8.1.2** Product price
+    * **1.2.8.1.3** Cargo information
+    * **1.2.8.1.4** Delivery date
+    * **1.2.8.1.5** Order status
+
+* **1.2.9** Price Tracking
+
+  * **1.2.9.1** The system shall be tracking changes in the prices of the products and alert users as if requested.
+
+* **1.2.10** Notification functionality
+
+  * **1.2.10.1** The system shall notify users of direct messages.
+  * **1.2.10.2** The system shall, if requested, notify users of price changes.
+  * **1.2.10.3** The system shall, if it is set, notify users of price alarms.
+  * **1.2.10.4** The system shall notify users of changes in order status.
+  * **1.2.10.5** The system shall, if requested, notify users of sales and campaigns.
+
+* **1.2.11** Recommendation functionality
+
+  * **1.2.11.1** The system shall recommend certain products to the users based on their interactions on the platform.
+
+## 2. Non-Functional requirements
+
+* **2.1 Availability and Accessibility**
+
+  * **2.1.1** System should work on web browsers.
+  * **2.1.2** The app shall be developed natively for Android 7 and newer versions.
+  * **2.1.3** Vendor users shall be able to provide their location through Google Maps during the signup process
+  * **2.1.4** Customer and Vendor users shall be able to verify their account via a link sent by the system to their e-mails
+
+* **2.2. Performance**
+  * **2.2.1** System should be responsive (not making users wait too much for responses).
+  * **2.2.2** Android application should be optimized well to work with lower hardware resources.
+
+* **2.3. Security**
+
+  * **2.3.1** Authorization shall always be done in the server side.
+  * **2.3.2** Passwords should be hashed and salted to prevent accounts to be stolen in a database injection.
+  * **2.3.3** Input validation shall be used in the system.
+
+* **2.4. Protocols and Privacy**
+
+  * **2.4.1** Rules defined by [GDPR](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32016R0679) and [KVKK](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf) and shall be followed strictly when developing the system.
+  * **2.4.2** The implementation of the system should follow [the standards introduced by the World
+Wide Web Consortium (W3C)](https://www.w3.org/standards/)
+  * **2.4.3** W3C Activity Streams protocol should be supported by the system.
+  * **2.4.4** Privacy policy should be defined exactly and shown to users in registration process.
