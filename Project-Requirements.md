@@ -1,3 +1,10 @@
+# Index
+
+* [Glossary](https://github.com/bounswe/bounswe2020group2/wiki/Project-Requirements#glossary)
+* [Requirements](https://github.com/bounswe/bounswe2020group2/wiki/Project-Requirements#requirements)
+  * [Functional Requirements]()
+  * [Nonfunctional Requirements]()
+
 ## **Glossary**
 
 * **User:** a person who is using this application or web service
