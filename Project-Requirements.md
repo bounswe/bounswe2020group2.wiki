@@ -113,6 +113,7 @@
     * **2.9.2** The system shall, if requested, notify users of price changes.
     * **2.9.3** The system shall, if it is set, notify users of price alarms.
     * **2.9.4** The system shall notify users of changes in order status.
+    * **2.9.5** The system shall, if requested, notify users of sales and campaigns.
 
 * **2.10** Recommendation functionality
     * **2.9.1** The system shall recommend certain products to the users based on their interactions on the platform.
@@ -144,7 +145,6 @@ Wide Web Consortium (W3C)
 
 
   
-
 
 
 
