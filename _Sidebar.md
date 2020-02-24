@@ -30,9 +30,8 @@
 
 * [Repos we liked](https://github.com/bounswe/bounswe2020group2/wiki/Repos-we-liked)
 * [Git and Github](https://github.com/bounswe/bounswe2020group2/wiki/Git-and-Github)
+* [Requirement Engineering](https://github.com/bounswe/bounswe2020group2/wiki/Requirement-Engineering)
 
-### 📞 Communication Plan
-
-* [Communication Plan](https://github.com/bounswe/bounswe2020group2/wiki/Communication-Plan)
+### 📞 [Communication Plan](https://github.com/bounswe/bounswe2020group2/wiki/Communication-Plan)
 
 
