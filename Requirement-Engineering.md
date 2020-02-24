@@ -35,7 +35,10 @@ Whether the requirements can actually be implemented must be provided via the kn
 #### 3.4.5 Verifiability: 
 Requirements should be testable.
 
-
-
+> ### References:
+> * https://en.wikipedia.org/wiki/Use_case
+> * https://en.wikipedia.org/wiki/Software_requirements_specification
+> * https://medium.com/omarelgabrys-blog/requirements-engineering-requirements-validation-part-6-29778d7bde24
+> * https://www.tutorialspoint.com/software_engineering/software_requirements.htm
 
 
