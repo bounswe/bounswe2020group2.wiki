@@ -2,8 +2,8 @@
 
 * [Glossary](https://github.com/bounswe/bounswe2020group2/wiki/Project-Requirements#glossary)
 * [Requirements](https://github.com/bounswe/bounswe2020group2/wiki/Project-Requirements#requirements)
-  * [Functional Requirements]()
-  * [Nonfunctional Requirements]()
+  * [Functional Requirements](https://github.com/bounswe/bounswe2020group2/wiki/Project-Requirements#1-functional-requirements)
+  * [Nonfunctional Requirements](https://github.com/bounswe/bounswe2020group2/wiki/Project-Requirements#2-non-functional-requirements)
 
 ## **Glossary**
 
@@ -16,7 +16,7 @@
 * **List:** a list of products that is created by a user
 * **Shopping Cart:** a section where the users add products they want to buy and checkout all together, analogous to a real shopping cart.
 * **Semantic Search:** a type of search where the contextual information is prioritized over the exact sentence that is being searched.
-
+# Requirements
 ## 1. Functional requirements
 <ul>
 <details>
