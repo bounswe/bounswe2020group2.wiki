@@ -89,15 +89,16 @@ __Time:__ 18:00 - 19:00
 
 ## 4. Action Items
 
-| Id |                  Who                   |              Task               |                  Deadline |
-|----|:--------------------------------------:|:-------------------------------:|--------------------------:|
-| 1  |            **Furkan Nane**             |       Communication plan        | 03.03.2020 Tuesday @23.59 |
-| 2  | **Huseyin Seyyid Kaplan, Aleyna Kara** |          Logo and name          | 03.03.2020 Tuesday @23.59 |
-| 4  |   **Mehdi Saffar, Omer Faruk Deniz**   |       Searching Scenario        |  27.02.2020 Friday @23.59 |
-| 5  |    **Furkan Varol and Umut Oksuz**     |        Purchase Scenario        |  27.02.2020 Friday @23.59 |
-| 3  |     **Furkan Nane, Hande Şirikci**     |        Tracking Scenario        |  27.02.2020 Friday @23.59 |
-| 6  |            **Aleyna Kara**             |   Design of Searching Mockup    |  01.03.2020 Sunday @23.59 |
-| 7  |       **Huseyin Seyyid Kaplan**        |    Design of Purchase Mockup    |  01.03.2020 Sunday @23.59 |
-| 8  |            **Ozdeniz Dolu**            | Design of Order Tracking Mockup |  01.03.2020 Sunday @23.59 |
-| 9  |            **Burak Cetin**             |    Implementation of designs    | 03.03.2020 Tuesday @23.59 |
+| Id |                  Who                   |                Task                 |                  Deadline |
+|----|:--------------------------------------:|:-----------------------------------:|--------------------------:|
+| 1  |            **Furkan Nane**             |         Communication plan          | 03.03.2020 Tuesday @23.59 |
+| 2  | **Huseyin Seyyid Kaplan, Aleyna Kara** |            Logo and name            | 03.03.2020 Tuesday @23.59 |
+| 4  |   **Mehdi Saffar, Omer Faruk Deniz**   |         Searching Scenario          |  27.02.2020 Friday @23.59 |
+| 5  |    **Furkan Varol and Umut Oksuz**     |          Purchase Scenario          |  27.02.2020 Friday @23.59 |
+| 3  |     **Furkan Nane, Hande Şirikci**     |          Tracking Scenario          |  27.02.2020 Friday @23.59 |
+| 6  |            **Aleyna Kara**             |     Design of Searching Mockup      |  01.03.2020 Sunday @23.59 |
+| 7  |       **Huseyin Seyyid Kaplan**        |      Design of Purchase Mockup      |  01.03.2020 Sunday @23.59 |
+| 8  |            **Ozdeniz Dolu**            |   Design of Order Tracking Mockup   |  01.03.2020 Sunday @23.59 |
+| 9  |            **Burak Cetin**             |      Implementation of designs      | 03.03.2020 Tuesday @23.59 |
+| 9  |     **Hande Şirikci, Umut Öksüz**      | Enlarge non-functional requirements | 03.03.2020 Tuesday @23.59 |
 
