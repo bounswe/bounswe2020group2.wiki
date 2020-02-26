@@ -53,9 +53,11 @@ __Time:__ 18:00 - 19:00
 
 ## 3. Discussions :
 
-**3.1** Communication plan will be arranged by Furkan Nane.
+**3.1** Task of finding name and logo has given to Aleyna Kara and Huseyin Seyyid Kaplan.
 
-**3.2** We discussed about requirements of project.
+**3.2** Revision of communication plan will be done by Furkan Nane.
+
+**3.3** 
 
 ## 4. Actions :
 
