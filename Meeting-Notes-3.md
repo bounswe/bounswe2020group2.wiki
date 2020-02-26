@@ -1,7 +1,7 @@
 ## 1. Details :
-__Date:__ 20 February 2020
+__Date:__ 26 February 2020
 
-__Location:__ Cmpe Student Lounge
+__Location:__ BM A3
 
 __Time:__ 18:00 - 19:00
 
@@ -10,7 +10,7 @@ __Time:__ 18:00 - 19:00
 
 - [x] Aleyna Kara
 
-- [ ] Burak Çetin *(Abroad.)*
+- [x] Burak Çetin 
 
 - [x] Furkan Nane
 
@@ -57,15 +57,37 @@ __Time:__ 18:00 - 19:00
 
 **3.2** Revision of communication plan will be done by Furkan Nane.
 
-**3.3** 
+**3.3** Every group member will check his/her repo research.
+
+**3.4** Huseyin Seyyid Kaplan will plan the weekly agenda, additionally everyone add his/her comments to agenda issue.
+
+**3.5** We will talk about adding deadline columns with Meric Turan.
+
+**3.6** We discussed about plagiarism and inform each other.
+
+**3.7** Every group member checks the requirements.
+
+**3.8** Umut Oksuz and Hande Sirikci will enlarge the non-functional requirements part.
+
+**3.9** Mehdi Saffar will communicate with the customer and will ask our questions.
+
+**3.10** Three scenarios have been choosed, 1-Searching 2-Purchase 3-Tracking Order.
+
+**3.11** Scenarios will be prepared by: Mehdi Saffar, Omer Faruk Deniz for scenario 1; Furkan Varol and Umut Oksuz for scenario 2; Furkan Nane and Hande Sirikci for scenario 3.
+
+**3.12** Mock-up part is partitioned into two task and one person from each scenario group will design, Burak Cetin will implement them.
 
 ## 4. Actions :
 
 |Id     | Who       | Task          | Deadline  |
 |-------|:---------:|:--------------:|---------:|
-| 1     | **Furkan Nane**       | Communication plan         | 24.02.2020 Tuesday @23.59  |
-| 2     | **Huseyin Seyyid Kaplan,Aleyna Kara, Hande Sirikci,Omer Faruk Deniz,Mehdi Saffar,Burak Cetin**   | Revision of requirements   | 24.02.2020 Tuesday @23.59  |
-| 3     | **Furkan Nane**       | User requirements completion  | 22.02.2020 Saturday @23.59  |
-| 4     | **Ozdeniz Dolu**       | System requirements completion  | 22.02.2020 Saturday @23.59  |
-| 5     | **Umut Oksuz**       | Non-functional requirements completion  | 22.02.2020 Saturday @23.59  |
+| 1     | **Furkan Nane**       | Communication plan   | 03.03.2020 Tuesday @23.59  |
+| 2     | **Huseyin Seyyid Kaplan,Aleyna Kara**   | Logo and name  | 03.03.2020 Tuesday @23.59  |
+| 3     | **Furkan Nane,Hande Sirikci**       | Scenario 3 | 29.02.2020 Sunday @23.59  |
+| 4     | **Mehdi Saffar, Omer Faruk Deniz**       | Scenario 1  | 29.02.2020 Sunday @23.59  |
+| 5     | **Furkan Varol and Umut Oksuz**       | Scenario 1   | 29.02.2020 Sunday @23.59  |
+| 6     | **Aleyna Kara**       | Design of Scenario 1  | 01.03.2020 Sunday @23.59  |
+| 7     | **Huseyin Seyyid Kaplan**       | Design of Scenario 2  | 01.03.2020 Sunday @23.59  |
+| 8     | **Ozdeniz Dolu**       | Design of Scenario 3  | 01.03.2020 Sunday @23.59  |
+| 9     | **Burak Cetin**       | Implementation of designs  | 03.03.2020 Sunday @23.59  |
 
