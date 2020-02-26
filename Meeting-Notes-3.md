@@ -46,6 +46,10 @@ __Time:__ 18:00 - 19:00
 
 **2.8** Non-functional requirements should be more
 
+**2.8** Customer question and answer
+
+**2.8** Scenario and mock up
+
 
 ## 3. Discussions :
 
