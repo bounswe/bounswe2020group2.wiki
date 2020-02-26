@@ -6,29 +6,32 @@ __Location:__ BM A3
 __Time:__ 18:00 - 19:00
 
 ### Attendees :
-- [x] Alaaddin Furkan Varol
 
-- [x] Aleyna Kara
+* [x] Alaaddin Furkan Varol
 
-- [x] Burak Çetin 
+* [x] Aleyna Kara
 
-- [x] Furkan Nane
+* [x] Burak Çetin 
 
-- [x] Hande Şirikçi
+* [x] Furkan Nane
 
-- [x] Hüseyin Seyyid Kaplan
+* [x] Hande Şirikçi
 
-- [x] Mehdi Saffar
+* [x] Hüseyin Seyyid Kaplan
 
-- [x] Mehmet Umut Öksüz
+* [x] Mehdi Saffar
 
-- [x] Ömer Faruk Deniz
+* [x] Mehmet Umut Öksüz
 
-- [x] Özdeniz Dolu
+* [x] Ömer Faruk Deniz
 
-- [ ] Tuna Çetindamar *(No contact.)*
+* [x] Özdeniz Dolu
+
+* [ ] Tuna Çetindamar *(No contact.)*
+
  
-## 2. Agenda :
+
+## 2. Agenda
 
 **2.1** Finding a project name and logo
 
@@ -38,7 +41,7 @@ __Time:__ 18:00 - 19:00
 
 **2.4** Posting meeting notes before the meeting
 
-**2.5** Adding completion time column to actions,
+**2.5** Adding completion time column to actions, 
 
 **2.6** Discussing about plagiarism and discouraging it 
 
@@ -50,44 +53,51 @@ __Time:__ 18:00 - 19:00
 
 **2.10** Scenario and mock up
 
+## 3. Discussion
 
-## 3. Discussions :
-
-**3.1** Task of finding name and logo has given to Aleyna Kara and Huseyin Seyyid Kaplan.
+**3.1** Task of finding name and logo has been given to Aleyna Kara and Huseyin Seyyid Kaplan.
 
 **3.2** Revision of communication plan will be done by Furkan Nane.
 
 **3.3** Every group member will check his/her repo research.
 
-**3.4** Huseyin Seyyid Kaplan will plan the weekly agenda, additionally everyone add his/her comments to agenda issue.
+**3.4** Huseyin Seyyid Kaplan will plan the weekly agenda, additionally everyone will add his/her comments to agenda issue.
 
-**3.5** We will talk about adding deadline columns with Meric Turan.
+**3.5** We will talk about adding deadline columns with Meriç Turan.
 
-**3.6** We discussed about plagiarism and inform each other.
+**3.6** We acknowledged the forewarning about the plagiarism issue and committed not to do it.
 
-**3.7** Every group member checks the requirements.
+**3.7** Every group member will check the requirements.
 
-**3.8** Umut Oksuz and Hande Sirikci will enlarge the non-functional requirements part.
+**3.8** Umut Öksuz and Hande Şirikci will enlarge the non-functional requirements part.
 
 **3.9** Mehdi Saffar will communicate with the customer and will ask our questions.
 
-**3.10** Three scenarios have been choosed, 1-Searching 2-Purchase 3-Tracking Order.
+**3.10** Three scenarios have been choosed
 
-**3.11** Scenarios will be prepared by: Mehdi Saffar, Omer Faruk Deniz for scenario 1; Furkan Varol and Umut Oksuz for scenario 2; Furkan Nane and Hande Sirikci for scenario 3.
+1. Searching 
+    - Scenario: prepared by Mehdi Saffar, Ömer Faruk Deniz
+    - Mockup Design: prepared by Aleyna Kara
+1. Purchase
+    - Scenario: prepared by Furkan Varol and Umut Öksüz
+    - Mockup Design: prepared by Hüseyin Seyid Kaplan
+1. Order Tracking
+    - Scenario: prepared by Furkan Nane and Hande Şirikci
+    - Mockup Design: prepared by Özdeniz Dolu
 
-**3.12** Mock-up part is partitioned into two task and one person from each scenario group will design, Burak Cetin will implement them.
+**3.11** Mock-up part is partitioned into two tasks and one person from each scenario group will design, Burak Cetin will implement them.
 
-## 4. Actions :
+## 4. Action Items
 
-|Id     | Who       | Task          | Deadline  |
-|-------|:---------:|:--------------:|---------:|
-| 1     | **Furkan Nane**       | Communication plan   | 03.03.2020 Tuesday @23.59  |
-| 2     | **Huseyin Seyyid Kaplan,Aleyna Kara**   | Logo and name  | 03.03.2020 Tuesday @23.59  |
-| 3     | **Furkan Nane,Hande Sirikci**       | Scenario 3 | 29.02.2020 Sunday @23.59  |
-| 4     | **Mehdi Saffar, Omer Faruk Deniz**       | Scenario 1  | 29.02.2020 Sunday @23.59  |
-| 5     | **Furkan Varol and Umut Oksuz**       | Scenario 1   | 29.02.2020 Sunday @23.59  |
-| 6     | **Aleyna Kara**       | Design of Scenario 1  | 01.03.2020 Sunday @23.59  |
-| 7     | **Huseyin Seyyid Kaplan**       | Design of Scenario 2  | 01.03.2020 Sunday @23.59  |
-| 8     | **Ozdeniz Dolu**       | Design of Scenario 3  | 01.03.2020 Sunday @23.59  |
-| 9     | **Burak Cetin**       | Implementation of designs  | 03.03.2020 Sunday @23.59  |
+| Id |                  Who                   |              Task               |                  Deadline |
+|----|:--------------------------------------:|:-------------------------------:|--------------------------:|
+| 1  |            **Furkan Nane**             |       Communication plan        | 03.03.2020 Tuesday @23.59 |
+| 2  | **Huseyin Seyyid Kaplan, Aleyna Kara** |          Logo and name          | 03.03.2020 Tuesday @23.59 |
+| 4  |   **Mehdi Saffar, Omer Faruk Deniz**   |       Searching Scenario        |  27.02.2020 Friday @23.59 |
+| 5  |    **Furkan Varol and Umut Oksuz**     |        Purchase Scenario        |  27.02.2020 Friday @23.59 |
+| 3  |     **Furkan Nane, Hande Şirikci**     |        Tracking Scenario        |  27.02.2020 Friday @23.59 |
+| 6  |            **Aleyna Kara**             |   Design of Searching Mockup    |  01.03.2020 Sunday @23.59 |
+| 7  |       **Huseyin Seyyid Kaplan**        |    Design of Purchase Mockup    |  01.03.2020 Sunday @23.59 |
+| 8  |            **Ozdeniz Dolu**            | Design of Order Tracking Mockup |  01.03.2020 Sunday @23.59 |
+| 9  |            **Burak Cetin**             |    Implementation of designs    | 03.03.2020 Tuesday @23.59 |
 
