@@ -42,11 +42,11 @@ __Time:__ 18:00 - 19:00
 
 ## 4. Actions :
 
-|Id     | Who       | Task          | Deadline  |
-|-------|:---------:|:--------------:|---------:|
-| 1     | **Furkan Nane**       | Communication plan         | 24.02.2020 Tuesday @23.59  |
-| 2     | **Huseyin Seyyid Kaplan,Aleyna Kara, Hande Sirikci,Omer Faruk Deniz,Mehdi Saffar,Burak Cetin**   | Revision of requirements   | 24.02.2020 Tuesday @23.59  |
-| 3     | **Furkan Nane**       | User requirements completion  | 22.02.2020 Saturday @23.59  |
-| 4     | **Ozdeniz Dolu**       | System requirements completion  | 22.02.2020 Saturday @23.59  |
-| 5     | **Umut Oksuz**       | Non-functional requirements completion  | 22.02.2020 Saturday @23.59  |
+|Id     | Who       | Task          | Deadline  |Issues|
+|-------|:---------:|:--------------:|---------:|---------:|
+| 1     | **Furkan Nane**       | Communication plan         | 24.02.2020 Tuesday @23.59  |[#14](https://github.com/bounswe/bounswe2020group2/issues/14) |
+| 2     | **Hüseyin Seyyid Kaplan, Aleyna Kara, Hande Şirikçi, Ömer Faruk Deniz, Mehdi Saffar, Burak Cetin**   | Revision of requirements   | 24.02.2020 Tuesday @23.59  |[#13](https://github.com/bounswe/bounswe2020group2/issues/13),[#18](https://github.com/bounswe/bounswe2020group2/issues/18) |
+| 3     | **Furkan Nane**       | User requirements completion  | 22.02.2020 Saturday @23.59  |[#15](https://github.com/bounswe/bounswe2020group2/issues/15) |
+| 4     | **Ozdeniz Dolu**       | System requirements completion  | 22.02.2020 Saturday @23.59  |[#11](https://github.com/bounswe/bounswe2020group2/issues/11),[#16](https://github.com/bounswe/bounswe2020group2/issues/16) |
+| 5     | **Umut Oksuz**       | Non-functional requirements completion  | 22.02.2020 Saturday @23.59  |[#17](https://github.com/bounswe/bounswe2020group2/issues/17) |
 
