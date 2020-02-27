@@ -158,9 +158,7 @@
   + **1.2.2.3** The system shall provide a semantic search functionality which finds products and vendors based on contextual information that is given.
 
 * **1.2.3** Products in the system may be discovered in various categories such as electronics, books, clothing, sports etc.
-
 * **1.2.4** The system shall distinguish between same products that are sold by different vendors.
-
 * **1.2.5** The system shall have 4 different user types:
 
   + **1.2.5.1** Guest
@@ -173,7 +171,6 @@
   + **1.2.6.1** Lists created by users shall be private.
 
 * **1.2.7** The system shall have a shopping cart functionality.
-
 * **1.2.8** Order functionality
 
   + **1.2.8.1** System shall show sufficient information about the past orders such as:
@@ -241,9 +238,7 @@
 
   + **2.4.1** Rules defined by [GDPR](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32016R0679) and [KVKK](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf) and shall be followed strictly when developing the system.
   + **2.4.2** The implementation of the system should follow [the standards introduced by the World
-
 Wide Web Consortium (W3C)](https://www.w3.org/standards/)
-
   + **2.4.3** W3C Activity Streams protocol should be supported by the system.
   + **2.4.4** Privacy policy should be defined exactly and shown to users in registration process.
 
