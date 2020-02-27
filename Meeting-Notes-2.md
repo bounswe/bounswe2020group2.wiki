@@ -42,7 +42,7 @@ __Time:__ 18:00 - 19:00
 
 ## 4. Actions :
 
-|Id     | Who       | Task          | Deadline  |Issues|
+|Id     | Who       | Task          | Deadline  |Issue(s)|
 |-------|:---------:|:--------------:|---------:|---------:|
 | 1     | **Furkan Nane**       | Communication plan         | 24.02.2020 Tuesday @23.59  |[#14](https://github.com/bounswe/bounswe2020group2/issues/14) |
 | 2     | **Hüseyin Seyyid Kaplan, Aleyna Kara, Hande Şirikçi, Ömer Faruk Deniz, Mehdi Saffar, Burak Cetin**   | Revision of requirements   | 24.02.2020 Tuesday @23.59  |[#13](https://github.com/bounswe/bounswe2020group2/issues/13),[#18](https://github.com/bounswe/bounswe2020group2/issues/18) |
