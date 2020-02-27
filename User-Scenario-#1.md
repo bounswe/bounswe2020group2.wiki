@@ -1,27 +1,26 @@
 ## User Scenario #1 
-![Hüseyin BOLT](https://upload.wikimedia.org/wikipedia/commons/c/c3/Usain_Bolt_smiling_Berlin_2009.JPG)
+
 ### Persona
-* Hüseyin Bolt
+* Ergin Özdemir
 * 20 years old
-* Jamaican mom and Turkish dad
-* Sprinter, wants to break the world record
+* University student
 * Living in Istanbul
-* Spiked sprint shoes lover
+* Guitar lover
 ### Preconditions
-* Hüseyin is already registered and logged in to the system.
-* He successfully ordered spiked sprinter shoes
+* Ergin is already registered and logged in to the system.
+* He successfully ordered a guitar
 * 5 days after the order he gets worried about delivery.
 ### Goals
-* Hüseyin wants to check if everything is okey with the delivery.
+* Ergin wants to check if everything is okey with the delivery.
 * In order to check the delivery he is ready to get into contact with the vendor.
 ### Actions
-1. Hüseyin goes to orders page to see his order's status.
-1. Hüseyin sees that his order's status is "at cargo".
-1. Hüseyin goes to the page of the vendor of the product.
-1. Hüseyin goes to comment section of the vendor.
-1. Hüseyin reads from the comments that it normally takes 1 day for cargo company to ship
-1. Hüseyin direct messages the vendor about the delivery
-1. Vendor responds back with "There is a problem with the cargo company, we will give another pair of shoes (same product brand and type) to the cargo for you" via direct message.
+1. Ergin goes to orders page to see his order's status.
+1. Ergin sees that his order's status is "at cargo".
+1. Ergin goes to the page of the vendor of the product.
+1. Ergin goes to comment section of the vendor.
+1. Ergin reads from the comments that it normally takes 1 day for cargo company to ship
+1. Ergin direct messages the vendor about the delivery
+1. Vendor responds back with "There is a problem with the cargo company, we will give another guitar (same product brand and type) to the cargo for you" via direct message.
 ### Acceptance Criteria
 1. **(1.1.8.1)** Customers shall be able to see their active (not delivered) orders with their status.
 1. **(1.1.8.1)** Customers shall be able to see their active (not delivered) orders with their status.
