@@ -142,8 +142,8 @@
 
 * **1.1.9 Direct Messaging**
 
-  + **1.1.9.1** Customers shall be able to communicate with the vendors about orders via direct message.
-  + **1.1.9.2** Vendors shall be able to communicate with the platform admins about a certain product or order via direct message.
+  + **1.1.9.1** Customers shall be able to communicate with the vendors or admins about orders via direct message.
+  + **1.1.9.2** Vendors shall be able to communicate with the customers or admins about a certain product or order via direct message.
 
 * **1.1.10 Notifications**
 
