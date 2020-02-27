@@ -68,7 +68,7 @@ __Time:__ 17:30 - 18:30
 
 ## 4. Actions :
 
-|Id     | Who       | Task          | Deadline  |Issues |    
+|Id     | Who       | Task          | Deadline  |Issue(s) |    
 |-------|:---------:|:--------------:|---------:|---------:|
 | 1     | **Özdeniz Dolu**       | Class arrangement         | 17.02.2020 Tuesday @23.59  |Completed.|
 | 2     | **Mehdi Saffar**       | Creation of Slack channels  | 17.02.2020 Monday @23.59  |[#1](https://github.com/bounswe/bounswe2020group2/issues/1)|
