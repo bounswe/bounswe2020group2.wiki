@@ -60,21 +60,43 @@
 
   + **1.1.3.2 Sort**
 
-    - **1.1.3.1.1** Guest and Customer users shall be able to sort the products according to:  
+    - **1.1.3.2.1** Guest and Customer users shall be able to sort the products according to:  
 
-      * **1.1.3.1.1.1**  Best sellers
-      * **1.1.3.1.1.2**  Newest arrivals
-      * **1.1.3.1.1.3**  Price
-      * **1.1.3.1.1.4**  Average customer review
-      * **1.1.3.1.1.5**  Number of comments
-      * **1.1.3.1.1.6**  Rating
+      * **1.1.3.2.1.1**  Best sellers
+      * **1.1.3.2.1.2**  Newest arrivals
+      * **1.1.3.2.1.3**  Price
+      * **1.1.3.2.1.4**  Average customer review
+      * **1.1.3.2.1.5**  Number of comments
+      * **1.1.3.2.1.6**  Rating
 
-  + **1.1.3.3** Guest and Customer users shall be able to see all the information about the products and vendors.
-  + **1.1.3.4** Guest and Customer users shall be able to semantically search a product or a vendor.    
+  + **1.1.3.3** Guest and Customer users shall be able to see the information below about the products they searched:
+
+      * **1.1.3.3.1**  Price
+      * **1.1.3.3.2**  Average Customer Review
+      * **1.1.3.3.3**  Picture of the product
+      * **1.1.3.3.4**  Vendor of the product
+      * **1.1.3.3.5**  Comments about the product
+      * **1.1.3.3.6**  Product type
+      
+  
+  + **1.1.3.4** Guest and Customer users shall be able to see the information below about the vendors they searched:
+
+      * **1.1.3.4.1**  Company name or personal name
+      * **1.1.3.4.2**  Company logo picture or personal picture
+      * **1.1.3.4.3**  Average Customer Review
+      * **1.1.3.4.4**  Products of this vendor
+      * **1.1.3.4.5**  Comments about the vendor
+ 
+
+  + **1.1.3.5** Guest and Customer users shall be able to search a product by entering their name or type.
+
+  + **1.1.3.6** Guest and Customer users shall be able to search a vendor by entering their name.
+
+   
 
 * **1.1.4 Product Details**
 
-  + **1.1.4.1** Guest and Customer users shall be able to see a product's or a vendor's information even if they did not search for the product.
+  + **1.1.4.1** Guest and Customer users shall be able to see a product's or a vendor's information even if they did not search for the product. **1.1.3.3** and **1.1.3.4** specifies which information users shall be able to see.
 
 * **1.1.5 Comment**
 
@@ -125,6 +147,10 @@
 
   + **1.1.10.1** Customers shall be able to choose to get notified whenever the price of any product in their list changes.
   + **1.1.10.2** Customers shall be able to choose to set an alarm for a certain price threshold in order to be notified about whether the price of selected product downs below the threshold price.
+
+* **1.1.11 Customer Review**
+
+  + **1.1.11.1** Customers shall be able to rate every product they have "bought and recieved" and every vendor they have bought a product from.
 
 </details>
 </ul>
