@@ -12,7 +12,7 @@
 * **Customer:** a registered user who wants to buy some products
 * **Vendor:** a registered user who wants to sell some products
 * **Guest:** an unregistered user who wants to look for some products
-* **Admin:** a ground user that is controlling the system
+* **Admin:** a registered user who manages or organizes the platform
 * **List:** a list of products that is created by a user
 * **Shopping Cart:** a section where the users add products they want to buy and checkout all together, analogous to a real shopping cart.
 * **Semantic Search:** a type of search where the contextual information is prioritized over the exact sentence that is being searched.
