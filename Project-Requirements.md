@@ -139,8 +139,22 @@
 
 * **1.2.2** Search functionality
 
-  + **1.2.2.1** Products in the system may be filtered through various filters such as average customer review, price range, brand and type.
-  + **1.2.2.2** Products in the system may be sorted with regard to several properties such as arrival time, average customer review, price, popularity and rating.
+  + **1.2.2.1** There exist system functions in order to filter products in the system according to:
+
+    * **1.2.2.1.1**  Average customer review of the product
+    * **1.2.2.1.2**  Vendor of the product
+    * **1.2.2.1.3**  Brand of the product
+    * **1.2.2.1.4**  Price range of the product
+
+  + **1.2.2.2** There exist system functions in order to filter products in the system according to:
+
+    * **1.2.2.2.1**  The rate of sale 
+    * **1.2.2.2.2**  Arrival time
+    * **1.2.2.2.3**  Price
+    * **1.2.2.2.4**  Average customer review
+    * **1.2.2.2.5**  Number of comments
+    * **1.2.2.2.6**  Rating
+
   + **1.2.2.3** The system shall provide a semantic search functionality which finds products and vendors based on contextual information that is given.
 
 * **1.2.3** Products in the system may be discovered in various categories such as electronics, books, clothing, sports etc.
