@@ -118,7 +118,9 @@
 
 * **1.1.8 Order**
 
-  + **1.1.8.1** Customers shall be able to see their active (not delivered) orders.
+  + **1.1.8.1** Customers shall be able to see their active (not delivered) orders with their status.
+    + **1.1.8.1.1** Status shall be "At store" or "At cargo".
+
   + **1.1.8.2** Customers shall be able to see their delivered orders with information according to:
 
     + **1.1.8.2.1** Order date
