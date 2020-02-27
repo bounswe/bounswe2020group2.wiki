@@ -70,10 +70,10 @@ __Time:__ 17:30 - 18:30
 
 |Id     | Who       | Task          | Deadline  |Issues |    
 |-------|:---------:|:--------------:|---------:|---------:|
-| 1     | **Özdeniz Dolu**       | Class arrangement         | 17.02.2020 Tuesday @23.59  |**-**|
+| 1     | **Özdeniz Dolu**       | Class arrangement         | 17.02.2020 Tuesday @23.59  |Completed.|
 | 2     | **Mehdi Saffar**       | Creation of Slack channels  | 17.02.2020 Monday @23.59  |[#1](https://github.com/bounswe/bounswe2020group2/issues/1)|
 | 2     | **Mehdi Saffar**       | Creation of README.md | 17.02.2020 Monday @23.59  |[#2](https://github.com/bounswe/bounswe2020group2/issues/2) |
-| 3     | **Furkan Nane, Mehmet Umut Öksüz**       | The design of meeting notes          | 17.02.2020 Monday @23.59  |**-** |
+| 3     | **Furkan Nane, Mehmet Umut Öksüz**       | The design of meeting notes          | 17.02.2020 Monday @23.59  |Completed. |
 | 4     | **Ömer Faruk Deniz, Hüseyin Seyyid Kaplan**       | The creation of labels          | 17.02.2020 Monday @23.59  | [#8](https://github.com/bounswe/bounswe2020group2/issues/8) |
 | 5     | **Aleyna Kara**       | Wiki Home Page           | 17.02.2020 Monday @23.59  |[#6](https://github.com/bounswe/bounswe2020group2/issues/6) |
 | 6     | **Hande Şirikçi , Alaaddin Furkan Varol**      | Wiki Structure           | 17.02.2020 Monday @23.59 |[#9](https://github.com/bounswe/bounswe2020group2/issues/9) |
