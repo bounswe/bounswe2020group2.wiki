@@ -202,9 +202,11 @@
 
 ## 2. Non-Functional requirements
 
+
 <ul>
 <details>
 <summary> <strong> 2.1. Availability and Accessibility </strong> </summary>
+
 
   + **2.1.1** The system should work on web browsers.
   + **2.1.2** The mobile app shall be developed natively for Android 7 and newer versions.
@@ -217,6 +219,7 @@
 <details>
 <summary> <strong>2.2. Performance </strong> </summary>
 
+
   + **2.2.1** System should be responsive (not making users wait too much for responses).
   + **2.2.2** Android application should be optimized well to work with lower hardware resources.
 
@@ -225,6 +228,7 @@
 <ul>
 <details>
 <summary> <strong>2.3. Security </strong> </summary>
+
 
   + **2.3.1** Authorization shall always be done in the server side.
   + **2.3.2** Passwords should be hashed and salted to prevent accounts to be stolen in a database injection.
@@ -235,6 +239,7 @@
 <ul>
 <details>
 <summary> <strong>2.4. Protocols and Privacy </strong> </summary>
+
 
   + **2.4.1** Rules defined by [GDPR](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32016R0679) and [KVKK](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf) and shall be followed strictly when developing the system.
   + **2.4.2** The implementation of the system should follow [the standards introduced by the World
