@@ -35,10 +35,60 @@ Whether the requirements can actually be implemented must be provided via the kn
 #### 3.4.5 Verifiability: 
 Requirements should be testable.
 
+# Requirements:
+
+## 1.Definition:
+**1.1** A condition or capability needed by a user to solve a problem or achieve an objective
+**1.2** A condition or capability that must be met or possessed by a system or system component to satisfy a contract, standard, specification or other formally imposed documents
+**1.3** A documented representation of a condition or capability as in 1.1 and 1.2.
+*(According to IEEE Standard 729)*
+
+## 2.Types:
+
+### 2.1. Functional Requirements:
+
+#### 2.1.1 Definition:
+
+These requirements are specified by users and shaped by demands of users from the system. While they are in both documents and contracts, showing the agreement of clients and developers before the development of the system is done, they are also seen as main features of the final product. There exist two types of functional requirements:
+
+##### 2.1.1.1 User Requirements
+##### 2.1.1.2 System Requirements
+
+#### 2.1.2 Ways:
+
+Some ways of describing the functional requirements are:
+
+**2.1.2.1** Natural language.
+
+**2.1.2.2** A structured or formatted language with no rigorous syntax.
+
+**2.1.2.3** A formal specification language with proper syntax.
+
+**2.1.2.4** Chart and tables. *(can be used for user requirements)*
+
+### 2.2 Non-functional Requirements:
+
+#### 2.2.1 Definition:
+
+These are requirements that specify criteria that can be used to judge the operation of a system, rather than specific behaviors.
+
+The issues that are dealt by non-functional requirements:
+
+##### 2.2.1.1 Portability
+##### 2.2.1.2 Security
+##### 2.2.1.3 Maintainability
+##### 2.2.1.4 Reliability
+##### 2.2.1.5 Scalability
+##### 2.2.1.6 Performance
+##### 2.2.1.7 Reusability
+##### 2.2.1.8 Flexibility
+
 > ### References:
 > * https://en.wikipedia.org/wiki/Use_case
 > * https://en.wikipedia.org/wiki/Software_requirements_specification
 > * https://medium.com/omarelgabrys-blog/requirements-engineering-requirements-validation-part-6-29778d7bde24
 > * https://www.tutorialspoint.com/software_engineering/software_requirements.htm
+> * https://www.geeksforgeeks.org/software-engineering-classification-of-software-requirements/
+> * https://en.wikipedia.org/wiki/Requirements_analysis
 
 
