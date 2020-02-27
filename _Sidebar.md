@@ -16,6 +16,8 @@
 ### 💻 Project
 
 * [Project Requirements](https://github.com/bounswe/bounswe2020group2/wiki/Project-Requirements)
+* User Scenarios
+  + [User scenario #1](https://github.com/bounswe/bounswe2020group2/wiki/User-Scenario-%231)
 
 ### 📆 Meeting Notes
 
