@@ -146,7 +146,7 @@
     * **1.2.2.1.3**  Brand of the product
     * **1.2.2.1.4**  Price range of the product
 
-  + **1.2.2.2** There exist system functions in order to filter products in the system according to:
+  + **1.2.2.2** There exist system functions in order to sort products in the system according to:
 
     * **1.2.2.2.1**  The rate of sale 
     * **1.2.2.2.2**  Arrival time
