@@ -23,7 +23,6 @@
 1. Vendor responds back with "There is a problem with the cargo company, we will give another guitar (same product brand and type) to the cargo for you" via direct message.
 ### Acceptance Criteria
 1. **(1.1.8.1)** Customers shall be able to see their active (not delivered) orders with their status.
-1. **(1.1.8.1)** Customers shall be able to see their active (not delivered) orders with their status.
 1. **(1.1.3.6)** Guest and Customer users shall be able to search a vendor by entering their name.
 1. **(1.1.3.4)** Guest and Customer users shall be able to see the comments about the vendors they searched.
 1. **(1.1.3.4)** Guest and Customer users shall be able to see the comments about the vendors they searched.
