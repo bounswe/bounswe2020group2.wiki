@@ -3,7 +3,7 @@
 * Architect
 * 32 years old
 * Has an old PC
-* Architecture design softwares does not run smooth enough on his current PC
+* Architecture design softwares do not run smooth enough on his current PC
 * Have been saving money to buy a better PC 
 
 ### Goal
