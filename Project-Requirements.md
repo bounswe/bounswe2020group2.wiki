@@ -115,6 +115,7 @@
 
   + **1.1.7.1** Customer users shall be able to add products to their carts to order the whole cart.
   + **1.1.7.2** Customer users shall be able to edit their shopping carts.
+  + **1.1.7.3** Customer users shall be able to view their shopping carts.
 
 * **1.1.8 Order**
 
