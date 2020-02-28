@@ -154,6 +154,10 @@
 
   + **1.1.11.1** Customers shall be able to rate every product they have "bought and recieved" and every vendor they have bought a product from.
 
+* **1.1.12 Purchase**
+
+  + **1.1.12.1** Customer users shall be able to signup to purchase the products in their shopping cart after they supply the information about their payment method.
+
 </details>
 </ul>
 <ul>
