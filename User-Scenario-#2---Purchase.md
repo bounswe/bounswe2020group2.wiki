@@ -14,15 +14,15 @@ Then buy one that fits his needs and budget.
 * Alper is already a registered user and logged in.
 
 ### Actions
-1. Goes to computers page.
-2. Filters by brand.
+1. Goes to Electronics -> Computers -> Notebooks page using navigation menu.
+2. Filters products by brand.
 3. Sorts by price, ascending.
 4. Goes to the page of a specific computer he wants to purchase.
 5. Looks at the rating of the product.
-6. Goes to the comments section and sees most is satisfied with this product.
+6. Goes to the comments section, reads some comments and sees most is satisfied with this product.
 7. Adds the product to the shopping cart.
 8. Goes to shopping cart page.
-9. Gives his credit card info and completes the purchase.
+9. Gives his address info for shipment and payment info then completes the purchase.
 
 ### Acceptance Criteria
 1. **(1.1.3.3.6)**      Guest and Customer users shall be able to see the information below about the products they searched: Product type
