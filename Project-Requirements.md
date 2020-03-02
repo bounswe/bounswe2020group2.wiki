@@ -298,7 +298,7 @@ Wide Web Consortium (W3C)](https://www.w3.org/standards/)
 
   + **2.5.1** System shall be deployed to Amazon EC2 servers or Digital Ocean.
   + **2.5.2** System shall be dockerized to ease development process.
-  + **2.5.2** System shall have periodic maintenance operations.
+  + **2.5.3** System shall have periodic maintenance operations.
 
 
 
