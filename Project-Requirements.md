@@ -243,10 +243,11 @@
 
 
 
-  + **2.1.1** The system should work on web browsers.
+  + **2.1.1** The system should work on wide range of web browsers(Chrome, Firefox, Safari, Microsoft Edge, Opera).
   + **2.1.2** The mobile app shall be developed natively for Android 7 and newer versions.
   + **2.1.3** Vendor users shall be able to provide their location through Google Maps during the signup process.
   + **2.1.4** Customer and Vendor users shall be able to verify their account via a link sent by the system to their e-mails.
+  + **2.1.5** Sign up via Google account shall be supported by the system.
 
 </details>
 </ul>
@@ -256,8 +257,8 @@
 
 
 
-  + **2.2.1** System should be responsive (not making users wait too much for responses).
-  + **2.2.2** Android application should be optimized well to work with lower hardware resources.
+  + **2.2.1** System should be responsive (5 seconds in the worst case).
+  + **2.2.2** Android application should be optimized well to work smoothly with lower hardware resources.
 
 </details>
 </ul>
@@ -267,9 +268,12 @@
 
 
 
-  + **2.3.1** Authorization shall always be done in the server side.
+  + **2.3.1** Authentication and authorization shall always be done in the server side.
   + **2.3.2** Passwords should be hashed and salted to prevent accounts to be stolen in a database injection.
   + **2.3.3** Input to the system shall be properly validated.
+  + **2.3.4** Sensitive data should always be encrypted in responses.
+  + **2.3.5** After 3 unsuccessful login attempts, owner of the account shall be informed via e-mail by the system.
+
 
 </details>
 </ul>
@@ -283,5 +287,18 @@
   + **2.4.2** The implementation of the system should follow [the standards introduced by the World
 Wide Web Consortium (W3C)](https://www.w3.org/standards/)
   + **2.4.3** W3C Activity Streams protocol should be supported by the system.
-  + **2.4.4** Privacy policy should be defined exactly and shown to users in registration process.
+  + **2.4.4** Privacy policy should be defined exactly and shown to users in registration process and users will be forced to accept it to complete registration.
+
+</details>
+</ul>
+<ul>
+<details>
+<summary> <strong> 2.5. Development and Publish </strong> </summary>
+
+
+  + **2.5.1** System shall be deployed to Amazon EC2 servers or Digital Ocean.
+  + **2.5.2** System shall be dockerized to ease development process.
+  + **2.5.2** System shall have periodic maintenance operations.
+
+
 
