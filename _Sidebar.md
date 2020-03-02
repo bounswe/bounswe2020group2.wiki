@@ -20,6 +20,9 @@
   + [User scenario #1: Tracking](https://github.com/bounswe/bounswe2020group2/wiki/User-Scenario-%231)
   + [User scenario #2: Purchasing](https://github.com/bounswe/bounswe2020group2/wiki/User-Scenario-%232---Purchase)
   + [User scenario #3: Searching](https://github.com/bounswe/bounswe2020group2/wiki/User-Scenario-%233:-Searching)
+* Mockups
+  + [Mockup For Scenario #1: Tracking](https://github.com/bounswe/bounswe2020group2/wiki/Tracking-Scenario-Mockup)
+
 
 ### 📆 Meeting Notes
 
