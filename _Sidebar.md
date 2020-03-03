@@ -22,7 +22,7 @@
   + [User scenario #3: Searching](https://github.com/bounswe/bounswe2020group2/wiki/User-Scenario-%233:-Searching)
 * Mockups
   + [Mockup For Scenario #1: Tracking](https://github.com/bounswe/bounswe2020group2/wiki/Tracking-Scenario-Mockup)
-  + [Mockup For Scenario #1: Tracking](https://github.com/bounswe/bounswe2020group2/wiki/Mockup-For-Scenario-%233:-Searching)
+  + [Mockup For Scenario #3: Searching](https://github.com/bounswe/bounswe2020group2/wiki/Mockup-For-Scenario-%233:-Searching)
 
 ### 📆 Meeting Notes
 
