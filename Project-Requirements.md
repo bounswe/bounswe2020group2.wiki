@@ -35,6 +35,8 @@
     - **1.1.1.1.1** Username
     - **1.1.1.1.2** Password
     - **1.1.1.1.3** E-mail
+    - **1.1.1.1.4** Name
+    - **1.1.1.1.5** Surname
 
   + **1.1.1.2** Customer, Vendor and Admin users shall be able to signup to the system via their Google account.
   + **1.1.1.3** Vendor users shall be able to provide their location through Google Maps during the signup process.
