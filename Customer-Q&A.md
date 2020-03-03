@@ -7,7 +7,7 @@
 * It is nice to have a customizable shop
 4. What type of payment methods shall vendors be able provide(debit card, direct transfer, credit card etc.)?
 * Credit card and debit card should be allowed without restriction. Customers should accept a form before payment guided by KVKK etc. Also there should be a terms of srevice during the registration process.
-5. -Is Username, Password, Email enough to sign up? Do we need maybe address or region?
+5. Is Username, Password, Email enough to sign up? Do we need maybe address or region?
 * Users must give their name and surname too. You should confirm e-mail to complete registration. Vendors may have multiple adresses.
 6. Avg customer review and rating is it the same?
 * Yes it is.
