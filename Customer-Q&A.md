@@ -19,3 +19,5 @@
 * Only users that the product is delivered to should be able to comment and rate
 10. Should any user be able to direct message any other user on the platform? Or is it only vendor-user?
 * Vendors can message customers and vice versa. Both customers and vendor should be able to message admins.
+11. Eleborate semantic search?
+* You should add semantic search to glossary and add where you will semantically search to requirements.
