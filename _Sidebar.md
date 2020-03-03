@@ -16,6 +16,8 @@
 ### 💻 Project
 
 * [Project Requirements](https://github.com/bounswe/bounswe2020group2/wiki/Project-Requirements)
+* [Customer Q&A](https://github.com/bounswe/bounswe2020group2/wiki/Customer-Q&A)
+
 * User Scenarios
   + [User scenario #1: Tracking](https://github.com/bounswe/bounswe2020group2/wiki/User-Scenario-%231)
   + [User scenario #2: Purchasing](https://github.com/bounswe/bounswe2020group2/wiki/User-Scenario-%232---Purchase)
