@@ -53,7 +53,7 @@ __Time:__ 17:00 - 18:00
 
 | Id |                  Who                   |                Task                 |                  Deadline |                  Issue(s) |
 |----|:--------------------------------------:|:-----------------------------------:|--------------------------:|--------------------------:|
-| 1  |            **Furkan Nane,Mehdi Saffar**             |         User Requirements          | 10.03.2020 Tuesday @23.59 |[#28](https://github.com/bounswe/bounswe2020group2/issues/28) |
+| 1  |            **Furkan Nane,Mehdi Saffar**             |         User Requirements          | 10.03.2020 Tuesday @23.59 |
 | 2  | **Ozdeniz Dolu,Hande Sirikci** |            System Requirements            | 10.03.2020 Tuesday @23.59 |
-| 3  |   **Burak Cetin**   |        Mock-up revision          |  10.03.2020 Friday @23.59 |[#23]
+| 3  |   **Burak Cetin**   |        Mock-up revision          |  10.03.2020 Friday @23.59 |
 
