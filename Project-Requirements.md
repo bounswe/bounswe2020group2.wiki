@@ -290,7 +290,7 @@
 Wide Web Consortium (W3C)](https://www.w3.org/standards/)
   + **2.4.3** W3C Activity Streams protocol should be supported by the system.
   + **2.4.4** Privacy policy should be defined exactly and shown to users in registration process and users will be forced to accept it to complete registration.
-
+  + **2.4.5** Distant sales contract should be defined clearly according to regulations, and customers shall be forced to accept it before purchasing any goods.
 </details>
 </ul>
 <ul>
@@ -300,7 +300,7 @@ Wide Web Consortium (W3C)](https://www.w3.org/standards/)
 
   + **2.5.1** System shall be deployed to Amazon EC2 servers or Digital Ocean.
   + **2.5.2** System shall be dockerized to ease development process.
-  + **2.5.3** System shall have periodic maintenance operations.
+  + **2.5.3** System shall have monthly periodic maintenance operations.
 
 
 
