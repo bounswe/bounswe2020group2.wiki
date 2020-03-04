@@ -43,11 +43,11 @@ __Time:__ 17:00 - 18:00
 
 **3.1** We choosed name as GetFlix together.
 
-**3.2** Revision of requirements will be done by Furkan Nane, Ozdeniz Dolu, Mehdi Saffar, Hande Sirikci.
+**3.2** Ozdeniz Dolu, Burak Cetin, Omer Faruk Deniz and Umut Oksuz will design logo for the project.
 
-**3.3** Burak Cetin will review the mock-ups.
+**3.3** Revision of requirements will be done by Furkan Nane, Ozdeniz Dolu, Mehdi Saffar, Hande Sirikci.
 
-**3.11** Mock-up part is partitioned into two tasks and one person from each scenario group will design, Burak Cetin will implement them.
+**3.4** Burak Cetin will review the mock-ups.
 
 ## 4. Action Items
 
@@ -56,4 +56,5 @@ __Time:__ 17:00 - 18:00
 | 1  |            **Furkan Nane,Mehdi Saffar**             |         User Requirements          | 10.03.2020 Tuesday @23.59 |
 | 2  | **Ozdeniz Dolu,Hande Sirikci** |            System Requirements            | 10.03.2020 Tuesday @23.59 |
 | 3  |   **Burak Cetin**   |        Mock-up revision          |  10.03.2020 Friday @23.59 |
+| 4  |   **Ozdeniz Dolu,Burak Cetin,Omer Faruk Deniz and Umut Oksuz**   |       Logo Design          |  10.03.2020 Friday @23.59 |
 
