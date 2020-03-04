@@ -41,7 +41,7 @@ __Time:__ 17:00 - 18:00
 
 ## 3. Discussion
 
-**3.1** We choosed name and logo together.
+**3.1** We choosed name as GetFlix together.
 
 **3.2** Revision of requirements will be done by Furkan Nane, Ozdeniz Dolu, Mehdi Saffar, Hande Sirikci.
 
