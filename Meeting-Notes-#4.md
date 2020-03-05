@@ -51,8 +51,8 @@ __Time:__ 17:00 - 18:00
 
 | Id |                             Who                              |            Task            |                  Deadline | Issue(s) |
 |----|:------------------------------------------------------------:|:--------------------------:|--------------------------:|-:|
-| 1  |                 **Furkan Nane,Mehdi Saffar**                 |  Review User Requirements  | 10.03.2020 Tuesday @23.59 |
-| 2  |                **Ozdeniz Dolu,Hande Sirikci**                | Review System Requirements | 10.03.2020 Tuesday @23.59 |
+| 1  |                 **Furkan Nane,Mehdi Saffar**                 |  Review User Requirements  | 10.03.2020 Tuesday @23.59 | [#34](https://github.com/bounswe/bounswe2020group2/issues/34)
+| 2  |                **Ozdeniz Dolu,Hande Sirikci**                | Review System Requirements | 10.03.2020 Tuesday @23.59 | 
 | 3  |                       **Burak Cetin**                        |      Mock-up revision      |  10.03.2020 Friday @23.59 |
-| 4  | **Ozdeniz Dolu,Burak Cetin,Omer Faruk Deniz and Umut Oksuz** |        Logo Design         |  10.03.2020 Friday @23.59 |
+| 4  | **Ozdeniz Dolu,Burak Cetin,Omer Faruk Deniz and Umut Oksuz** |        Logo Design         |  10.03.2020 Friday @23.59 | [#27](https://github.com/bounswe/bounswe2020group2/issues/27)
 
