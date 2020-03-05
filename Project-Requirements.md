@@ -47,6 +47,7 @@
   + **1.1.1.2** Customer, Vendor and Admin users shall be able to signup to the system via their Google account.
   + **1.1.1.3** Vendor users shall be able to provide their location through Google Maps during the signup process.
   + **1.1.1.4** Customer and Vendor users shall verify their account via a link sent by the system to their e-mails before being apply to checkout a cart.
+  + **1.1.1.5** Guest users who wish to signup must read and accept the Terms of Services before being able to signup.
 
 * **1.1.2 Login**
 
