@@ -29,8 +29,6 @@ __Time:__ 17:00 - 18:00
 
 * [ ] Tuna Çetindamar *(No contact.)*
 
- 
-
 ## 2. Agenda
 
 **2.1** Finding a project name and logo.
@@ -41,7 +39,7 @@ __Time:__ 17:00 - 18:00
 
 ## 3. Discussion
 
-**3.1** We choosed name as GetFlix together.
+**3.1** We chose the name of the project together. It will be called Getflix.
 
 **3.2** Ozdeniz Dolu, Burak Cetin, Omer Faruk Deniz and Umut Oksuz will design logo for the project.
 
@@ -51,10 +49,10 @@ __Time:__ 17:00 - 18:00
 
 ## 4. Action Items
 
-| Id |                  Who                   |                Task                 |                  Deadline |                  Issue(s) |
-|----|:--------------------------------------:|:-----------------------------------:|--------------------------:|--------------------------:|
-| 1  |            **Furkan Nane,Mehdi Saffar**             |         User Requirements          | 10.03.2020 Tuesday @23.59 |
-| 2  | **Ozdeniz Dolu,Hande Sirikci** |            System Requirements            | 10.03.2020 Tuesday @23.59 |
-| 3  |   **Burak Cetin**   |        Mock-up revision          |  10.03.2020 Friday @23.59 |
-| 4  |   **Ozdeniz Dolu,Burak Cetin,Omer Faruk Deniz and Umut Oksuz**   |       Logo Design          |  10.03.2020 Friday @23.59 |
+| Id |                             Who                              |            Task            |                  Deadline | Issue(s) |
+|----|:------------------------------------------------------------:|:--------------------------:|--------------------------:|-:|
+| 1  |                 **Furkan Nane,Mehdi Saffar**                 |  Review User Requirements  | 10.03.2020 Tuesday @23.59 |
+| 2  |                **Ozdeniz Dolu,Hande Sirikci**                | Review System Requirements | 10.03.2020 Tuesday @23.59 |
+| 3  |                       **Burak Cetin**                        |      Mock-up revision      |  10.03.2020 Friday @23.59 |
+| 4  | **Ozdeniz Dolu,Burak Cetin,Omer Faruk Deniz and Umut Oksuz** |        Logo Design         |  10.03.2020 Friday @23.59 |
 
