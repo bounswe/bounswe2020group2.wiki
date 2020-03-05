@@ -15,7 +15,12 @@
 * **Admin:** a registered user who manages or organizes the platform
 * **List:** a list of products that is created by a user
 * **Shopping Cart:** a section where the users add products they want to buy and checkout all together, analogous to a real shopping cart.
-* **Semantic Search:** a type of search where the contextual information is prioritized over the exact sentence that is being searched.
+* **Semantic Search:** a type of search where the contextual information is prioritized over the exact sentence that is being searched. The given string is searched in the following fields:
+    - Product Title
+    - Product Description
+    - Product Details
+
+    Writing `cat food` in the search might also give search results about `dog food` since `cat` and `dog` are similar to each other semantically (both are domestic animals)
 * **Order:** an order contains information about a purchase of a list of products that were in the shopping cart.
 * **Active order:** an order whose payment has been done and is being processed to be delivered
 * **Delivered order:** an order that has been processed and delivered to the customer
@@ -23,6 +28,7 @@
 # Requirements
 
 ## 1. Functional requirements
+
 
 <ul>
 <details>
@@ -40,7 +46,7 @@
 
   + **1.1.1.2** Customer, Vendor and Admin users shall be able to signup to the system via their Google account.
   + **1.1.1.3** Vendor users shall be able to provide their location through Google Maps during the signup process.
-  + **1.1.1.4** Customer and Vendor users shall be able to verify their account via a link sent by the system to their e-mails.
+  + **1.1.1.4** Customer and Vendor users shall verify their account via a link sent by the system to their e-mails before being apply to checkout a cart.
 
 * **1.1.2 Login**
 
@@ -51,59 +57,62 @@
 
 * **1.1.3 Search**
 
-  + **1.1.3.1 Filter**
+  * **1.1.3.1**  Guest and Customer users shall be able to perform a semantic search for a product
 
-    * **1.1.3.1.1** Guest and Customer users shall be able to filter the products according to:  
+  + **1.1.3.2 Filter**
+
+    * **1.1.3.2.1** Guest and Customer users shall be able to filter the products according to:  
      
-      * **1.1.3.1.1.1**  Average customer review of the product
-      * **1.1.3.1.1.2**  Vendor of the product
-      * **1.1.3.1.1.3**  Brand of the product
-      * **1.1.3.1.1.4**  Price range of the product
+      * **1.1.3.2.1.1**  Product's Average customer review (Product rating)
+      * **1.1.3.2.1.2**  Product vendor
+      * **1.1.3.2.1.3**  Product brand
+      * **1.1.3.2.1.4**  Product price range
 
-  + **1.1.3.2 Sort**
+  + **1.1.3.3 Sort**
 
-    - **1.1.3.2.1** Guest and Customer users shall be able to sort the products according to:  
+    - **1.1.3.3.1** Guest and Customer users shall be able to sort the products according to:  
 
-      * **1.1.3.2.1.1**  Best sellers
-      * **1.1.3.2.1.2**  Newest arrivals
-      * **1.1.3.2.1.3**  Price
-      * **1.1.3.2.1.4**  Average customer review
-      * **1.1.3.2.1.5**  Number of comments
-      * **1.1.3.2.1.6**  Rating
+      * **1.1.3.3.1.1**  Best sellers
+      * **1.1.3.3.1.2**  Newest arrivals
+      * **1.1.3.3.1.3**  Price
+      * **1.1.3.3.1.4**  Average customer review (Rating)
+      * **1.1.3.3.1.5**  Number of comments
 
-  + **1.1.3.3** Guest and Customer users shall be able to see the information below about the products they searched:
+  + **1.1.4.3** Guest and Customer users shall be able to see the information below about the products they searched:
 
-      * **1.1.3.3.1**  Price
-      * **1.1.3.3.2**  Average Customer Review
-      * **1.1.3.3.3**  Picture of the product
-      * **1.1.3.3.4**  Vendor of the product
-      * **1.1.3.3.5**  Comments about the product
-      * **1.1.3.3.6**  Product type
+      * **1.1.3.4.1**  Product type
+      * **1.1.3.4.2**  Product picture
+      * **1.1.3.4.3**  Price
+      * **1.1.3.4.4**  Product vendor
+      * **1.1.3.4.5**  Average Customer Review (Rating)
+      * **1.1.3.4.6**  Comments about the product
       
   
-  + **1.1.3.4** Guest and Customer users shall be able to see the information below about the vendors they searched:
+  + **1.1.3.5** Guest and Customer users shall be able to see the information below about the vendors they searched:
 
-      * **1.1.3.4.1**  Company name or personal name
-      * **1.1.3.4.2**  Company logo picture or personal picture
-      * **1.1.3.4.3**  Average Customer Review
-      * **1.1.3.4.4**  Products of this vendor
-      * **1.1.3.4.5**  Comments about the vendor
+      * **1.1.3.5.1**  Company name or personal name
+      * **1.1.3.5.2**  Company logo picture or personal picture
+      * **1.1.3.5.3**  Average customer review (Rating)
+      * **1.1.3.5.4**  Products of this vendor
+      * **1.1.3.5.5**  Comments about the vendor
  
+  + **1.1.3.6** Guest and Customer users shall be able to search a product by entering their name or type.
 
-  + **1.1.3.5** Guest and Customer users shall be able to search a product by entering their name or type.
-
-  + **1.1.3.6** Guest and Customer users shall be able to search a vendor by entering their name.
-
-   
+  + **1.1.3.7** Guest and Customer users shall be able to search a vendor by entering their name.
 
 * **1.1.4 Product Details**
 
-  + **1.1.4.1** Guest and Customer users shall be able to see a product's or a vendor's information even if they did not search for the product. **1.1.3.3** and **1.1.3.4** specifies which information users shall be able to see.
+  + **1.1.4.1** Guest and Customer users shall be able to see a product's or a vendor's information even if they did not search for the product. **1.1.3.3** and **1.1.3.4** specifies what information users shall be able to see.
+
+  + **1.1.4.2** Vendor users shall be able to update the product's detail information
 
 * **1.1.5 Comment**
 
-  + **1.1.5.1** Customer users shall be able to comment on a product or a vendor.
-  + **1.1.5.2** Guest and Customer users shall be able to see the comments about a product or a vendor.
+  + **1.1.5.1** Customer users shall be able to comment on a product only if they have purchased that product.
+  + **1.1.5.1** Customer users shall be able to comment on a vendor only if they have purchased a product from that vendor.
+  + **1.1.5.2** All users shall be able to see the comments about a product or a vendor.
+  + **1.1.5.3** Vendor users shall be able to reply to comments.
+  + **1.1.5.4** Customer users shall be able to like or dislike comments.
 
 * **1.1.6 List**
 
@@ -115,33 +124,29 @@
 
 * **1.1.7 Shopping Cart**
 
-  + **1.1.7.1** Customer users shall be able to add products to their carts to order the whole cart.
-  + **1.1.7.2** Customer users shall be able to edit their shopping carts.
-  + **1.1.7.3** Customer users shall be able to view their shopping carts.
+  + **1.1.7.1** Guest and Customer users shall be able to add products to their shopping carts.
+  + **1.1.7.2** Guest and Customer users shall be able to edit their shopping carts.
+  + **1.1.7.3** Guest and Customer users shall be able to view their shopping carts.
+  + **1.1.7.4** Guest users shall be able to checkout their shopping cart only after creating a Customer user account with a quick registration option.
+  + **1.1.7.5** Customer users shall be able to checkout their shopping cart only after verifying their account.
 
 * **1.1.8 Order**
 
   + **1.1.8.1** Customers shall be able to see their active (not delivered) orders with their status.
-    + **1.1.8.1.1** Status shall be "At store" or "At cargo".
+    + **1.1.8.1.1** Status shall be `At store` or `At cargo`.
 
-  + **1.1.8.2** Customers shall be able to see their delivered orders with information according to:
+  + **1.1.8.2.1** Guest and Customers shall be able to see their delivered orders with information according to:
 
     + **1.1.8.2.1** Order date
     + **1.1.8.2.2** Selling price
-    + **1.1.8.2.3** Cargo information
-    + **1.1.8.2.4** Delivery date
+    + **1.1.8.2.3** Cargo tracking ID
+    + **1.1.8.2.4** Cargo tracking link
+    + **1.1.8.2.5** Estimated delivery date
 
   + **1.1.8.3** Customers shall be able to cancel their active orders.
   + **1.1.8.4** Customers shall be able to return their delivered orders.
   + **1.1.8.5** Customers shall be able to see the total amount they spent on orders.
-  + **1.1.8.6** Vendors shall be able to see their delivered orders with information according to:
-
-    + **1.1.8.6.1** Order date
-    + **1.1.8.6.2** Selling price
-    + **1.1.8.6.3** Cargo information
-    + **1.1.8.6.4** Delivery date
-
-  + **1.1.8.7** Vendors shall be able to cancel an order during the order processing stage when vendors face a problem related to their order.
+  + **1.1.8.6** Vendors shall be able to cancel an order during the order processing stage when vendors face a problem related to their order.
 
 * **1.1.9 Direct Messaging**
 
@@ -155,11 +160,26 @@
 
 * **1.1.11 Customer Review**
 
-  + **1.1.11.1** Customers shall be able to rate every product they have "bought and recieved" and every vendor they have bought a product from.
+  + **1.1.11.1** Customers shall be able to rate a product they have "bought and received".
+  + **1.1.11.2** Customers shall be able to rate a vendor from which they have "bought and received" a product.
 
 * **1.1.12 Purchase**
 
-  + **1.1.12.1** Customer users shall be able to purchase the products in their shopping cart after they supply the information about their payment method.
+  + **1.1.12.1** Customer users shall be able to purchase the products in their shopping cart by using one of the following payment methods:.
+    + **1.1.12.1.1** Debit card
+    + **1.1.12.1.2** Credit card
+
+  + **1.1.12.2** Customer users shall agree to the contract of sale before proceeding with the payment.
+  + **1.1.12.3** Customer users shall know if the payment is successfully completed or not.
+
+* **1.1.11 Online Shop**
+  + **1.1.11.1** Vendor users shall be able to open an online shop
+    + **1.1.11.1.1** Vendor users shall be able to put the following information in their online shop:
+        + **1.1.11.1.1.1** Vendor information
+        + **1.1.11.1.1.2** Active products
+        + **1.1.11.1.1.3** Location of physical stores (if any)
+    + **1.1.11.1.2** (Optional) Vendor users shall be able to customize the online shop to their liking. 
+
 
 </details>
 </ul>
