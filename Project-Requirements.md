@@ -60,9 +60,9 @@
 
   * **1.1.3.1**  Guest and Customer users shall be able to perform a semantic search for a product over:
       * **1.1.3.1.1** Name of the product
-      * **1.1.3.1.1** Description of the product
-      * **1.1.3.1.1** Type of the product
-      * **1.1.3.1.1** Vendor of the product
+      * **1.1.3.1.2** Description of the product
+      * **1.1.3.1.3** Type of the product
+      * **1.1.3.1.4** Vendor of the product
 
   + **1.1.3.2 Filter**
 
