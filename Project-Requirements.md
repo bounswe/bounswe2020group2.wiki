@@ -62,6 +62,7 @@
       * **1.1.3.1.1** Name of the product
       * **1.1.3.1.1** Description of the product
       * **1.1.3.1.1** Type of the product
+      * **1.1.3.1.1** Vendor of the product
 
   + **1.1.3.2 Filter**
 
