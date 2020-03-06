@@ -58,7 +58,10 @@
 
 * **1.1.3 Search**
 
-  * **1.1.3.1**  Guest and Customer users shall be able to perform a semantic search for a product
+  * **1.1.3.1**  Guest and Customer users shall be able to perform a semantic search for a product over:
+      * **1.1.3.1.1** Name of the product
+      * **1.1.3.1.1** Description of the product
+      * **1.1.3.1.1** Type of the product
 
   + **1.1.3.2 Filter**
 
@@ -87,6 +90,7 @@
       * **1.1.3.4.4**  Product vendor
       * **1.1.3.4.5**  Average Customer Review (Rating)
       * **1.1.3.4.6**  Comments about the product
+      * **1.1.3.4.6**  Description about the product
       
   
   + **1.1.3.5** Guest and Customer users shall be able to see the information below about the vendors they searched:
@@ -171,7 +175,7 @@
     + **1.1.12.1.2** Credit card
 
   + **1.1.12.2** Customer users shall agree to the contract of sale before proceeding with the payment.
-  + **1.1.12.3** Customer users shall know if the payment is successfully completed or not.
+  + **1.1.12.3** Customer users shall be able to see if the payment is successfully completed or not.
 
 * **1.1.11 Online Shop**
   + **1.1.11.1** Vendor users shall be able to open an online shop
@@ -179,7 +183,7 @@
         + **1.1.11.1.1.1** Vendor information
         + **1.1.11.1.1.2** Active products
         + **1.1.11.1.1.3** Location of physical stores (if any)
-    + **1.1.11.1.2** (Optional) Vendor users shall be able to customize the online shop to their liking. 
+    + **1.1.11.1.2** Vendor users should be able to customize the online shop to their liking. 
 
 
 </details>
