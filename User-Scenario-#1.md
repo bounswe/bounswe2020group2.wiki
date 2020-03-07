@@ -6,6 +6,8 @@
 * University student
 * Living in Istanbul
 * Guitar lover
+### User Story
+* Ergin is a university student who loves to play guitar. One day his guitar breaks down and he needs another guitar. Ergin searches internet sites to order a guitar and he finds out that Getflix is one of the best e-commerce platforms so he decides that he will buy his new guitar from Getflix. Ergin orders a guitar but after five days he starts to get worried because he reckons there is a problem with delivery. Since he doesn't want his guitar to get lost he is ready to contact the vendor about the situation.
 ### Preconditions
 * Ergin is already registered and logged in to the system.
 * He successfully ordered a guitar
