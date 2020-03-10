@@ -250,10 +250,10 @@
 * **1.2.10** Notification functionality
 
   + **1.2.10.1** The system shall notify users of direct messages.
-  + **1.2.10.2** The system shall, if requested, notify users of price changes.
-  + **1.2.10.3** The system shall, if it is set, notify users of price alarms.
+  + **1.2.10.2** The system shall -if requested- notify users of price changes.
+  + **1.2.10.3** The system shall -if it is set- notify users of price alarms.
   + **1.2.10.4** The system shall notify users of changes in order status.
-  + **1.2.10.5** The system shall, if requested, notify users of sales and campaigns.
+  + **1.2.10.5** The system shall -if requested- notify users of sales and campaigns.
 
 * **1.2.11** Recommendation functionality
 
