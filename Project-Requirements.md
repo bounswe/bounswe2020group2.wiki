@@ -197,6 +197,8 @@
 
   + **1.2.1.1** The system provides a conventional signup functionality.
   + **1.2.1.2** The system provides signup functionality via Google accounts, for both customers and vendors.
+  + **1.2.1.3** The system shall only let confirmed users make transactions. Confirmation is via Google or e-mail.
+  + **1.2.1.4** The system shall only accept signups where Terms of Services is accepted by the user.
 
 * **1.2.2** Search functionality
 
@@ -214,9 +216,8 @@
     * **1.2.2.2.3**  Price
     * **1.2.2.2.4**  Average customer review
     * **1.2.2.2.5**  Number of comments
-    * **1.2.2.2.6**  Rating
 
-  + **1.2.2.3** The system shall provide a semantic search functionality which finds products and vendors based on contextual information that is given.
+  + **1.2.2.3** The system shall provide a semantic search functionality which finds products and vendors based on contextual information. Which means search terms can appear in Product Title, Product Description and Product Details
 
 * **1.2.3** Products in the system may be discovered in various categories such as electronics, books, clothing, sports etc.
 * **1.2.4** The system shall distinguish between same products that are sold by different vendors.
@@ -238,7 +239,7 @@
 
     - **1.2.8.1.1** Order date
     - **1.2.8.1.2** Product price
-    - **1.2.8.1.3** Cargo information
+    - **1.2.8.1.3** Cargo information (Cargo tracking ID and a link to the tracking page)
     - **1.2.8.1.4** Delivery date
     - **1.2.8.1.5** Order status
 
@@ -258,6 +259,12 @@
 
   + **1.2.11.1** The system shall recommend certain products to the users based on their interactions on the platform.
 
+* **1.2.12** Direct Messaging Functionality
+  + **1.2.12.1** The system shall provide direct messaging functionality between customers and vendors.
+  + **1.2.12.2** The system shall provide direct messaging functionality between non-admin users and registered users for support.
+
+* **1.2.13** The system provides a like and comment functionality but only to the users whose products has been delivered.
+* **1.2.14** The system shall make transactions of customers via Credit Card and Debit Card.
 </details>
 </ul>
 
