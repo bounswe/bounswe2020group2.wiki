@@ -47,7 +47,7 @@ __Time:__ 18:00 - 19:00
 
 | Id |                             Who                              |            Task            |                  Deadline | Issue(s) |
 |----|:------------------------------------------------------------:|:--------------------------:|--------------------------:|-:|
-| 1  |                 **Furkan Nane, Hande Sirikci and Furkan Varol**         |  Class Diagram  | 15.03.2020 Tuesday @23.59 | [#34](https://github.com/bounswe/bounswe2020group2/issues/34)
+| 1  |                 **Furkan Nane, Hande Sirikci, Furkan Varol and Aleyna Karra**         |  Class Diagram  | 15.03.2020 Tuesday @23.59 | [#34](https://github.com/bounswe/bounswe2020group2/issues/34)
 | 2  |                ** Mehdi Saffar,Huseyin Seyyid Kaplan and Omer Faruk Deniz**     | Use Case Diagram | 15.03.2020 Tuesday @23.59 | 
 | 3  |         **Ozdeniz Dolu,Umut Oksuz,Burak Cetin**           |     Sequence Diagram      |  15.03.2020 Friday @23.59 |
 
