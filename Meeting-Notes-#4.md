@@ -9,7 +9,7 @@ __Time:__ 17:00 - 18:00
 
 * [ ] Alaaddin Furkan Varol
 
-* [ ] Aleyna Kara
+* [ ] Aleyna Kara  *(At conference.)*
 
 * [x] Burak Çetin 
 
@@ -41,18 +41,18 @@ __Time:__ 17:00 - 18:00
 
 **3.1** We chose the name of the project together. It will be called Getflix.
 
-**3.2** Ozdeniz Dolu, Burak Cetin, Omer Faruk Deniz and Umut Oksuz will design logo for the project.
+**3.2** Özdeniz Dolu, Burak Çetin, Ömer Faruk Deniz and Umut Öksüz will design logo for the project.
 
-**3.3** Revision of requirements will be done by Furkan Nane, Ozdeniz Dolu, Mehdi Saffar, Hande Sirikci.
+**3.3** Revision of requirements will be done by Furkan Nane, Özdeniz Dolu, Mehdi Saffar, Hande Şirikçi.
 
-**3.4** Burak Cetin will review the mock-ups.
+**3.4** Burak Çetin will review the mock-ups.
 
 ## 4. Action Items
 
 | Id |                             Who                              |            Task            |                  Deadline | Issue(s) |
 |----|:------------------------------------------------------------:|:--------------------------:|--------------------------:|-:|
-| 1  |                 **Furkan Nane,Mehdi Saffar**                 |  Review User Requirements  | 10.03.2020 Tuesday @23.59 | [#34](https://github.com/bounswe/bounswe2020group2/issues/34)
-| 2  |                **Ozdeniz Dolu,Hande Sirikci**                | Review System Requirements | 10.03.2020 Tuesday @23.59 | 
-| 3  |                       **Burak Cetin**                        |      Mock-up revision      |  10.03.2020 Friday @23.59 |
-| 4  | **Ozdeniz Dolu,Burak Cetin,Omer Faruk Deniz and Umut Oksuz** |        Logo Design         |  10.03.2020 Friday @23.59 | [#27](https://github.com/bounswe/bounswe2020group2/issues/27)
+| 1  |                 **Furkan Nane, Mehdi Saffar**                 |  Review User Requirements  | 10.03.2020 Tuesday @23.59 | [#34](https://github.com/bounswe/bounswe2020group2/issues/34)
+| 2  |                **Özdeniz Dolu, Hande Şirikçi**                | Review System Requirements | 10.03.2020 Tuesday @23.59 | 
+| 3  |                       **Burak Çetin**                        |      Mock-up Revision      |  10.03.2020 Friday @23.59 |
+| 4  | **Özdeniz Dolu, Burak Çetin, Ömer Faruk Deniz and Umut Öksüz** |        Logo Design         |  10.03.2020 Friday @23.59 | [#27](https://github.com/bounswe/bounswe2020group2/issues/27)
 
