@@ -37,18 +37,18 @@ __Time:__ 18:00 - 19:00
 
 ## 3. Discussion
 
-**3.1** Furkan Nane, Hande Sirikci and Furkan Varol are responsible for Class diagrams.
+**3.1** Furkan Nane, Hande Şirikçi, Furkan Varol and Aleyna Kara are responsible for Class Diagram.
 
-**3.2** Mehdi Saffar, Huseyin Seyyid Kaplan and Omer Faruk Deniz are responsible for Use Case Diagram.
+**3.2** Mehdi Saffar, Hüseyin Seyyid Kaplan and Ömer Faruk Deniz are responsible for Use Case Diagram.
 
-**3.3**  are responsible for Sequence Diagram.
+**3.3** Özdeniz Dolu and Burak Çetin are responsible for Sequence Diagram.
 
 ## 4. Action Items
 
 | Id |                             Who                              |            Task            |                  Deadline | Issue(s) |
 |----|:------------------------------------------------------------:|:--------------------------:|--------------------------:|-:|
-| 1  |                 **Furkan Nane, Hande Sirikci, Furkan Varol and Aleyna Karra**         |  Class Diagram  | 15.03.2020 Tuesday @23.59 | [#38](https://github.com/bounswe/bounswe2020group2/issues/38)
-| 2  |                **Mehdi Saffar,Huseyin Seyyid Kaplan and Omer Faruk Deniz**     | Use Case Diagram | 15.03.2020 Tuesday @23.59 | 
-| 3  |         **Ozdeniz Dolu,Umut Oksuz,Burak Cetin**           |     Sequence Diagram      |  15.03.2020 Friday @23.59 |
+| 1  |                 **Furkan Nane, Hande Şirikçi, Furkan Varol and Aleyna Kara**         |  Class Diagram  | 15.03.2020 Sunday @23.59 | [#38](https://github.com/bounswe/bounswe2020group2/issues/38)
+| 2  |                **Mehdi Saffar, Hüseyin Seyyid Kaplan and Ömer Faruk Deniz**     | Use Case Diagram | 15.03.2020 Sunday @23.59 | 
+| 3  |         **Özdeniz Dolu, Umut Öksüz, Burak Çetin**           |     Sequence Diagram      |  16.03.2020 Monday @23.59 |
 
 
