@@ -83,7 +83,7 @@
       * **1.1.3.3.1.4**  Average customer review (Rating)
       * **1.1.3.3.1.5**  Number of comments
 
-  + **1.1.4.3** Guest and Customer users shall be able to see the information below about the products they searched:
+  + **1.1.3.4** Guest and Customer users shall be able to see the information below about the products they searched:
 
       * **1.1.3.4.1**  Product type
       * **1.1.3.4.2**  Product picture
@@ -108,7 +108,7 @@
 
 * **1.1.4 Product Details**
 
-  + **1.1.4.1** Guest and Customer users shall be able to see a product's or a vendor's information even if they did not search for the product. **1.1.3.3** and **1.1.3.4** specifies what information users shall be able to see.
+  + **1.1.4.1** Guest and Customer users shall be able to see a product's or a vendor's information even if they did not search for the product. **1.1.3.4** and **1.1.3.5** specifies what information users shall be able to see.
 
   + **1.1.4.2** Vendor users shall be able to update the product's detail information
 
