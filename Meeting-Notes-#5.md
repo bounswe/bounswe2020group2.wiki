@@ -50,5 +50,6 @@ __Time:__ 18:00 - 19:00
 | 1  |                 **Furkan Nane, Hande Şirikçi, Furkan Varol and Aleyna Kara**         |  Class Diagram  | 15.03.2020 Sunday @23.59 | [#38](https://github.com/bounswe/bounswe2020group2/issues/38)
 | 2  |                **Mehdi Saffar, Hüseyin Seyyid Kaplan and Ömer Faruk Deniz**     | Use Case Diagram | 15.03.2020 Sunday @23.59 | 
 | 3  |         **Özdeniz Dolu, Umut Öksüz, Burak Çetin**           |     Sequence Diagram      |  16.03.2020 Monday @23.59 |
+| 4  |         **Aleyna Kara**           |    Tracking Mockup      |  16.03.2020 Monday @23.59 | [#39](https://github.com/bounswe/bounswe2020group2/issues/39)
 
 
