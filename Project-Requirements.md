@@ -7,23 +7,26 @@
 
 # Glossary
 
-* **User:** a person who is using this application or web service
-* **Product:** a thing that can be bought and sold
-* **Customer:** a registered user who wants to buy some products
-* **Vendor:** a registered user who wants to sell some products
-* **Guest:** an unregistered user who wants to look for some products
+* **Active order:** an order whose payment has been done and is being processed to be delivered
 * **Admin:** a registered user who manages or organizes the platform
+* **Customer:** a registered user who wants to buy some products
+* **Delivered order:** an order that has been processed and delivered to the customer
+* **Google signup**: a signup method where the user uses their existing Google account to signup.
+* **Guest:** an unregistered user who wants to look for some products
 * **List:** a list of products that is created by a user
-* **Shopping Cart:** a section where the users add products they want to buy and checkout all together, analogous to a real shopping cart.
+* **Order:** an order contains information about a purchase of a list of products that were in the shopping cart.
+* **Product:** a thing that can be bought and sold
+* **Quick Registration**: when a Guest user attempts to checkout their shopping cart, the system asks the user to signup (through a popup/modal form) before being able to continue with the checkout process. This lets the user proceed with the checkout smoothly without any hassle.
+* **Regular signup**: a signup method where the user enters their information manually
 * **Semantic Search:** a type of search where the contextual information is prioritized over the exact sentence that is being searched. The given string is searched in the following fields:
-    - Product Title
     - Product Description
     - Product Details
-
+    - Product Title
     Writing `cat food` in the search might also give search results about `dog food` since `cat` and `dog` are similar to each other semantically (both are domestic animals)
-* **Order:** an order contains information about a purchase of a list of products that were in the shopping cart.
-* **Active order:** an order whose payment has been done and is being processed to be delivered
-* **Delivered order:** an order that has been processed and delivered to the customer
+* **Shopping Cart:** a section where the users add products they want to buy and checkout all together, analogous to a real shopping cart.
+* **User:** a person who is using this application or web service
+* **Vendor:** a registered user who wants to sell some products
+* **Verified Account**: is an account whose email has been verified to be valid. When the user signs up and enters their email address, they receive an email from the system asking them to click on a link. By clicking on that link, the user has proven that the email account is valid and reachable by the user.
 
 # Requirements
 
@@ -36,22 +39,30 @@
 
 * **1.1.1 Signup**
 
-  + **1.1.1.1** Customer and Vendor users shall be able to signup to the system by providing their:
+  + **1.1.1.1** Customer, Vendor users shall be able to signup to the system via one of the following methods:
 
-    - **1.1.1.1.1** Username
-    - **1.1.1.1.2** Password
-    - **1.1.1.1.3** E-mail
-    - **1.1.1.1.4** Name
-    - **1.1.1.1.5** Surname
+    - **1.1.1.1.1** Regular signup
+    - **1.1.1.1.2** Google signup
 
-  + **1.1.1.2** Customer, Vendor and Admin users shall be able to signup to the system via their Google account.
-  + **1.1.1.3** Vendor users shall be able to provide their location through Google Maps during the signup process.
-  + **1.1.1.4** Customer and Vendor users shall verify their account via a link sent by the system to their e-mails before being apply to checkout a cart.
-  + **1.1.1.5** Guest users who wish to signup must read and accept the Terms of Services before being able to signup.
+  + **1.1.1.2** Customer, Vendor and Admin users shall be able to use regular signup by providing the following required information:
+
+    - **1.1.1.2.1** Username
+    - **1.1.1.2.2** Password
+    - **1.1.1.2.3** E-mail
+    - **1.1.1.2.4** Name
+    - **1.1.1.2.5** Surname
+
+  + **1.1.1.3** Vendor users shall enter at least one location, while Customer shall be able to enter at most one location if they wish to
+
+  + **1.1.1.4** Customer and Vendor users shall verify their account via a link sent by the system to their e-mail account before being able to checkout a cart.
+
+  + **1.1.1.5** Guest users must read and accept the Terms of Services to be able to sign up.
 
 * **1.1.2 Login**
 
-  + **1.1.2.1** Customer, Vendor and Admin users shall be able to login to the system by their google account or entering their:
+  + **1.1.2.1** Customer, Vendor and Admin users who signed up with their Google account shall be able to login with their Google account
+
+  + **1.1.2.2** Customer, Vendor and Admin users who signed up with a regular signup shall be able to login by providing the following information.
 
     - **1.1.2.1.1** Username
     - **1.1.2.1.2** Password
@@ -112,6 +123,10 @@
 
   + **1.1.4.2** Vendor users shall be able to update the product's detail information
 
+  + **1.1.4.3** Vendor users shall specify the stock information of a product. This requires:
+    - Stock status information: `Available`, `Out of Stock`, `Online only`
+    - Locations to which the product is deliverable.
+
 * **1.1.5 Comment**
 
   + **1.1.5.1** Customer users shall be able to comment on a product only if they have purchased that product.
@@ -126,15 +141,14 @@
   + **1.1.6.2** Customer users shall be able to name their lists.
   + **1.1.6.3** Customer users shall be able to edit their lists.
   + **1.1.6.4** Customer users shall be able to delete their lists.
-  + **1.1.6.5** Customer users shall be able to keep their lists private. 
 
 * **1.1.7 Shopping Cart**
 
   + **1.1.7.1** Guest and Customer users shall be able to add products to their shopping carts.
   + **1.1.7.2** Guest and Customer users shall be able to edit their shopping carts.
   + **1.1.7.3** Guest and Customer users shall be able to view their shopping carts.
-  + **1.1.7.4** Guest users shall be able to checkout their shopping cart only after creating a Customer user account with a quick registration option.
-  + **1.1.7.5** Customer users shall be able to checkout their shopping cart only after verifying their account.
+  + **1.1.7.4** Guest users shall be able to checkout their shopping cart only after creating a Customer user account with a Quick registration option.
+  + **1.1.7.5** Customer users shall be able to checkout their shopping cart only after verifying their account. Please look at **1.1.1.4** and the glossary for details about Account verification.
 
 * **1.1.8 Order**
 
@@ -149,10 +163,12 @@
     + **1.1.8.2.4** Cargo tracking link
     + **1.1.8.2.5** Estimated delivery date
 
-  + **1.1.8.3** Customers shall be able to cancel their active orders.
+  + **1.1.8.3** Customers shall be able to cancel their active orders that have the `At store` status.
   + **1.1.8.4** Customers shall be able to return their delivered orders.
   + **1.1.8.5** Customers shall be able to see the total amount they spent on orders.
-  + **1.1.8.6** Vendors shall be able to cancel an order during the order processing stage when vendors face a problem related to their order.
+  + **1.1.8.6** Vendors shall be able to cancel an order during the order processing stage when vendors face a problem related to their order. In such case, the Vendor is required to:
+    - specify the reason of the cancellation
+    - specify their refund policy
 
 * **1.1.9 Direct Messaging**
 
@@ -193,49 +209,57 @@
 <details>
 <summary> <strong> 1.2. System requirements </strong> </summary>
 
-* **1.2.1** Signup functionality
+* **1.2.1** The system shall have 4 different user types:
 
-  + **1.2.1.1** The system provides a conventional signup functionality.
-  + **1.2.1.2** The system provides signup functionality via Google accounts, for both customers and vendors.
-  + **1.2.1.3** The system shall only let confirmed users make transactions. Confirmation is via Google or e-mail.
-  + **1.2.1.4** The system shall only accept signups where Terms of Services is accepted by the user.
+  + **1.2.1.1** Guest
+  + **1.2.1.2** Customer
+  + **1.2.1.3** Vendor
+  + **1.2.1.4** Admin
 
-* **1.2.2** Search functionality
+* **1.2.2** Signup functionality
 
-  + **1.2.2.1** There exist system functions in order to filter products in the system according to:
+  + **1.2.2.1** The system shall provide Regular signup and Google signup.
+  + **1.2.2.2** The system shall require acceptance of Terms of Service by the user before continuing with the signup processing.
+  + **1.2.2.3** The system shall not allow Guest users to checkout their shopping cart
+  + **1.2.2.4** The system shall confirm the user email by sending a link to the email account and receiving a confirmation from the user.
+  + **1.2.2.5** The system shall not allow unverified Customer account to checkout their shopping cart
+  + **1.2.2.6** The system shall only let confirmed users make transactions. Confirmation is via Google or e-mail.
 
-    * **1.2.2.1.1**  Average customer review of the product
-    * **1.2.2.1.2**  Vendor of the product
-    * **1.2.2.1.3**  Brand of the product
-    * **1.2.2.1.4**  Price range of the product
+* **1.2.3** Search functionality
 
-  + **1.2.2.2** There exist system functions in order to sort products in the system according to:
+  + **1.2.4.1** The system shall provide a semantic search functionality which finds products and vendors based on contextual information. The information shall be looked for in 
+  
+    + **1.2.4.1.1** Product title
+    + **1.2.4.1.1** Product description
+    + **1.2.4.1.1** Product details
 
-    * **1.2.2.2.1**  The rate of sale 
-    * **1.2.2.2.2**  Arrival time
-    * **1.2.2.2.3**  Price
-    * **1.2.2.2.4**  Average customer review
-    * **1.2.2.2.5**  Number of comments
+  + **1.2.3.2** The system shall be able to filter search results according to:
 
-  + **1.2.2.3** The system shall provide a semantic search functionality which finds products and vendors based on contextual information. Which means search terms can appear in Product Title, Product Description and Product Details
+    * **1.2.3.2.1**  Average customer review of the product
+    * **1.2.3.2.2**  Vendor of the product
+    * **1.2.3.2.3**  Brand of the product
+    * **1.2.3.2.4**  Price range of the product
+
+  + **1.2.3.3** The system shall be able to sort search results according to:
+
+    * **1.2.3.3.1**  The rate of sale 
+    * **1.2.3.3.2**  Arrival time
+    * **1.2.3.3.3**  Price
+    * **1.2.3.3.4**  Average customer review
+    * **1.2.3.3.5**  Number of comments
 
 * **1.2.3** Products in the system may be discovered in various categories such as electronics, books, clothing, sports etc.
 * **1.2.4** The system shall distinguish between same products that are sold by different vendors.
-* **1.2.5** The system shall have 4 different user types:
 
-  + **1.2.5.1** Guest
-  + **1.2.5.2** Customer
-  + **1.2.5.3** Vendor
-  + **1.2.5.4** Admin
+* **1.2.6** Product List functionality
 
-* **1.2.6** List functionality
-
-  + **1.2.6.1** Lists created by users shall be private.
+  + **1.2.6.1** Product Lists created by users shall be private.
 
 * **1.2.7** The system shall have a shopping cart functionality.
+
 * **1.2.8** Order functionality
 
-  + **1.2.8.1** System shall show sufficient information about the past orders such as:
+  + **1.2.8.1** System shall show the following information about past orders:
 
     - **1.2.8.1.1** Order date
     - **1.2.8.1.2** Product price
@@ -243,7 +267,9 @@
     - **1.2.8.1.4** Delivery date
     - **1.2.8.1.5** Order status
 
-* **1.2.9** Price Tracking
+  * **1.2.8.2** The system shall accept transactions made only with Credit Card or Debit Card.
+
+* **1.2.9** Price Tracking functionality
 
   + **1.2.9.1** The system shall track changes in the prices of the products and alert users if requested.
 
@@ -259,38 +285,32 @@
 
   + **1.2.11.1** The system shall recommend certain products to the users based on their interactions on the platform.
 
-* **1.2.12** Direct Messaging Functionality
+* **1.2.12** Direct Messaging functionality
   + **1.2.12.1** The system shall provide direct messaging functionality between customers and vendors.
   + **1.2.12.2** The system shall provide direct messaging functionality between non-admin users and registered users for support.
 
 * **1.2.13** The system provides a like and comment functionality but only to the users whose products has been delivered.
-* **1.2.14** The system shall make transactions of customers via Credit Card and Debit Card.
+
+* **1.2.1.14** Product Details functionaliy
+  + **1.2.1.15** The system must keep track of the history of product information updates made by Vendors to avoid Vendors changing product information after bad reviews from Customers. 
 </details>
 </ul>
 
 ## 2. Non-Functional requirements
 
-
-
 <ul>
 <details>
 <summary> <strong> 2.1. Availability and Accessibility </strong> </summary>
 
-
-
-  + **2.1.1** The system should work on wide range of web browsers(Chrome, Firefox, Safari, Microsoft Edge, Opera).
+  + **2.1.1** The system should work on wide range of web browsers (Chrome, Firefox, Safari, Microsoft Edge, Opera).
   + **2.1.2** The mobile app shall be developed natively for Android 7 and newer versions.
-  + **2.1.3** Vendor users shall be able to provide their location through Google Maps during the signup process.
-  + **2.1.4** Customer and Vendor users shall be able to verify their account via a link sent by the system to their e-mails.
-  + **2.1.5** Sign up via Google account shall be supported by the system.
+  + **2.1.3** Customer and Vendor users shall be able to verify their account via a link sent by the system to their e-mails.
 
 </details>
 </ul>
 <ul>
 <details>
 <summary> <strong>2.2. Performance </strong> </summary>
-
-
 
   + **2.2.1** System should be responsive (5 seconds in the worst case).
   + **2.2.2** Android application should be optimized well to work smoothly with lower hardware resources.
@@ -301,22 +321,17 @@
 <details>
 <summary> <strong>2.3. Security </strong> </summary>
 
-
-
   + **2.3.1** Authentication and authorization shall always be done in the server side.
   + **2.3.2** Passwords should be hashed and salted to prevent accounts to be stolen in a database injection.
   + **2.3.3** Input to the system shall be properly validated.
-  + **2.3.4** Sensitive data should always be encrypted in responses.
+  + **2.3.4** Sensitive data (such as passwords) should always be encrypted in requests.
   + **2.3.5** After 3 unsuccessful login attempts, owner of the account shall be informed via e-mail by the system.
-
 
 </details>
 </ul>
 <ul>
 <details>
 <summary> <strong>2.4. Protocols and Privacy </strong> </summary>
-
-
 
   + **2.4.1** Rules defined by [GDPR](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32016R0679) and [KVKK](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf) and shall be followed strictly when developing the system.
   + **2.4.2** The implementation of the system should follow [the standards introduced by the World
@@ -329,7 +344,6 @@ Wide Web Consortium (W3C)](https://www.w3.org/standards/)
 <ul>
 <details>
 <summary> <strong> 2.5. Development and Publish </strong> </summary>
-
 
   + **2.5.1** System shall be deployed to Amazon EC2 servers or Digital Ocean.
   + **2.5.2** System shall be dockerized to ease development process.
