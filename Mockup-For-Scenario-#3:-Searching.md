@@ -6,7 +6,7 @@
 
 ## Murat logins as a customer by clicking on login button
 
-
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/New%20Wireframe%201.png)
 
 ## He decides to login with his Google account by clicking on Login with Google button
 
@@ -61,5 +61,5 @@
 
 ## He clicks on the product and is led to the product detail page where he can analyze the product, read the comments and see if it corresponds to what he is looking for exactly. 
 
-![](https://github.com/bounswe/bounswe2020group2/blob/master/images/New%20Wireframe%201%20copy%204.png)
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/sdsad.png)
 
