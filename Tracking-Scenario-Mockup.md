@@ -47,7 +47,7 @@ In this scenario Ergin Özdemir is a 20 years old university student. He ordered
 
 
 
-![](https://github.com/bounswe/bounswe2020group2/blob/master/images/Mockup/MockupScenario1/222.png)
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/Mockup/MockupScenario1/222png.png)
 
 
 
