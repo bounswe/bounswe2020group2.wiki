@@ -61,5 +61,5 @@
 
 ## He clicks on the product and is led to the product detail page where he can analyze the product, read the comments and see if it corresponds to what he is looking for exactly. 
 
-![](https://github.com/bounswe/bounswe2020group2/blob/master/images/sdsad.png)
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/ajhj.png)
 
