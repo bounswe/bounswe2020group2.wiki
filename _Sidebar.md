@@ -17,15 +17,13 @@
 
 * [Project Requirements](https://github.com/bounswe/bounswe2020group2/wiki/Project-Requirements)
 * [Customer Q&A](https://github.com/bounswe/bounswe2020group2/wiki/Customer-Q&A)
-
-* User Scenarios
-  + [User scenario #1: Tracking](https://github.com/bounswe/bounswe2020group2/wiki/User-Scenario-%231)
-  + [User scenario #2: Purchasing](https://github.com/bounswe/bounswe2020group2/wiki/User-Scenario-%232---Purchase)
-  + [User scenario #3: Searching](https://github.com/bounswe/bounswe2020group2/wiki/User-Scenario-%233:-Searching)
-* Mockups
-  + [Mockup For Scenario #1: Tracking](https://github.com/bounswe/bounswe2020group2/wiki/Tracking-Scenario-Mockup)
-  + [Mockup For Scenario #2: Purchasing](https://github.com/bounswe/bounswe2020group2/wiki/Purchasing-Scenario-Mockup)
-  + [Mockup For Scenario #3: Searching](https://github.com/bounswe/bounswe2020group2/wiki/Mockup-For-Scenario-%233:-Searching)
+* #### User Scenarios
+  + [User Scenario #1: Tracking](https://github.com/bounswe/bounswe2020group2/wiki/User-Scenario-%231)
+       + [Mockup](https://github.com/bounswe/bounswe2020group2/wiki/Tracking-Scenario-Mockup)
+  + [User Scenario #2: Purchasing](https://github.com/bounswe/bounswe2020group2/wiki/User-Scenario-%232---Purchase)
+       + [Mockup](https://github.com/bounswe/bounswe2020group2/wiki/Purchasing-Scenario-Mockup)
+  + [User Scenario #3: Searching](https://github.com/bounswe/bounswe2020group2/wiki/User-Scenario-%233:-Searching)
+       + [Mockup](https://github.com/bounswe/bounswe2020group2/wiki/Mockup-For-Scenario-%233:-Searching)
 
 ### 📆 Meeting Notes
 
@@ -41,7 +39,7 @@
 
 ### 🔎 Research
 
-* [Repos we liked](https://github.com/bounswe/bounswe2020group2/wiki/Repos-we-liked)
+* [Repositories We Liked](https://github.com/bounswe/bounswe2020group2/wiki/Repos-we-liked)
 * [Git and Github](https://github.com/bounswe/bounswe2020group2/wiki/Git-and-Github)
 * [Requirement Engineering](https://github.com/bounswe/bounswe2020group2/wiki/Requirement-Engineering)
 
