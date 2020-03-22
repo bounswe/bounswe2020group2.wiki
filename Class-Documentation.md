@@ -101,11 +101,6 @@
 
 ##### Variables:
 
-* String name
-* Enum type
-* String productPicture
-* Long Price
-* Vendor vendor
 * Rating rating
 * Comment[] comments
 * String description
@@ -215,6 +210,35 @@
 * Location address
 
 ##### Methods:
+</details>
+</ul>
+
+<ul>
+<details>
+<summary> <strong> ProductInformation </strong> </summary>
+
+##### Variables:
+* String name
+* Enum type
+* String productPicture
+* Long Price
+* Vendor vendor
+* String description
+
+##### Methods:
+
+* Boolean setPrice(Double price)
+* Boolean setName(String name)
+* Boolean setType(Enum type)
+* Boolean setPicture (String pictureAddress)
+* Boolean setDescription(String description)
+* String getName()
+* Enum getType()
+* String getPicture()
+* Long getPrice()
+* String getDescription()
+* Vendor 
+
 </details>
 </ul>
 
