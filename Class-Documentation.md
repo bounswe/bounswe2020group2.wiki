@@ -157,11 +157,18 @@
 <summary> <strong> Comment </strong> </summary>
 
 ##### Variables:
+
 * Float point
 * String comment
 * User user
+* Long numOfLikes
+* Long numOfDislikes
 
 ##### Methods:
+
+* Long getNumOfLikes
+* Long getNumOfDislikes
+
 </details>
 </ul>
 
