@@ -50,7 +50,7 @@
 
 ![](https://github.com/bounswe/bounswe2020group2/blob/master/images/New%20Wireframe%201%20copy%2015.png)
 
-## He finds a product that fits in him terms of price in the second result cell. 
+## He finds a product that fits him in terms of price in the second result cell. 
 
 ![](https://github.com/bounswe/bounswe2020group2/blob/master/images/New%20Wireframe%201%20copy%2017.png)
 
