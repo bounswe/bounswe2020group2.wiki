@@ -94,8 +94,6 @@
 
 ##### Methods:
 
-* Boolean like(Comment comment)
-* Boolean dislike(Comment comment )
 * Boolean writeComment(String commentText)
 * ProductList createList(Product[] products)
 * Boolean changePrivacy(ProductList list)
@@ -145,6 +143,19 @@
 * Enum getType()
 * Vendor getVendor()
 * Date getArrivalDate
+
+
+<ul>
+<details>
+<summary> <strong> Reply </strong> </summary>
+
+##### Variables:
+
+* String reply
+* Vendor writer
+
+##### Methods:
+
 
 </details>
 </ul>
