@@ -29,7 +29,7 @@
 </ul>
 <ul>
 <details>
-<summary> <strong> Admin _extends_ User </strong> </summary>
+<summary> <strong> Admin extends User </strong> </summary>
 
 ##### Variables:
 
@@ -38,7 +38,7 @@
 </ul>
 <ul>
 <details>
-<summary> <strong> Vendor _extends_ User </strong> </summary>
+<summary> <strong> Vendor extends User </strong> </summary>
 ##### Variables:
 
 ##### Methods:
