@@ -29,6 +29,23 @@
 </ul>
 <ul>
 <details>
+<summary> <strong> Admin extends User </strong> </summary>
+
+##### Variables:
+
+##### Methods:
+</details>
+</ul>
+<ul>
+<details>
+<summary> <strong> Vendor extends User </strong> </summary>
+##### Variables:
+
+##### Methods:
+</details>
+</ul>
+<ul>
+<details>
 <summary> <strong> NotificationController </strong> </summary>
 
 ##### Variables:
