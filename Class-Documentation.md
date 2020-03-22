@@ -39,8 +39,15 @@
 * String email
 * String firstName
 * String lastName
+* Location address
+* Boolean isVerified
+* Boolean signUpWithGoogle
 
 ##### Methods:
+
+* void verifiedAccount
+* void 
+
 </details>
 </ul>
 
@@ -148,7 +155,67 @@
 </details>
 </ul>
 
+</details>
+</ul>
 
+<ul>
+<details>
+<summary> <strong> Location </strong> </summary>
+
+##### Variables:
+
+* String city
+* String country
+* String street
+* String additional
+* Int postalCode
+
+##### Methods:
+
+* String getLocation
+
+</details>
+</ul>
+
+<ul>
+<details>
+<summary> <strong> Registration </strong> </summary>
+
+##### Variables:
+
+##### Methods:
+</details>
+</ul>
+
+<ul>
+<details>
+<summary> <strong> Login </strong> </summary>
+
+##### Variables:
+
+##### Methods:
+</details>
+</ul>
+
+<ul>
+<details>
+<summary> <strong> Search </strong> </summary>
+
+##### Variables:
+
+##### Methods:
+</details>
+</ul>
+
+<ul>
+<details>
+<summary> <strong> Filter </strong> </summary>
+
+##### Variables:
+
+##### Methods:
+</details>
+</ul>
 
 
 
