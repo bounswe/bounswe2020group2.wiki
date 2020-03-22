@@ -51,8 +51,9 @@
     - **1.1.1.2.3** E-mail
     - **1.1.1.2.4** Name
     - **1.1.1.2.5** Surname
+    - **1.1.1.2.6** Location (not mandatory for customers)
 
-  + **1.1.1.3** Vendor users shall enter at least one location, while Customer shall be able to enter at most one location if they wish to
+  + **1.1.1.3** Vendor users shall enter at least one location, while Customer shall be able to enter location information if they wish to
 
   + **1.1.1.4** Customer and Vendor users shall verify their account via a link sent by the system to their e-mail account before being able to checkout a cart.
 
