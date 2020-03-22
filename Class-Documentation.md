@@ -171,8 +171,12 @@
 <summary> <strong> ShoppingCart </strong> </summary>
 
 ##### Variables:
+* ProductList includedProducts
 
 ##### Methods:
+* void addProduct(Product product)
+* void deleteProduct(Product product)
+
 </details>
 </ul>
 
