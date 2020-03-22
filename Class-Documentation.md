@@ -350,12 +350,12 @@
 ##### Variables:
 
 ##### Methods:
-* Vendor[] searchVendor(String text);
-* Product[] searchProduct(String text, enum type);
+* Vendor[] searchVendor(String name);
+* Product[] searchProduct(String name, enum type);
 * Product[] productSortby();
 * Vendor[] vendorSortby();
 * Product[] productfilterby(Product[] productListToBeFiltered);
-* Vnedor[] vendorfilterby(Vendor[] vendorListToBeFiltered);
+* Vendor[] vendorfilterby(Vendor[] vendorListToBeFiltered);
 
 </details>
 </ul>
