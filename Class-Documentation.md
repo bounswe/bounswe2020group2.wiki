@@ -173,6 +173,16 @@
 </details>
 </ul>
 
+<ul>
+<details>
+<summary> <strong> CommentController </strong> </summary>
+
+##### Variables:
+
+##### Methods:
+</details>
+</ul>
+
 </details>
 </ul>
 
