@@ -27,6 +27,15 @@
 ##### Methods:
 </details>
 </ul>
+<ul>
+<details>
+<summary> <strong> NotificationController </strong> </summary>
+
+##### Variables:
+
+##### Methods:
+</details>
+</ul>
 
 <ul>
 <details>
@@ -66,10 +75,10 @@
 * Boolean dislike(Comment comment )
 * Boolean writeComment(String commentText)
 * ProductList createList(Product[] products)
-* Boolean changePrivacy(ProductList myList)
-* Boolean editName(ProductList myList, String newName)
-* Boolean addProduct(ProductList myList, Product newProduct)
-* Boolean deleteProduct(ProductList myList, Product product)
+* Boolean changePrivacy(ProductList list)
+* Boolean editName(ProductList list, String newName)
+* Boolean addProduct(ProductList list, Product newProduct)
+* Boolean deleteProduct(ProductList list, Product product)
 * Boolean cancelOrder(Order order)
 * Long totalPayment()
 </details>
