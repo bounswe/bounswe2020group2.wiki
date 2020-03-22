@@ -34,18 +34,15 @@
 
 ##### Variables:
 
-* String username
-* String password
-* String email
-* String firstName
-* String lastName
-* Location address
+* PersonalInformation personalInfo
 * Long userId
 * Boolean isVerified
 * Boolean signedUpWithGoogle
 * Message[] chats
 
 ##### Methods:
+
+* 
 
 
 
@@ -60,20 +57,20 @@
 
 * ProductList[] lists
 * ProductList[] orders
-* ShoppingCart myShoppingCart
+* ShoppingCart shoppingCart
 
 
 ##### Methods:
 
-* void like(Comment comment)
-* void dislike(Comment comment )
-* void writeComment(String commentText)
+* Boolean like(Comment comment)
+* Boolean dislike(Comment comment )
+* Boolean writeComment(String commentText)
 * ProductList createList(Product[] products)
-* void changePrivacy(ProductList myList)
-* void editName(ProductList myList, String newName)
-* void addProduct(ProductList myList, Product newProduct)
-* void deleteProduct(ProductList myList, Product product)
-* void cancelOrder(Order order)
+* Boolean changePrivacy(ProductList myList)
+* Boolean editName(ProductList myList, String newName)
+* Boolean addProduct(ProductList myList, Product newProduct)
+* Boolean deleteProduct(ProductList myList, Product product)
+* Boolean cancelOrder(Order order)
 * Long totalPayment()
 </details>
 </ul>
@@ -196,7 +193,7 @@
 
 <ul>
 <details>
-<summary> <strong> Registration </strong> </summary>
+<summary> <strong> UserController </strong> </summary>
 
 ##### Variables:
 
@@ -206,9 +203,16 @@
 
 <ul>
 <details>
-<summary> <strong> Login </strong> </summary>
+<summary> <strong> PersonalInformation </strong> </summary>
 
 ##### Variables:
+
+* String username
+* String password
+* String email
+* String firstName
+* String lastName
+* Location address
 
 ##### Methods:
 </details>
@@ -263,6 +267,7 @@
 
 </details>
 </ul>
+
 
 
 
