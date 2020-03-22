@@ -37,11 +37,14 @@
 </details>
 </ul>
 <ul>
+
 <details>
 <summary> <strong> Vendor extends User </strong> </summary>
+
 ##### Variables:
 
 ##### Methods:
+
 </details>
 </ul>
 <ul>
@@ -68,7 +71,6 @@
 
 ##### Methods:
 
-* 
 
 
 
