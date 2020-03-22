@@ -15,6 +15,10 @@
 
 ##### Methods:
 
+* Void createCard(Int securityCode, String owner, Int expirationMonth, Int expirationYear)
+* Void deleteCard(Long id)
+
+
 </details>
 </ul>
 
