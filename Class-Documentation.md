@@ -176,6 +176,8 @@
 ##### Methods:
 * void addProduct(Product product)
 * void deleteProduct(Product product)
+* void clearAll()
+* void buythiscart()
 
 </details>
 </ul>
