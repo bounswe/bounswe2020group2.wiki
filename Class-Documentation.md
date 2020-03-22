@@ -40,13 +40,14 @@
 * String firstName
 * String lastName
 * Location address
+* Long userId
 * Boolean isVerified
-* Boolean signUpWithGoogle
+* Boolean signedUpWithGoogle
+* Message[] chats
 
 ##### Methods:
 
-* void verifiedAccount
-* void 
+
 
 </details>
 </ul>
@@ -103,15 +104,24 @@
 
 ##### Variables:
 
+* String name
 * Enum type
-* String Product picture
+* String productPicture
 * Long Price
 * Vendor vendor
 * Rating rating
 * Comment[] comments
 * String description
+* Date arrivalDate
 
 ##### Methods:
+
+* String getName()
+* String getDescription()
+* Enum getType()
+* Vendor getVendor()
+* Date getArrivalDate
+
 </details>
 </ul>
 
@@ -144,7 +154,7 @@
 
 <ul>
 <details>
-<summary> <strong> Rating </strong> </summary>
+<summary> <strong> Comment </strong> </summary>
 
 ##### Variables:
 * Float point
@@ -214,6 +224,44 @@
 ##### Variables:
 
 ##### Methods:
+</details>
+</ul>
+
+<ul>
+<details>
+<summary> <strong> Date </strong> </summary>
+
+##### Variables:
+
+* Int day
+* Int month
+* Int year
+* Int hour
+* Int minutes
+
+##### Methods:
+
+* void adjust(Location address)
+
+</details>
+</ul>
+
+<ul>
+<details>
+<summary> <strong> Stock </strong> </summary>
+
+##### Variables:
+
+* Product product
+* Enum status
+* Location[] deliverableTo
+
+##### Methods:
+
+* void setStatus()
+* void addLocation(Location address)
+* void removeLocation(Location address)
+
 </details>
 </ul>
 
