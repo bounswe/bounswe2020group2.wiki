@@ -295,8 +295,14 @@
 <summary> <strong> SearchEngine </strong> </summary>
 
 ##### Variables:
+* Vendor[] vendorList;
+* Product[] productList;
 
 ##### Methods:
+* Vendor[] searchVendor(String text);
+* Product[] searchProduct(String text);
+* [] sortby([] listToBeSorted);
+* [] filterby();
 
 </details>
 </ul>
