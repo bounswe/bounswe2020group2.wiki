@@ -2,7 +2,7 @@
 
 <ul>
 <details>
-<summary><strong> Card: </strong></summary>
+<summary><strong> Card </strong></summary>
 
 ##### Variables:
 
