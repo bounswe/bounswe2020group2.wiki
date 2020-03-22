@@ -216,23 +216,15 @@
 
 <ul>
 <details>
-<summary> <strong> Search </strong> </summary>
+<summary> <strong> SearchEngine </strong> </summary>
 
 ##### Variables:
 
 ##### Methods:
+
 </details>
 </ul>
 
-<ul>
-<details>
-<summary> <strong> Filter </strong> </summary>
-
-##### Variables:
-
-##### Methods:
-</details>
-</ul>
 
 <ul>
 <details>
