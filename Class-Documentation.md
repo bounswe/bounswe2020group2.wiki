@@ -109,7 +109,7 @@
 
 <ul>
 <details>
-<summary> <strong> ProductList </strong> </summary>
+<summary> <strong> ProductListController </strong> </summary>
 
 ##### Variables:
 
@@ -156,8 +156,8 @@
 ##### Variables: 
 
 * Enum status
-* String orderDate
-* String deliverDate
+* Date orderDate
+* Date deliverDate
 * Long trackingID
 * String trackingURL
 
@@ -188,17 +188,19 @@
 
 ##### Variables:
 
-* Float point
+* Int point
 * String comment
-* User user
+* Customer writer
 * Long numOfLikes
 * Long numOfDislikes
+* Reply reply
 
 ##### Methods:
 
+* Boolean like()
+* Boolean dislike()
 * Long getNumOfLikes
 * Long getNumOfDislikes
-
 </details>
 </ul>
 
@@ -217,6 +219,22 @@
 
 <ul>
 <details>
+
+<ul>
+<details>
+<summary> <strong> Reply </strong> </summary>
+
+##### Variables:
+
+* String reply
+* Vendor writer
+
+##### Methods:
+
+
+</details>
+</ul>
+
 <summary> <strong> Location </strong> </summary>
 
 ##### Variables:
@@ -229,16 +247,40 @@
 
 ##### Methods:
 
-* String getLocation
+* String getLocation()
 
 </details>
 </ul>
 
 <ul>
 <details>
-<summary> <strong> UserController </strong> </summary>
+<summary> <strong> AuthorizationController </strong> </summary>
 
 ##### Variables:
+
+##### Methods:
+</details>
+</ul>
+
+<ul>
+<details>
+<summary> <strong> AuthenticationController </strong> </summary>
+
+##### Variables:
+
+##### Methods:
+</details>
+</ul>
+
+<ul>
+<details>
+<summary> <strong> CompanyInformation </strong> </summary>
+
+##### Variables:
+
+* String name
+* String logo
+
 
 ##### Methods:
 </details>
@@ -285,7 +327,7 @@
 * String getPicture()
 * Long getPrice()
 * String getDescription()
-* Vendor 
+* Vendor getVendor()
 
 </details>
 </ul>
@@ -295,12 +337,10 @@
 <summary> <strong> SearchEngine </strong> </summary>
 
 ##### Variables:
-* Vendor[] vendorList;
-* Product[] productList;
 
 ##### Methods:
-* Vendor[] searchVendor(String text);
-* Product[] searchProduct(String text);
+* Vendor[] searchVendor(String name);
+* Product[] searchProduct(String name, enum type);
 * [] sortby([] listToBeSorted);
 * [] filterby();
 
@@ -327,24 +367,7 @@
 </details>
 </ul>
 
-<ul>
-<details>
-<summary> <strong> Stock </strong> </summary>
 
-##### Variables:
-
-* Product product
-* Enum status
-* Location[] deliverableTo
-
-##### Methods:
-
-* void setStatus()
-* void addLocation(Location address)
-* void removeLocation(Location address)
-
-</details>
-</ul>
 
 
 
