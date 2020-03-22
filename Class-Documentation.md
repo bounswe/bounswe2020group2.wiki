@@ -225,26 +225,6 @@
 </details>
 </ul>
 
-</details>
-</ul>
-
-<ul>
-<details>
-
-<ul>
-<details>
-<summary> <strong> Reply </strong> </summary>
-
-##### Variables:
-
-* String reply
-* Vendor writer
-
-##### Methods:
-
-
-</details>
-</ul>
 
 <summary> <strong> Location </strong> </summary>
 
