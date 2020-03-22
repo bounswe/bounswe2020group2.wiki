@@ -2,9 +2,11 @@
 * Alper Keten
 * Architect
 * 32 years old
-* Has an old PC
-* Architecture design softwares do not run smooth enough on his current PC
-* Have been saving money to buy a better PC 
+* Living in Istanbul
+* Married
+
+### User Story
+Alper has an old PC. Architecture design softwares do not run smooth enough on his current PC. Therefore, he has been saving money to buy a better PC. When he thinks he has enough to buy a high-end computer, Alper starts researching e-commerce platforms. His wife recommends Getflix because she got her headphones from there last month and she was all satisfied with the purchase. Finally, he decides Getflix is the best and start searching his next computer in our site.
 
 ### Goal
 Alper wants to filter the computers by brand and sort them by the price, ascending.
