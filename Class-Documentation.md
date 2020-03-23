@@ -117,10 +117,10 @@
 
 ##### Variables:
 
-List<Product> orders
-Card card
-Location billingAddress
-Location deliverableAddress
+* List<Product> orders
+* Card card
+* Location billingAddress
+* Location deliverableAddress
 
 ##### Methods:
 
