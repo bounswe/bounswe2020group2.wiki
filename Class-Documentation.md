@@ -1,5 +1,24 @@
 # Classes:
 
+
+<ul>
+<details>
+<summary><strong> Message </strong></summary>
+
+##### Variables:
+* id
+* author
+* reciever
+* text
+* date
+
+
+##### Methods:
+
+</details>
+</ul>
+
+
 <ul>
 <details>
 <summary><strong> Card </strong></summary>
