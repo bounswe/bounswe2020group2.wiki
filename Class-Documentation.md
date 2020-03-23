@@ -66,6 +66,10 @@
 
 ##### Variables:
 
+* Product[] products	
+* Company company	
+* Rating rating
+
 ##### Methods:
 
 </details>
