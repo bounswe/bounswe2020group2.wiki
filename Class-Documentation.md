@@ -28,14 +28,13 @@
 * Long id 
 * Int securityCode
 * String owner
-* Int expirationMonth
-* Int expirationYear
+* Date expirationDate
 * Enum type
 
 ##### Methods:
 
-* Void createCard(Int securityCode, String owner, Int expirationMonth, Int expirationYear)
-* Void deleteCard(Long id)
+* void createCard(Int securityCode, String owner, Date expirationDate)
+* void deleteCard(Long id)
 
 
 </details>
@@ -88,18 +87,17 @@
 
 ##### Variables:
 
-* Product[] products	
+* ProductController ProductController	
 * CompanyInformation company	
 * Rating rating
 
+
 ##### Methods:
 
-* void changeprice(int id,int newprice)
-* void deleteproduct(int id)
-* void addproduct(int id, product product)
-* void changeDescriptionOfProduct(int id,string text)
+
 
 </details>
+
 </ul>
 <ul>
 <details>
@@ -112,6 +110,54 @@
 </details>
 </ul>
 
+</ul>
+<ul>
+<details>
+<summary> <strong> PaymentController </strong> </summary>
+
+##### Variables:
+
+List<Product> orders
+Card card
+Location billingAddress
+Location deliverableAddress
+
+##### Methods:
+
+* Boolean setBillingAddress(Location billingAddress)
+* Location getBillingAddress()
+* Boolean setBillingAddress(Location billingAddress)
+* Location getBillingAddress()
+* Double getTotalAmount()
+* Boolean verifyCard()
+* Boolean makePayment(Product product)
+
+
+
+
+
+</details>
+</ul>
+
+</ul>
+<ul>
+<details>
+<summary> <strong> ProductController </strong> </summary>
+
+##### Variables:
+
+List<Product> products
+
+##### Methods:
+
+* void changePrice(int id,int newprice)
+* void deleteproduct(int id)
+* void addproduct(int id, product product)
+* void changeDescriptionOfProduct(int id,string text)
+
+</details>
+</ul>
+
 
 <ul>
 <details>
@@ -120,11 +166,13 @@
 ##### Variables:
 
 * ShoppingCart shoppingCart
+* PaymentController paymentController
 
 ##### Methods:
 
 * Boolean signUp(PersonalInformation)
 * Boolean signUpWithGoogle()
+* Boolean checkOutShoppingCart()
 
 </details>
 </ul>
@@ -153,7 +201,7 @@
 
 ##### Variables:
 
-* ProductList[] orders
+* List<Product> orders
 * List<Product> shoppingCart
 * Card[] creditCard
 * ProductListController lists
