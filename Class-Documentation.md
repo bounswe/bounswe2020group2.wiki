@@ -94,6 +94,11 @@
 
 ##### Methods:
 
+* void changeprice(int id,int newprice)
+* void deleteproduct(int id)
+* void addproduct(int id, product product)
+* void changeDescriptionOfProduct(int id,string text)
+
 </details>
 </ul>
 <ul>
