@@ -119,7 +119,13 @@
 
 ##### Variables:
 
+* ShoppingCart shoppingCart
+
 ##### Methods:
+
+* Boolean signUp(PersonalInformation)
+* Boolean signUpWithGoogle()
+
 </details>
 </ul>
 
