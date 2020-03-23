@@ -39,12 +39,12 @@
 
 * **1.1.1 Signup**
 
-  + **1.1.1.1** Customer, Vendor users shall be able to signup to the system via one of the following methods:
+  + **1.1.1.1** Customer, Vendor users shall be able to sign up to the system via one of the following methods:
 
-    - **1.1.1.1.1** Regular signup
-    - **1.1.1.1.2** Google signup
+    - **1.1.1.1.1** Regular sign up
+    - **1.1.1.1.2** Google sign up
 
-  + **1.1.1.2** Customer, Vendor and Admin users shall be able to use regular signup by providing the following required information:
+  + **1.1.1.2** Customer, Vendor and Admin users shall be able to use regular sign up by providing the following required information:
 
     - **1.1.1.2.1** Username
     - **1.1.1.2.2** Password
