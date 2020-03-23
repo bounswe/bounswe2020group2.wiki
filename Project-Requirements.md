@@ -11,14 +11,14 @@
 * **Admin:** a registered user who manages or organizes the platform
 * **Customer:** a registered user who wants to buy some products
 * **Delivered order:** an order that has been processed and delivered to the customer
-* **Google signup**: a signup method where the user uses their existing Google account to signup.
+* **Google Sign Up**: a sign up method where the user uses their existing Google account to signup.
 * **Guest:** an unregistered user who wants to look for some products
 * **List:** a list of products that is created by a user
 * **Order:** an order contains information about a purchase of a list of products that were in the shopping cart.
 * **Product:** a thing that can be bought and sold
 * **Quick Registration**: when a Guest user attempts to checkout their shopping cart, the system asks the user to signup (through a popup/modal form) before being able to continue with the checkout process. This lets the user proceed with the checkout smoothly without any hassle.
-* **Registered User:** a user who is using this application or web service after sign in
-* **Regular Sign Up**: a signup method where the user enters their information manually
+* **Registered User:** a user who is using this application or web service after sign up to the system
+* **Regular Sign Up**: a sign up method where the user enters their information manually
 * **Semantic Search:** a type of search where the contextual information is prioritized over the exact sentence that is being searched. The given string is searched in the following fields:
     - Product Description
     - Product Details
