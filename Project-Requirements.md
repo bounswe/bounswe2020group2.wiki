@@ -249,7 +249,35 @@
     * **1.2.3.3.4**  Average customer review
     * **1.2.3.3.5**  Number of comments
 
-* **1.2.3** Products in the system may be discovered in various categories such as electronics, books, clothing, sports etc.
+* **1.2.3** Products in the system may be discovered in various categories:
+
+  + **1.2.3.1** Arts & Crafts
+  + **1.2.3.2** Automotive
+  + **1.2.3.3** Baby 
+  + **1.2.3.4** Beauty & Personal Care 
+  + **1.2.3.6** Books
+  + **1.2.3.7** Boys' Fashion
+  + **1.2.3.8** Computers
+  + **1.2.3.9** Camera & Photo
+  + **1.2.3.10** Cell Phones & Accessories
+  + **1.2.3.11** Digital Videos
+  + **1.2.3.12** Electronics
+  + **1.2.3.13** Furniture
+  + **1.2.3.14** Girls' Fashion
+  + **1.2.3.15** Health & Households
+  + **1.2.3.16** Home & Garden
+  + **1.2.3.17** Industrial & Scientific
+  + **1.2.3.18** Luggage
+  + **1.2.3.19** Men's Fashion
+  + **1.2.3.20** Movies & TVs
+  + **1.2.3.21** Music & CDs
+  + **1.2.3.22** Pet Supplies
+  + **1.2.3.23** Software
+  + **1.2.3.24** Sports & Outdoor
+  + **1.2.3.25** Toys & Games
+  + **1.2.3.26** Video Games
+  + **1.2.3.27** Women's Fashion
+
 * **1.2.4** The system shall distinguish between same products that are sold by different vendors.
 
 * **1.2.6** Product List functionality
