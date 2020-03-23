@@ -217,7 +217,7 @@
   + **1.2.1.3** Vendor
   + **1.2.1.4** Admin
 
-* **1.2.2** Signup functionality
+* **1.2.2 Signup Functionality**
 
   + **1.2.2.1** The system shall provide Regular signup and Google signup.
   + **1.2.2.2** The system shall require acceptance of Terms of Service by the user before continuing with the signup processing.
@@ -226,7 +226,7 @@
   + **1.2.2.5** The system shall not allow unverified Customer account to checkout their shopping cart
   + **1.2.2.6** The system shall only let confirmed users make transactions. Confirmation is via Google or e-mail.
 
-* **1.2.3** Search functionality
+* **1.2.3 Search Functionality**
 
   + **1.2.4.1** The system shall provide a semantic search functionality which finds products and vendors based on contextual information. The information shall be looked for in 
   
@@ -280,48 +280,49 @@
 
 * **1.2.4** The system shall distinguish between same products that are sold by different vendors.
 
-* **1.2.6** Product List functionality
+* **1.2.5 Product List Functionality**
 
-  + **1.2.6.1** Product Lists created by users shall be private.
+  + **1.2.5.1** Product Lists created by users shall be private.
 
-* **1.2.7** The system shall have a shopping cart functionality.
+* **1.2.6** The system shall have a shopping cart functionality.
 
-* **1.2.8** Order functionality
+* **1.2.7 Order Functionality**
 
-  + **1.2.8.1** System shall show the following information about past orders:
+  + **1.2.7.1** System shall show the following information about past orders:
 
-    - **1.2.8.1.1** Order date
-    - **1.2.8.1.2** Product price
-    - **1.2.8.1.3** Cargo information (Cargo tracking ID and a link to the tracking page)
-    - **1.2.8.1.4** Delivery date
-    - **1.2.8.1.5** Order status
+    - **1.2.7.1.1** Order date
+    - **1.2.7.1.2** Product price
+    - **1.2.7.1.3** Cargo information (Cargo tracking ID and a link to the tracking page)
+    - **1.2.7.1.4** Delivery date
+    - **1.2.7.1.5** Order status
 
-  * **1.2.8.2** The system shall accept transactions made only with Credit Card or Debit Card.
+  * **1.2.7.2** The system shall accept transactions made only with Credit Card or Debit Card.
 
-* **1.2.9** Price Tracking functionality
+* **1.2.8 Price Tracking Functionality**
 
-  + **1.2.9.1** The system shall track changes in the prices of the products and alert users if requested.
+  + **1.2.8.1** The system shall track changes in the prices of the products and alert users if requested.
 
-* **1.2.10** Notification functionality
+* **1.2.9 Notification Functionality**
 
-  + **1.2.10.1** The system shall notify users of direct messages.
-  + **1.2.10.2** The system shall -if requested- notify users of price changes.
-  + **1.2.10.3** The system shall -if it is set- notify users of price alarms.
-  + **1.2.10.4** The system shall notify users of changes in order status.
-  + **1.2.10.5** The system shall -if requested- notify users of sales and campaigns.
+  + **1.2.9.1** The system shall notify users of direct messages.
+  + **1.2.9.2** The system shall -if requested- notify users of price changes.
+  + **1.2.9.3** The system shall -if it is set- notify users of price alarms.
+  + **1.2.9.4** The system shall notify users of changes in order status.
+  + **1.2.9.5** The system shall -if requested- notify users of sales and campaigns.
 
-* **1.2.11** Recommendation functionality
+* **1.2.10 Recommendation Functionality**
 
-  + **1.2.11.1** The system shall recommend certain products to the users based on their interactions on the platform.
+  + **1.2.10.1** The system shall recommend certain products to the users based on their interactions on the platform.
 
-* **1.2.12** Direct Messaging functionality
-  + **1.2.12.1** The system shall provide direct messaging functionality between customers and vendors.
-  + **1.2.12.2** The system shall provide direct messaging functionality between non-admin users and registered users for support.
+* **1.2.11 Direct Messaging Functionality**
+  + **1.2.11.1** The system shall provide direct messaging functionality between customers and vendors.
+  + **1.2.11.2** The system shall provide direct messaging functionality between non-admin users and registered users for support.
 
-* **1.2.13** The system provides a like and comment functionality but only to the users whose products has been delivered.
+* **1.2.12** The system provides a like and comment functionality but only to the users whose products has been delivered.
 
-* **1.2.1.14** Product Details functionaliy
-  + **1.2.1.15** The system must keep track of the history of product information updates made by Vendors to avoid Vendors changing product information after bad reviews from Customers. 
+* **1.2.13 Product Details Functionality**
+
+  + **1.2.13.1** The system must keep track of the history of product information updates made by Vendors to avoid Vendors changing product information after bad reviews from Customers. 
 </details>
 </ul>
 
