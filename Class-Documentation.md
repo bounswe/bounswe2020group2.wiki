@@ -6,14 +6,39 @@
 <summary><strong> Message </strong></summary>
 
 ##### Variables:
-* Int id
-* registeredUser author
-* registeredUser reciever
+
+* Product subject
 * String text
-* date date
+* Date date
+* RegisteredUser sender
+* RegisteredUser receiver
 
 
 ##### Methods:
+
+* Product getSubject()
+* String getText()
+* Date getDate()
+* void setReceiver(RegisteredUser user)
+
+
+</details>
+</ul>
+<ul>
+<details>
+<summary><strong> MessageController </strong></summary>
+
+##### Variables:
+
+* HashMap<RegisteredUser,List<Message>> chats
+
+
+##### Methods:
+
+* Message createMessage(String 
+* sendMessage(RegisteredUser,Message
+
+
 
 </details>
 </ul>
@@ -351,7 +376,7 @@ List<Product> products
 
 ##### Methods:
 
-* Boolean isAdmin()
+* Boolean isAdmin(String authenticationToken)
 * Boolean isVendor()
 * Boolean isCustomer()
 * Boolean isAuthorized(String authorizationToken)  
