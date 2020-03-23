@@ -6,11 +6,11 @@
 <summary><strong> Message </strong></summary>
 
 ##### Variables:
-* id
-* author
-* reciever
-* text
-* date
+* Int id
+* registeredUser author
+* registeredUser reciever
+* String text
+* date date
 
 
 ##### Methods:
