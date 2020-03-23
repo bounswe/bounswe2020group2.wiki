@@ -68,7 +68,8 @@
 ##### Variables:
 
 * PersonalInformation personalInfo
-* Long userId
+* Location address
+* String authenticationToken
 * Boolean isVerified
 * Boolean signedUpWithGoogle
 * Message[] chats
@@ -259,7 +260,24 @@
 
 ##### Variables:
 
+* HashSet <String> authorities
+
+
 ##### Methods:
+
+* HashSet <String> getAuthorities()
+* Boolean isAuthenticated(String authenticationToken)  
+* void setAuthenticated(Boolean isAuthenticated)
+* String getAuthority(Credentials credentials)
+* Boolean validateLogin()
+* void sendPasswordResetEmail(String userEmail)
+* Boolean updateEmail(String userEmail)
+* Boolean verifyEmail(String userEmail)
+* Boolean updatePassword(String newPassword)
+* Boolean signOut()
+* 
+
+
 </details>
 </ul>
 
@@ -288,7 +306,6 @@
 * String email
 * String firstName
 * String lastName
-* Location address
 
 ##### Methods:
 </details>
