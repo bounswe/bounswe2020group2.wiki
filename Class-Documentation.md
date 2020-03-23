@@ -43,10 +43,13 @@
 
 <ul>
 <details>
-<summary> <strong> Notification </strong> </summary>
+<summary> <strong> Alarm </strong> </summary>
 
 ##### Variables:
-
+* registeredUser user
+* boolean thresholdexist
+* int threshold
+* Product product
 ##### Methods:
 </details>
 </ul>
