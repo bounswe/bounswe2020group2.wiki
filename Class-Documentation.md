@@ -111,15 +111,7 @@
 
 </details>
 </ul>
-<ul>
-<details>
-<summary> <strong> NotificationController </strong> </summary>
 
-##### Variables:
-
-##### Methods:
-</details>
-</ul>
 
 <ul>
 <details>
