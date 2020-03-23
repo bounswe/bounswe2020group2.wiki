@@ -153,20 +153,19 @@
 
 ##### Variables:
 
-* ProductList[] lists
 * ProductList[] orders
-* ShoppingCart shoppingCart
-* Card creditCard
+* List<Product> shoppingCart
+* Card[] creditCard
+* ProductListController lists
 
 
 ##### Methods:
 
 * Boolean writeComment(String commentText)
 * ProductList createList(Product[] products)
-* Boolean changePrivacy(ProductList list)
-* Boolean editName(ProductList list, String newName)
-* Boolean addProduct(ProductList list, Product newProduct)
-* Boolean deleteProduct(ProductList list, Product product)
+* Boolean editName(String newName)
+* Boolean addProduct(Product newProduct)
+* Boolean deleteProduct(Product product)
 * Boolean cancelOrder(Order order)
 * Long totalPayment()
 </details>
@@ -178,17 +177,16 @@
 
 ##### Variables:
 
-* Product[] products
-* String name
-* Boolean isPrivate
+* HashMap<String, List<Product>> lists
 
 ##### Methods:
 
-* void addProduct(Product product)
-* void deleteProduct(Product product)
-* void setName(String name)
-* Boolean getPrivacy()
-* void setPrivacy(Boolean)
+* void createList(String name,List<Product> list)
+* void addProduct(String name,Product product)
+* void deleteProduct(String name,Product product)
+* void updateName(String oldName, String newName)
+* List<Product> getListByName(String name)
+
 </details>
 </ul>
 
@@ -231,7 +229,7 @@
 
 <ul>
 <details>
-<summary> <strong>  Order <i>extends Product </i></strong> </summary>
+<summary> <strong>  Order </i></strong> </summary>
 
 ##### Variables: 
 
@@ -245,22 +243,6 @@
 </details>
 </ul>
 
-<ul>
-<details>
-<summary> <strong> ShoppingCart </strong> </summary>
-
-##### Variables:
-* ProductList includedProducts
-
-##### Methods:
-
-* void addProduct(Product product)
-* void deleteProduct(Product product)
-* void clearAll()
-* void buythiscart()
-
-</details>
-</ul>
 
 <ul>
 <details>
