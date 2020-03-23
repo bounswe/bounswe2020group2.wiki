@@ -40,6 +40,8 @@
 
 * String email
 * String encryptedPassword
+* Boolean signedUpWithGoogle
+* String authenticationToken
 * String authorizationToken
 * String expirationDate
 
@@ -105,9 +107,7 @@
 ##### Variables:
 
 * PersonalInformation personalInfo
-* Location address
 * Boolean isVerified
-* Boolean signedUpWithGoogle
 * Message[] chats
 
 ##### Methods:
@@ -293,8 +293,9 @@
 * Boolean isCustomer()
 * Boolean isAuthorized(String authorizationToken)  
 * void setAuthorized(Boolean isAuthorized)
-* String getAuthority(String authenticationToken)
-* 
+* String getAuthorization(String authenticationToken)
+* Boolean checkGoogleSignUp(String authorizationToken)
+
 
 
 </details>
@@ -309,23 +310,26 @@
 
 ##### Methods:
 
+* void sendTermsOfServices()
 * Boolean isAuthenticated(String authenticationToken)  
 * void setAuthenticated(Boolean isAuthenticated)
 * String getAuthentication(String email)
-* Boolean login(String email,String password)
+* Boolean signIn(String email,String password)
+* Boolean signInWithGoogle()
 * void sendPasswordResetEmail(String email)
 * String getEncryptedPassword(String password)
 * String getDecryptedPassword(String encryptedPassword)
 * Boolean validatePassword(String password)
 * Boolean validateUsername(String username)
+* Boolean validateLocation(Location location)
 * Boolean updateEmail(String newUserEmail)
 * Boolean verifyEmail(String email)
 * void setVerified(Boolean isVerified)
 * Boolean updatePassword(String newPassword)
 * Boolean signOut()
-* RegisteredUser signIn(Personal Information personalInformation)
-* RegisteredUser signInWithGoogle()
-* Tuple<String> getCredentials(PersonalInformation personalInformation)
+* RegisteredUser signUp(Personal Information personalInformation)
+* RegisteredUser signUpWithGoogle()
+* Boolean checkGoogleSignIn(String email)
 
 </details>
 </ul>
@@ -355,6 +359,7 @@
 * String email
 * String firstName
 * String lastName
+* Location address
 
 ##### Methods:
 </details>
@@ -395,7 +400,12 @@
 
 ##### Variables:
 
+
+
+
+
 ##### Methods:
+
 * Vendor[] searchVendor(String name);
 * Product[] searchProduct(String name, enum type);
 * Product[] productSortby();
