@@ -294,7 +294,7 @@
 * void setVerified(Boolean isVerified)
 * Boolean updatePassword(String newPassword)
 * Boolean signOut()
-* RegisteredUser signInWithPersonalInformation(Personal Information personalInformation)
+* RegisteredUser signIn(Personal Information personalInformation)
 * RegisteredUser signInWithGoogle()
 
 
