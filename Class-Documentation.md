@@ -65,6 +65,11 @@
 <summary> <strong> Vendor <i>extends RegisteredUser<i> </strong> </summary>
 
 ##### Variables:
+Product[] products
+Company company
+Rating rating
+
+
 
 ##### Methods:
 
