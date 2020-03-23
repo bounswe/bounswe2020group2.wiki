@@ -16,6 +16,7 @@
 * **List:** a list of products that is created by a user
 * **Order:** an order contains information about a purchase of a list of products that were in the shopping cart.
 * **Product:** a thing that can be bought and sold
+* **Registered User:** a user who is using this application or web service after sign in
 * **Quick Registration**: when a Guest user attempts to checkout their shopping cart, the system asks the user to signup (through a popup/modal form) before being able to continue with the checkout process. This lets the user proceed with the checkout smoothly without any hassle.
 * **Regular signup**: a signup method where the user enters their information manually
 * **Semantic Search:** a type of search where the contextual information is prioritized over the exact sentence that is being searched. The given string is searched in the following fields:
@@ -70,7 +71,7 @@
 
 * **1.1.3 Search**
 
-  * **1.1.3.1**  Guest and Customer users shall be able to perform a semantic search for a product over:
+  * **1.1.3.1**  Guest and Registered users  users shall be able to perform a semantic search for a product over:
       * **1.1.3.1.1** Name of the product
       * **1.1.3.1.2** Description of the product
       * **1.1.3.1.3** Type of the product
@@ -78,7 +79,7 @@
 
   + **1.1.3.2 Filter**
 
-    * **1.1.3.2.1** Guest and Customer users shall be able to filter the products according to:  
+    * **1.1.3.2.1** Guest and Registered users  shall be able to filter the products according to:  
      
       * **1.1.3.2.1.1**  Product's Average customer review (Product rating)
       * **1.1.3.2.1.2**  Product vendor
@@ -87,7 +88,7 @@
 
   + **1.1.3.3 Sort**
 
-    - **1.1.3.3.1** Guest and Customer users shall be able to sort the products according to:  
+    - **1.1.3.3.1** Guest and Registered users  shall be able to sort the products according to:  
 
       * **1.1.3.3.1.1**  Best sellers
       * **1.1.3.3.1.2**  Newest arrivals
@@ -95,7 +96,7 @@
       * **1.1.3.3.1.4**  Average customer review (Rating)
       * **1.1.3.3.1.5**  Number of comments
 
-  + **1.1.3.4** Guest and Customer users shall be able to see the information below about the products they searched:
+  + **1.1.3.4** Guest and Registered users  shall be able to see the information below about the products they searched:
 
       * **1.1.3.4.1**  Product type
       * **1.1.3.4.2**  Product picture
@@ -106,7 +107,7 @@
       * **1.1.3.4.6**  Description about the product
       
   
-  + **1.1.3.5** Guest and Customer users shall be able to see the information below about the vendors they searched:
+  + **1.1.3.5** Guest and Registered users  shall be able to see the information below about the vendors they searched:
 
       * **1.1.3.5.1**  Company name or personal name
       * **1.1.3.5.2**  Company logo picture or personal picture
@@ -114,9 +115,9 @@
       * **1.1.3.5.4**  Products of this vendor
       * **1.1.3.5.5**  Comments about the vendor
  
-  + **1.1.3.6** Guest and Customer users shall be able to search a product by entering their name or type.
+  + **1.1.3.6** Guest and Registered users  shall be able to search a product by entering their name or type.
 
-  + **1.1.3.7** Guest and Customer users shall be able to search a vendor by entering their name.
+  + **1.1.3.7** Guest and Registered users  shall be able to search a vendor by entering their name.
 
 * **1.1.4 Product Details**
 
