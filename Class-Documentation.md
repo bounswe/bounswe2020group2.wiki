@@ -65,11 +65,6 @@
 <summary> <strong> Vendor <i>extends RegisteredUser<i> </strong> </summary>
 
 ##### Variables:
-* Product[] products
-* Company company
-* Rating rating
-
-
 
 ##### Methods:
 
@@ -174,18 +169,18 @@
 
 ##### Variables:
 
+* ProductInformation productInformation
+* Vendor vendor
 * Rating rating
 * Comment[] comments
-* String description
-* Date arrivalDate
+
 
 ##### Methods:
 
-* String getName()
-* String getDescription()
-* Enum getType()
+* ProductInformation getInformation()
 * Vendor getVendor()
-* Date getArrivalDate
+* Comment[] getComments()
+
 
 
 <ul>
@@ -228,6 +223,7 @@
 * ProductList includedProducts
 
 ##### Methods:
+
 * void addProduct(Product product)
 * void deleteProduct(Product product)
 * void clearAll()
@@ -302,8 +298,8 @@
 * String getAuthorization(String authenticationToken)
 * Boolean checkGoogleSignUpPermission(String authorizationToken)
 * void setGoogleSignUpPermission(String authenticationToken)
-* Boolean checkGoogleSignUpPermission(String authorizationToken)
-* void setGoogleSignUpPermission(String authenticationToken)
+* Boolean checkUpdateProductInformationPermission(String authorizationToken)
+* void setUpdateProductInformationPermission(String authenticationToken)
 
 
 
@@ -378,11 +374,11 @@
 <summary> <strong> ProductInformation </strong> </summary>
 
 ##### Variables:
+
 * String name
 * Enum type
 * String productPicture
-* Long Price
-* Vendor vendor
+* Double Price
 * String description
 
 ##### Methods:
@@ -395,7 +391,7 @@
 * String getName()
 * Enum getType()
 * String getPicture()
-* Long getPrice()
+* Double getPrice()
 * String getDescription()
 * Vendor getVendor()
 
@@ -408,7 +404,7 @@
 
 ##### Variables:
 
-Filter filter
+* Filter filter
 
 
 
