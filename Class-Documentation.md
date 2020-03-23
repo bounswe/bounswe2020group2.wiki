@@ -31,6 +31,23 @@
 ##### Methods:
 </details>
 </ul>
+
+<ul>
+<details>
+<summary> <strong> Database </strong> </summary>
+
+##### Variables:
+
+* String email
+* String encryptedPassword
+* String authorizationToken
+* String expirationDate
+
+##### Methods:
+
+</details>
+</ul>
+
 <ul>
 <details>
 <summary> <strong> Admin <i>extends RegisteredUser<i> </strong> </summary>
@@ -271,6 +288,16 @@
 ##### Variables:
 
 ##### Methods:
+
+* Boolean isAdmin()
+* Boolean isVendor()
+* Boolean isCustomer()
+* Boolean isAuthorized(String authorizationToken)  
+* void setAuthorized(Boolean isAuthorized)
+* String getAuthority(String authenticationToken)
+* 
+
+
 </details>
 </ul>
 
@@ -281,14 +308,17 @@
 ##### Variables:
 
 
-
 ##### Methods:
 
 * Boolean isAuthenticated(String authenticationToken)  
 * void setAuthenticated(Boolean isAuthenticated)
-* String getAuthority(String email, String password)
+* String getAuthentication(String email)
 * Boolean login(String email,String password)
 * void sendPasswordResetEmail(String email)
+* String getEncryptedPassword(String password)
+* String getDecryptedPassword(String encryptedPassword)
+* Boolean validatePassword(String password)
+* Boolean validateUsername(String username)
 * Boolean updateEmail(String newUserEmail)
 * Boolean verifyEmail(String email)
 * void setVerified(Boolean isVerified)
@@ -296,8 +326,7 @@
 * Boolean signOut()
 * RegisteredUser signIn(Personal Information personalInformation)
 * RegisteredUser signInWithGoogle()
-
-
+* Tuple<String> getCredentials(PersonalInformation personalInformation)
 
 </details>
 </ul>
