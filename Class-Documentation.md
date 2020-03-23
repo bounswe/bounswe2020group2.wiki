@@ -280,22 +280,25 @@
 
 ##### Variables:
 
-* HashSet <String> authorities
+* UserTable
+* TokenTable
 
 
 ##### Methods:
 
-* HashSet <String> getAuthorities()
 * Boolean isAuthenticated(String authenticationToken)  
 * void setAuthenticated(Boolean isAuthenticated)
 * String getAuthority(Credentials credentials)
-* Boolean validateLogin()
+* Boolean loginWithEmail(Credentials credentials)
 * void sendPasswordResetEmail(String userEmail)
-* Boolean updateEmail(String userEmail)
+* Boolean updateEmail(String newUserEmail)
 * Boolean verifyEmail(String userEmail)
+* void setVerified(Boolean isVerified)
 * Boolean updatePassword(String newPassword)
 * Boolean signOut()
-* 
+* RegisteredUser signInWithPersonalInformation(Personal Information personalInformation)
+* RegisteredUser signInWithGoogle()
+
 
 
 </details>
