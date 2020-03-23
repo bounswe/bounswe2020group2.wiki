@@ -193,6 +193,8 @@
 ##### Variables:
 
 * ProductInformation productInformation
+* Enum status
+* Location deliverableTo
 * Vendor vendor
 * Rating rating
 * Comment[] comments
@@ -227,7 +229,6 @@
 
 ##### Variables: 
 
-* Enum status
 * Date orderDate
 * Date deliverDate
 * Long trackingID
@@ -284,6 +285,7 @@
 ##### Variables:
 
 ##### Methods:
+
 </details>
 </ul>
 
@@ -323,6 +325,8 @@
 * void setGoogleSignUpPermission(String authenticationToken)
 * Boolean checkUpdateProductInformationPermission(String authorizationToken)
 * void setUpdateProductInformationPermission(String authenticationToken)
+* Boolean checkUpdateStockInformationPermission(String authorizationToken)
+* void setUpdateStockInformationPermission(String authenticationToken)
 
 
 
@@ -372,6 +376,12 @@
 * String logo
 
 ##### Methods:
+
+* void setName(String name)
+* void setLogo(String logo)
+* String getName()
+* String getLogo()
+
 </details>
 </ul>
 
@@ -456,9 +466,20 @@
 * Int hour
 * Int minutes
 
+
 ##### Methods:
 
 * void adjust(Location address)
+* void setDay(Int day)
+* Int getDay()
+* void setMonth(Int month)
+* Int getMonth()
+* void setYear(Int year)
+* Int getYear()
+* void setHour(Int hour)
+* Int getHour()
+* void setMinutes(Int minutes)
+* Int getMinutes()
 
 </details>
 </ul>
