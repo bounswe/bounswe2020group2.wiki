@@ -53,7 +53,7 @@
 </ul>
 <ul>
 <details>
-<summary> <strong> RegisteredUser <i>extends User<i> </strong> </summary>
+<summary> <strong> User </strong> </summary>
 
 ##### Variables:
 
@@ -73,7 +73,17 @@
 
 <ul>
 <details>
-<summary> <strong>  RegisteredUser </strong> </summary>
+<summary> <strong> Guest <i>extends User<i> </strong> </summary>
+
+##### Variables:
+
+##### Methods:
+</details>
+</ul>
+
+<ul>
+<details>
+<summary> <strong>  RegisteredUser <i>extends User<i> </strong> </summary>
 
 ##### Variables:
 
