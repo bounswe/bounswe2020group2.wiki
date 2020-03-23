@@ -106,7 +106,6 @@
 
 * PersonalInformation personalInfo
 * Location address
-* String authenticationToken
 * Boolean isVerified
 * Boolean signedUpWithGoogle
 * Message[] chats
