@@ -280,19 +280,17 @@
 
 ##### Variables:
 
-* UserTable
-* TokenTable
 
 
 ##### Methods:
 
 * Boolean isAuthenticated(String authenticationToken)  
 * void setAuthenticated(Boolean isAuthenticated)
-* String getAuthority(Credentials credentials)
-* Boolean loginWithEmail(Credentials credentials)
-* void sendPasswordResetEmail(String userEmail)
+* String getAuthority(String email, String password)
+* Boolean login(String email,String password)
+* void sendPasswordResetEmail(String email)
 * Boolean updateEmail(String newUserEmail)
-* Boolean verifyEmail(String userEmail)
+* Boolean verifyEmail(String email)
 * void setVerified(Boolean isVerified)
 * Boolean updatePassword(String newPassword)
 * Boolean signOut()
