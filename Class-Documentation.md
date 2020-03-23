@@ -294,7 +294,10 @@
 * Boolean isAuthorized(String authorizationToken)  
 * void setAuthorized(Boolean isAuthorized)
 * String getAuthorization(String authenticationToken)
-* Boolean checkGoogleSignUp(String authorizationToken)
+* Boolean checkGoogleSignUpPermission(String authorizationToken)
+* void setGoogleSignUpPermission(String authenticationToken)
+* Boolean checkGoogleSignUpPermission(String authorizationToken)
+* void setGoogleSignUpPermission(String authenticationToken)
 
 
 
@@ -342,7 +345,6 @@
 
 * String name
 * String logo
-
 
 ##### Methods:
 </details>
@@ -400,7 +402,7 @@
 
 ##### Variables:
 
-
+Filter filter
 
 
 
