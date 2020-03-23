@@ -18,7 +18,7 @@
 * **Product:** a thing that can be bought and sold
 * **Quick Registration**: when a Guest user attempts to checkout their shopping cart, the system asks the user to signup (through a popup/modal form) before being able to continue with the checkout process. This lets the user proceed with the checkout smoothly without any hassle.
 * **Registered User:** a user who is using this application or web service after sign in
-* **Regular signup**: a signup method where the user enters their information manually
+* **Regular Sign Up**: a signup method where the user enters their information manually
 * **Semantic Search:** a type of search where the contextual information is prioritized over the exact sentence that is being searched. The given string is searched in the following fields:
     - Product Description
     - Product Details
@@ -31,14 +31,14 @@
 
 # Requirements
 
-## 1. Functional requirements
+## 1. Functional Requirements
 
 
 <ul>
 <details>
-<summary> <strong>  1.1. User requirements </strong> </summary>
+<summary> <strong>  1.1. User Requirements </strong> </summary>
 
-* **1.1.1 Signup**
+* **1.1.1 Sign Up**
 
   + **1.1.1.1** Customer, Vendor users shall be able to sign up to the system via one of the following methods:
 
@@ -62,16 +62,16 @@
 
 * **1.1.2 Login**
 
-  + **1.1.2.1** Customer, Vendor and Admin users who signed up with their Google account shall be able to login with their Google account
+  + **1.1.2.1** Registered users who signed up with their Google account shall be able to login with their Google account
 
-  + **1.1.2.2** Customer, Vendor and Admin users who signed up with a regular signup shall be able to login by providing the following information.
+  + **1.1.2.2** Registered users who signed up with a regular signup shall be able to login by providing the following information.
 
     - **1.1.2.1.1** Username
     - **1.1.2.1.2** Password
 
 * **1.1.3 Search**
 
-  * **1.1.3.1**  Guest and Registered users  users shall be able to perform a semantic search for a product over:
+  * **1.1.3.1**  Guest and Registered users shall be able to perform a semantic search for a product over:
       * **1.1.3.1.1** Name of the product
       * **1.1.3.1.2** Description of the product
       * **1.1.3.1.3** Type of the product
@@ -79,7 +79,7 @@
 
   + **1.1.3.2 Filter**
 
-    * **1.1.3.2.1** Guest and Registered users  shall be able to filter the products according to:  
+    * **1.1.3.2.1** Guest and Registered users shall be able to filter the products according to:  
      
       * **1.1.3.2.1.1**  Product's Average customer review (Product rating)
       * **1.1.3.2.1.2**  Product vendor
@@ -88,7 +88,7 @@
 
   + **1.1.3.3 Sort**
 
-    - **1.1.3.3.1** Guest and Registered users  shall be able to sort the products according to:  
+    - **1.1.3.3.1** Guest and Registered users shall be able to sort the products according to:  
 
       * **1.1.3.3.1.1**  Best sellers
       * **1.1.3.3.1.2**  Newest arrivals
@@ -96,7 +96,7 @@
       * **1.1.3.3.1.4**  Average customer review (Rating)
       * **1.1.3.3.1.5**  Number of comments
 
-  + **1.1.3.4** Guest and Registered users  shall be able to see the information below about the products they searched:
+  + **1.1.3.4** Guest and Registered users shall be able to see the information below about the products they searched:
 
       * **1.1.3.4.1**  Product type
       * **1.1.3.4.2**  Product picture
@@ -107,7 +107,7 @@
       * **1.1.3.4.6**  Description about the product
       
   
-  + **1.1.3.5** Guest and Registered users  shall be able to see the information below about the vendors they searched:
+  + **1.1.3.5** Guest and Registered users shall be able to see the information below about the vendors they searched:
 
       * **1.1.3.5.1**  Company name or personal name
       * **1.1.3.5.2**  Company logo picture or personal picture
@@ -115,7 +115,7 @@
       * **1.1.3.5.4**  Products of this vendor
       * **1.1.3.5.5**  Comments about the vendor
  
-  + **1.1.3.6** Guest and Registered users  shall be able to search a product by entering their name or type.
+  + **1.1.3.6** Guest and Registered users shall be able to search a product by entering their name or type.
 
   + **1.1.3.7** Guest and Registered users  shall be able to search a vendor by entering their name.
 
