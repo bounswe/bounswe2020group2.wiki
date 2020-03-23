@@ -33,7 +33,7 @@
 </ul>
 <ul>
 <details>
-<summary> <strong> Admin extends User </strong> </summary>
+<summary> <strong> Admin <i>extends RegisteredUser<i> </strong> </summary>
 
 ##### Variables:
 
@@ -43,7 +43,17 @@
 <ul>
 
 <details>
-<summary> <strong> Vendor extends User </strong> </summary>
+<summary> <strong> Vendor <i>extends RegisteredUser<i> </strong> </summary>
+
+##### Variables:
+
+##### Methods:
+
+</details>
+</ul>
+<ul>
+<details>
+<summary> <strong> RegisteredUser <i>extends User<i> </strong> </summary>
 
 ##### Variables:
 
@@ -63,7 +73,7 @@
 
 <ul>
 <details>
-<summary> <strong>  User </strong> </summary>
+<summary> <strong>  RegisteredUser </strong> </summary>
 
 ##### Variables:
 
@@ -84,7 +94,7 @@
 
 <ul>
 <details>
-<summary> <strong> Customer <i>extends User </i> </strong> </summary>
+<summary> <strong> Customer <i>extends RegisteredUser </i> </strong> </summary>
 
 ##### Variables:
 
