@@ -246,7 +246,7 @@
 
 <ul>
 <details>
-<summary> <strong> AuthorizationController </strong> </summary>
+<summary> <strong> AuthorizationService </strong> </summary>
 
 ##### Variables:
 
