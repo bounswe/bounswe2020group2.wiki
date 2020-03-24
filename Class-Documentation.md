@@ -27,6 +27,7 @@
 
 </details>
 </ul>
+
 <ul>
 <details>
 <summary><strong> MessageController </strong></summary>
@@ -81,6 +82,7 @@
 
 </details>
 </ul>
+
 <ul>
 <details>
 <summary> <strong> ProductDeliverySystem </strong> </summary>
@@ -96,12 +98,10 @@
 * void receiveOrderRequest(Date orderDate,Product product)
 * void deliver(Int orderId)
 
-
 </details>
 </ul>
 
-</details>
-</ul>
+
 <ul>
 <details>
 <summary> <strong> OrderController </strong> </summary>
@@ -170,6 +170,8 @@ List <Notification>
 
 ##### Methods:
 
+</details>
+</ul>
 
 <ul>
 <details>
@@ -184,8 +186,8 @@ List <Notification>
 
 </details>
 </ul>
-<ul>
 
+<ul>
 <details>
 <summary> <strong> Vendor <i>extends RegisteredUser<i> </strong> </summary>
 
@@ -201,8 +203,8 @@ List <Notification>
 
 
 </details>
-
 </ul>
+
 <ul>
 <details>
 <summary> <strong> User </strong> </summary>
@@ -214,7 +216,6 @@ List <Notification>
 </details>
 </ul>
 
-</ul>
 <ul>
 <details>
 <summary> <strong> PaymentController </strong> </summary>
@@ -240,7 +241,7 @@ List <Notification>
 </details>
 </ul>
 
-</ul>
+
 <ul>
 <details>
 <summary> <strong> ProductController </strong> </summary>
@@ -443,7 +444,8 @@ HashMap <Int,Product> products
 </details>
 </ul>
 
-
+<ul>
+<details>
 <summary> <strong> Location </strong> </summary>
 
 ##### Variables:
