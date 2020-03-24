@@ -1,3 +1,4 @@
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/Getflix.png)
 ```
 @startuml Getflix
 ' skinparam linetype polyline
@@ -446,16 +447,31 @@ ProductDeliverySystem -> OrderInformation : controls >
 
 NotificationSystem -> Notification : controls >
 NotificationSystem -> Product : watches >
-NotificationSystem -[hidden]left- ProductController
+' NotificationSystem -[hidden]left- ProductController
 
 MessageController -> Message : controls >
 
-OrderController -[hidden]down- PaymentController
-PaymentController -[hidden]down- ProductController
-ProductController -[hidden]down- ProductListController
-ProductDeliverySystem -[hidden]up- CommentRateSystem
-' CommentRateSystem -[hidden]down- AuthenticationController
-AuthenticationController -[hidden]up- AuthorizationService
+' OrderController -[hidden]down- PaymentController
+' PaymentController -[hidden]down- ProductController
+' ProductController -[hidden]down- ProductListController
+' ProductDeliverySystem -[hidden]up- CommentRateSystem
+' ' CommentRateSystem -[hidden]down- AuthenticationController
+' AuthenticationController -[hidden]up- AuthorizationService
+
+RegisteredUser "1" *-- "1" MessageController
+MessageController "1" *-- "0..*" Message : controls
+Message "1"  --> "2" RegisteredUser : has
+NotificationSystem "1" *-- "0..*" Notification : controls
+RecommenderSystem "1"--> "0..*" Product : has
+Vendor "1" *-- "1" ProductController
+Vendor "1" *-- "1" ProductDeliverySystem 
+Vendor "1" *-- "1" CustomerInformation
+PaymentController "1"  --> "0..*"  Product : has
+OrderController "1" o-- "0..*"  OrderInformation : has
+ProductDeliverySystem "1" o-- "0..*"  OrderInformation : has
+ProductController "1" *-- "0..*" Product : controls
+Guest "1"  --> "0..*"  Product : has
+@enduml
 
 @enduml
 ```
