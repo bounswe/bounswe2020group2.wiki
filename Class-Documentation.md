@@ -36,7 +36,7 @@ class Card {
     Int securityCode
     String owner
     Date expirationDate
-    Enum type
+    Type type
 
     Boolean validateCardId()
     Boolean verify()
@@ -111,6 +111,8 @@ class User {
     String authenticationToken
 
     List<Comment> viewComment(Product product)
+    List<Product> searchProduct(String keyword, Category category)
+    List<Vendor> searchVendor(String keyword)
 }
 
 class PaymentController {
@@ -139,9 +141,9 @@ class ProductController {
 
     void changePrice(int id,int newPrice)
     void deleteProduct(int id)
-    Int encryptProduct(String name,Enum type,String,Double Price)
-    Product createProduct(String name,Enum type,String productPicture,Double Price,String description)
-    void setCargoInformation(Enum status, List<Location> deliverableTo)
+    Int encryptProduct(String name,Category category,String,Double Price)
+    Product createProduct(String name,Category category,String productPicture,Double Price,String description)
+    void setCargoInformation(Status status, List<Location> deliverableTo)
     void addProduct(int id, Product product)
     void updateDescriptionOfProduct(int id,string text)
     List<Product> getProducts()
@@ -192,7 +194,7 @@ class ProductListController {
 
 class Product {
     ProductInformation productInformation
-    Enum status
+    Status status
     List<Location> deliverableTo
     Vendor vendor
     Int rate
@@ -343,18 +345,18 @@ class PersonalInformation {
 
 class ProductInformation {
     String name
-    Enum type
+    Category category
     String productPicture
     Double price
     String description
 
     Boolean setPrice(Double price)
     Boolean setName(String name)
-    Boolean setType(Enum type)
+    Boolean setType(Category category)
     Boolean setPicture (String pictureAddress)
     Boolean setDescription(String description)
     String getName()
-    Enum getType()
+    Category getType()
     String getPicture()
     Double getPrice()
     String getDescription()
@@ -363,7 +365,7 @@ class ProductInformation {
 
 class SearchEngine {
     List<Vendor> searchVendor(String name)
-    List<Product> searchProduct(String name, enum type)
+    List<Product> searchProduct(String name, Category category)
     List<Product> bestSellers(List<Product> list)
     List<Product> highToLow(List<Product> list)
     List<Product> lowToHigh(List<Product> list)
@@ -373,6 +375,46 @@ class SearchEngine {
     List<Product> filterByRate(List<Product> productList)
     List<Product> filterByVendor(List<Product> productList)
     List<Product> filterByRange(List<Product> productList)
+}
+
+enum Category {
+  ARTSCRAFTS
+  AUTOMOTIVE
+  BABY 
+  BEAUTYPERSONALCARE 
+  BOOKS
+  BOYSFASHION
+  COMPUTERS
+  CAMERAPHOTO
+  CELLPHONESACCESSORIES
+  DIGITALVIDEOS
+  ELECTRONICS
+  FURNITURE
+  GIRLSFASHION
+  HEALTHHOUSEHOLDS
+  HOMEGARDEN
+  INDUSTRIALSCIENTIFIC
+  LUGGAGE
+  MENSFASHION
+  MOVIESTVS
+  MUSICCDS
+  PETSUPPLIES
+  SOFTWARE
+  SPORTSOUTDOOR
+  TOYSGAMES
+  VIDEOGAMES
+  WOMENSFASHION
+}
+
+enum Type{
+  CREDITCARD
+  DEBITCARD
+}
+
+enum Status{
+  AVAILABLE
+  OUTOFSTOCK
+  ONLINEONLY
 }
 
 OrderController -> Order : controls
