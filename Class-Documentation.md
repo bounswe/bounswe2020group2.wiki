@@ -37,12 +37,12 @@
 
 ##### Methods:
 
-* Message createMessage(Int productId,String context,RegisteredUser sender,RegisteredUser receiver)
+* Message createMessage(Int productId,String context,RegisteredUser receiver)
 * Boolean sendMessage(Message message)
 * void receiveMessage(Message message)
-* Boolean validateOrder(Product product, RegisteredUser sender)
-* Boolean validateReceiver(RegisteredUser receiver,RegisteredUser)
-* void createNotification(Message message)
+* Boolean validateOrder(Int productId)
+* Boolean validateReceiver(RegisteredUser receiver)
+* MessageNotification createNotification(Message message)
 * List<Message> getChat(RegisteredUser user)
 * HashMap<RegisteredUser,List < Message >>  getChats()
 
@@ -51,15 +51,10 @@
 
 <ul>
 <details>
-<summary><strong> Notification </strong></summary>
+<summary><strong> MessageNotification </strong></summary>
 
 ##### Variables:
 
-* Long id 
-* Int securityCode
-* String owner
-* Date expirationDate
-* Enum type
 
 ##### Methods:
 
