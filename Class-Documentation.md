@@ -1,4 +1,5 @@
 ![](https://github.com/bounswe/bounswe2020group2/blob/master/images/Getflix.png)
+
 ```
 @startuml Getflix
 ' skinparam linetype polyline
@@ -123,6 +124,9 @@ class User {
     # String authenticationToken
 
     + List<Comment> viewComment(Product product)
+
+    + List<Product> searchProduct(String keyword, Category category)
+    + List<Vendor> searchVendor(String keyword)
 }
 
 class PaymentController {
@@ -192,6 +196,11 @@ class Customer extends RegisteredUser {
     + Boolean sendComment(Int rate, String comment, Customer sender,Product product)
     + void like(Comment comment)
     + void dislike(Comment comment)
+
+    + Boolean sendComment(Int rate, String comment, Customer sender,Product product)
+    + void addToCart(Product product, Int quantity)
+    + void removeFromCart(Product product)
+    + HashMap<Product,Int> getShoppingCart()
 }
 
 class ProductListController {
@@ -471,7 +480,13 @@ OrderController "1" o-- "0..*"  OrderInformation : has
 ProductDeliverySystem "1" o-- "0..*"  OrderInformation : has
 ProductController "1" *-- "0..*" Product : controls
 Guest "1"  --> "0..*"  Product : has
-@enduml
 
+PaymentController "1"--> "1" Card : has
+ProductListController "1" -> "0..*" Product : controls
+AuthenticationController "1" *-- "0..*" User 
+CommentRateSystem "1" *-- "0..*" Comment : controls
+CommentRateSystem "1" *-- "0..*" Reply : controls
+AuthorizationService "1" ->"0..*" User : controls
+NotificationSystem "1"-> "0..*" Product : watches
 @enduml
 ```
