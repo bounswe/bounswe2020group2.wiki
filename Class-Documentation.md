@@ -392,8 +392,9 @@ HashMap <Int,Product> products
 * Enum status
 * List<Location> deliverableTo
 * Vendor vendor
-* Rating rating
-* List<Comment> comments
+* Int rate
+* Long numOfReviews
+* List < Comment> comments
 * Date date
 
 
