@@ -35,10 +35,11 @@
 
 ##### Methods:
 
-* Message createMessage(String 
-* sendMessage(RegisteredUser,Message
-
-
+* Message createMessage(Product product,String text,RegisteredUser sender,RegisteredUser receiver)
+* Boolean sendMessage(Message message)
+* Boolean receiveMessage(Message message)
+* Boolean validateReceiver(RegisteredUser receiver,RegisteredUser)
+* Boolean validateOrder(Product product, RegisteredUser sender)
 
 </details>
 </ul>
@@ -156,10 +157,6 @@
 * Double getTotalAmount()
 * Boolean verifyCard()
 * Boolean makePayment(Product product)
-
-
-
-
 
 </details>
 </ul>
