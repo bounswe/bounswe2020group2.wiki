@@ -270,7 +270,7 @@ HashMap <Int,Product> products
 * PersonalInformation personalInfo
 * Boolean isVerified
 * Boolean isSignedUpWithGoogle
-* Message[] chats
+* MessageController messageController
 
 ##### Methods:
 
