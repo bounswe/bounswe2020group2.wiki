@@ -1,10 +1,10 @@
 ## Sign-in 
 
-<img alt="https://github.com/bounswe/bounswe2020group2/blob/master/images/Sequence%20Diagrams/sign-in.jpeg" />
+<img alt="" src="https://github.com/bounswe/bounswe2020group2/blob/master/images/Sequence%20Diagrams/sign-in.jpeg" />
 
 ## Search with sorting 
 
-<img alt="https://github.com/bounswe/bounswe2020group2/blob/master/images/SequenceDiagrams/search.jpeg" />
+<img alt="" src="https://github.com/bounswe/bounswe2020group2/blob/master/images/SequenceDiagrams/search.jpeg" />
 
 ## Admin deletes an abusive comment
 
@@ -16,6 +16,6 @@
 
 ## Adding comment to a product 
 
-<img alt="https://github.com/bounswe/bounswe2020group2/blob/master/images/Sequence%20Diagrams/Commenting%20a%20product%20(1).jpeg" />
+<img alt="" src="https://github.com/bounswe/bounswe2020group2/blob/master/images/Sequence%20Diagrams/Commenting%20a%20product%20(1).jpeg" />
 
 
