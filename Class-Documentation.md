@@ -112,10 +112,11 @@
 
 ##### Methods:
 
-* void setOrdered(OrderInformation orderInformation)
-* OrderInformation createOrder(Date orderDate, String status, Date deliverDate, String trackingId,String trackingURL)
-* void receiveOrderRequest(Date orderDate,Product product)
-* void deliver(Int orderId)
+* void addOrder(OrderInformation orderInformation)
+* OrderInformation getOrderInformation(Int orderId)
+* void cancelOrder(Int orderId)
+* Boolean validateOrderCancellation(Int orderId)
+* List<
 
 
 </details>
@@ -222,7 +223,7 @@ List <Notification>
 
 ##### Variables:
 
-* List<Product> orders
+* HashMap<Product,Int> orders
 * Card card
 * Location billingAddress
 * Location deliveryAddress
@@ -237,6 +238,9 @@ List <Notification>
 * Boolean verifyCard()
 * Boolean makePayment(Product product)
 * void setOrders(List<product> order)
+* List<Product> getOrders()
+* OrderInformation createOrder(Int orderId,Date orderDate)
+* void saveOrder(OrderInformation orderInformation)
 
 </details>
 </ul>
@@ -271,7 +275,7 @@ HashMap <Int,Product> products
 
 ##### Variables:
 
-* List < Product> shoppingCart
+* HashMap< Product,Int> shoppingCart
 * PaymentController paymentController
 
 ##### Methods:
@@ -392,6 +396,7 @@ HashMap <Int,Product> products
 ##### Variables: 
 
 * String status
+* Int quantity
 * Date orderDate
 * Date deliverDate
 * String trackingId
@@ -407,6 +412,9 @@ HashMap <Int,Product> products
 * Date getDeliverDate()
 * String getTrackingId()
 * String getTrackingURL()
+* Double getTotalAmount()
+* void setQuantity(Int quantity)
+* Int getQuantity()
 
 </details>
 </ul>
