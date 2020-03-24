@@ -190,6 +190,10 @@ List <Notification>
 
 ##### Methods:
 
+* void banUser(RegisteredUser user)
+* void deleteComment(Comment comment)
+* void deleteReply(Reply reply)
+
 
 </details>
 </ul>
