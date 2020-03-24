@@ -30,7 +30,7 @@
 
 ##### Variables:
 
-* HashMap<RegisteredUser,List < Message > > chats
+* HashMap<RegisteredUser,List < Message >> chats
 
 
 ##### Methods:
@@ -71,11 +71,14 @@
 <summary> <strong> Alarm </strong> </summary>
 
 ##### Variables:
+
 * registeredUser user
 * boolean thresholdexist
 * int threshold
 * Product product
+
 ##### Methods:
+
 </details>
 </ul>
 
@@ -104,6 +107,8 @@
 ##### Variables:
 
 ##### Methods:
+
+
 </details>
 </ul>
 <ul>
@@ -180,6 +185,7 @@ HashMap <Int,Product> products
 * void setCargoInformation(Enum status, List<Location> deliverableTo)
 * void addProduct(int id, Product product)
 * void updateDescriptionOfProduct(int id,string text)
+* List<Product> getProducts()
 
 </details>
 </ul>
@@ -213,11 +219,10 @@ HashMap <Int,Product> products
 
 * PersonalInformation personalInfo
 * Boolean isVerified
+* Boolean isSignedUpWithGoogle
 * Message[] chats
 
 ##### Methods:
-
-
 
 
 </details>
@@ -229,9 +234,9 @@ HashMap <Int,Product> products
 
 ##### Variables:
 
-* List<Product> orders
+* HashMap<Int,OrderInformation> orders
 * List<Product> shoppingCart
-* Card[] creditCard
+* List<Card> creditCard
 * ProductListController lists
 
 
@@ -275,6 +280,7 @@ HashMap <Int,Product> products
 * Vendor vendor
 * Rating rating
 * List<Comment> comments
+* Date date
 
 
 ##### Methods:
@@ -285,6 +291,8 @@ HashMap <Int,Product> products
 * void addLocation(Location newLocation)
 * void setDeliverableTo(List<Location> locations)
 * void setVendor(Vendor vendor)
+* void setDate(Date date)
+* Date getDate()
 
 
 
@@ -305,16 +313,25 @@ HashMap <Int,Product> products
 
 <ul>
 <details>
-<summary> <strong>  Order </i></strong> </summary>
+<summary> <strong>  OrderInformation </i></strong> </summary>
 
 ##### Variables: 
 
 * Date orderDate
 * Date deliverDate
-* Long trackingID
+* String trackingId
 * String trackingURL
 
 ##### Methods:
+
+* void setDeliverDate(Date date)
+* void setTrackingId(String TrackingId)
+* void setTrackingURL(String TrackingURL)
+* void setOrderDate(Date date)
+* Date getOrderDate()
+* Date getDeliverDate()
+* String getTrackingId()
+* String getTrackingURL()
 
 </details>
 </ul>
@@ -335,10 +352,9 @@ HashMap <Int,Product> products
 
 ##### Methods:
 
-* Boolean like()
-* Boolean dislike()
 * Long getNumOfLikes
 * Long getNumOfDislikes
+
 </details>
 </ul>
 
