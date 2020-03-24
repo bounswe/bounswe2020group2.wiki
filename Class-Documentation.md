@@ -6,12 +6,12 @@ class Message {
     Date date
     RegisteredUser sender
     RegisteredUser receiver
+
     RegisteredUser getSender()
     RegisteredUser getReceiver()
     Int getSubject()
     String getText()
     Date getDate()
-
     void setReceiver(RegisteredUser user)
     void setSender(RegisteredUser user)
     void setDate(Date date)
