@@ -76,8 +76,7 @@
 
 ##### Variables:
 
-* int threshold
-
+* 
 ##### Methods:
 
 </details>
