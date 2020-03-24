@@ -91,7 +91,12 @@
 
 ##### Methods:
 
-* createOrder
+* Boolean validateOrderAddress(Int productId,Location address)
+* void setOrdered(OrderInformation orderInformation)
+* OrderInformation createOrder(Date orderDate, String status, Date deliverDate, String trackingId,String trackingURL)
+* void receiveOrderRequest(Date orderDate,Product product)
+* void deliver(Int orderId)
+
 
 </details>
 </ul>
