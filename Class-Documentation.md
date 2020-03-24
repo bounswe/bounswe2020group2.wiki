@@ -247,7 +247,7 @@ HashMap <Int,Product> products
 
 ##### Variables:
 
-* List<Product> shoppingCart
+* List <Product> shoppingCart
 * PaymentController paymentController
 
 ##### Methods:
