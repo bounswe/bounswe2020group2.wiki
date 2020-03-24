@@ -186,7 +186,7 @@ HashMap <Int,
 
 ##### Variables:
 
-* ShoppingCart shoppingCart
+* List<Product> shoppingCart
 * PaymentController paymentController
 
 ##### Methods:
@@ -234,11 +234,8 @@ HashMap <Int,
 
 * Boolean writeComment(String commentText)
 * ProductList createList(Product[] products)
-* Boolean editName(String newName)
-* Boolean addProduct(Product newProduct)
-* Boolean deleteProduct(Product product)
 * Boolean cancelOrder(Order order)
-* Long totalPayment()
+
 </details>
 </ul>
 
@@ -272,14 +269,15 @@ HashMap <Int,
 * Location deliverableTo
 * Vendor vendor
 * Rating rating
-* Comment[] comments
+* List<Comment> comments
 
 
 ##### Methods:
 
-* ProductInformation getInformation()
+* ProductInformation getProductInfo()
+
 * Vendor getVendor()
-* Comment[] getComments()
+* List<Comment> getComments()
 
 
 
