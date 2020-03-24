@@ -85,6 +85,30 @@
 
 <ul>
 <details>
+<summary> <strong> CommentRateSystem </strong> </summary>
+
+##### Variables:
+
+
+##### Methods:
+
+* Boolean validateComment(Customer customer,Product product)
+* Comment createComment(Int rate ,String comment,Customer sender)
+* Boolean addComment(Product product,Comment comment)
+* void setRate(Product product,Int rate)
+* void incrementNumOfReviews(Product product)
+* Boolean validateRate(Customer customer,Vendor vendor,Int rate)
+* void setRate(Vendor vendor, Int rate)
+* void incrementNumOfReviews(Vendor vendor)
+* Boolean addReply(Product product, Comment comment, Reply reply)
+* Reply createReply(Vendor vendor, Product product, Comment comment , String text)
+
+</details>
+</ul>
+
+
+<ul>
+<details>
 <summary> <strong> ProductDeliverySystem </strong> </summary>
 
 ##### Variables:
@@ -195,11 +219,11 @@ List <Notification>
 * ProductController productController
 * ProductDeliverySystem productDeliverySystem	
 * CompanyInformation company	
-* Rating rating
-
+* Int rate
+* Long numberOfReviews
 
 ##### Methods:
- 
+
 * Boolean reply(Comment comment,Reply reply)
 
 </details>
