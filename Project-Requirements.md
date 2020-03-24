@@ -317,7 +317,7 @@
 
 * **1.2.11 Direct Messaging Functionality**
   + **1.2.11.1** The system shall provide direct messaging functionality between customers and vendors.
-  + **1.2.11.2** The system shall provide direct messaging functionality between non-admin users and registered users for support.
+  + **1.2.11.2** The system shall provide direct messaging functionality between admin users and registered users for support.
 
 * **1.2.12** The system provides a like and comment functionality but only to the users whose products has been delivered.
 

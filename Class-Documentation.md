@@ -389,5 +389,3 @@ NotificationSystem -> Product : watches
 MessageController -> Message : controls
 @enduml
 ```
-
-
