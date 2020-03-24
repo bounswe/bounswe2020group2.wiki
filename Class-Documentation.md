@@ -317,6 +317,9 @@ HashMap <Int,Product> products
 
 ##### Methods:
 
+* Boolean sendComment(Int rate, String comment, Customer sender,Product product)
+* like(Comment comment)
+* dislike(Comment comment)
 
 </details>
 </ul>
@@ -422,7 +425,7 @@ HashMap <Int,Product> products
 
 ##### Variables:
 
-* Int point
+* Int rate
 * String comment
 * Customer writer
 * Long numOfLikes
@@ -431,19 +434,8 @@ HashMap <Int,Product> products
 
 ##### Methods:
 
-* Long getNumOfLikes
-* Long getNumOfDislikes
-
-</details>
-</ul>
-
-<ul>
-<details>
-<summary> <strong> CommentController </strong> </summary>
-
-##### Variables:
-
-##### Methods:
+* Long getNumOfLikes()
+* Long getNumOfDislikes()
 
 </details>
 </ul>
@@ -484,7 +476,6 @@ HashMap <Int,Product> products
 
 ##### Variables:
 
-*
 
 ##### Methods:
 
@@ -499,6 +490,7 @@ HashMap <Int,Product> products
 * void setUpdateStockInformationPermission(String authenticationToken)
 * Boolean checkSendMessagePermission(String authorizationToken)
 * void setSendMessagePermission(String authenticationToken)
+
 
 </details>
 </ul>
