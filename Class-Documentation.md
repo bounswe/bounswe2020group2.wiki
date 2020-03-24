@@ -49,20 +49,6 @@
 </details>
 </ul>
 
-<ul>
-<details>
-<summary><strong> MessageNotification </strong></summary>
-
-##### Variables:
-
-
-##### Methods:
-
-* Boolean validateCardId()
-* Boolean verify()
-
-</details>
-</ul>
 
 <ul>
 <details>
@@ -112,8 +98,6 @@
 
 ##### Methods:
 
-</details>
-</ul>
 
 <ul>
 <details>
@@ -122,6 +106,8 @@
 ##### Variables:
 
 ##### Methods:
+
+
 
 
 </details>
