@@ -605,21 +605,25 @@ HashMap <String, Date> authenticationSession
 
 ##### Variables:
 
-* Filter filter
-
-
 
 ##### Methods:
 
-* Vendor[] searchVendor(String name);
-* Product[] searchProduct(String name, enum type);
-* Product[] productSortby();
-* Vendor[] vendorSortby();
-* Product[] productfilterby(Product[] productListToBeFiltered);
-* Vendor[] vendorfilterby(Vendor[] vendorListToBeFiltered);
+* List<Vendor> searchVendor(String name);
+* List<Product> searchProduct(String name, enum type);
+* List<Product> bestSellers(List<Product> list);
+* List<Product> highToLow(List<Product> list);
+* List<Product> lowToHigh(List<Product> list);
+* List<Product> newestArrivals(List<Product> list);
+* List<Product> sortByRate(List<Product> list);
+* List<Product> sortByReviews(List<Product> list);
+* List<Product> filterByRate(List<Product> productList);
+* List<Product> filterByVendor(List<Product> productList);
+* List<Product> filterByRange(List<Product> productList);
+
 
 </details>
 </ul>
+
 
 
 <ul>
