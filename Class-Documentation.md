@@ -169,13 +169,17 @@
 
 ##### Variables:
 
-HashMap <Int,
+HashMap <Int,Product> products
+
 ##### Methods:
 
-* void changePrice(int id,int newprice)
-* void deleteproduct(int id)
-* void addproduct(int id, product product)
-* void changeDescriptionOfProduct(int id,string text)
+* void changePrice(int id,int newPrice)
+* void deleteProduct(int id)
+* Int encryptProduct(String name,Enum type,String,Double Price)
+* Product createProduct(String name,Enum type,String productPicture,Double Price,String description)
+* void setCargoInformation(Enum status, List<Location> deliverableTo)
+* void addProduct(int id, Product product)
+* void updateDescriptionOfProduct(int id,string text)
 
 </details>
 </ul>
