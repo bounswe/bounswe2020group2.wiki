@@ -59,10 +59,8 @@
 
 ##### Methods:
 
-* void createCard(Int securityCode, String owner, Date expirationDate)
-* Boolean validateCardId(Long id)
-* Boolean verifyCard(Int securityCode,Date expirationDate)
-* void deleteCard(Long id)
+* Boolean validateCardId()
+* Boolean verifyCard()
 
 </details>
 </ul>
@@ -158,6 +156,7 @@
 * Double getTotalAmount()
 * Boolean verifyCard()
 * Boolean makePayment(Product product)
+* void setOrders(List<product> order)
 
 </details>
 </ul>
@@ -169,8 +168,7 @@
 
 ##### Variables:
 
-List<Product> products
-
+HashMap <Int,
 ##### Methods:
 
 * void changePrice(int id,int newprice)
@@ -196,6 +194,8 @@ List<Product> products
 * Boolean signUp(PersonalInformation)
 * Boolean signUpWithGoogle()
 * Boolean checkOutShoppingCart()
+* Boolean createCard(Int securityCode, String owner, Date expirationDate)
+
 
 </details>
 </ul>
