@@ -89,14 +89,17 @@
 
 ##### Variables:
 
-* HashMap<Int,OrderInformation> orders
+* HashMap<Customer,OrderInformation> deliveries
 
 ##### Methods:
 
-* void setOrdered(OrderInformation orderInformation)
-* OrderInformation createOrder(Date orderDate, String status, Date deliverDate, String trackingId,String trackingURL)
-* void receiveOrderRequest(Date orderDate,Product product)
-* void deliver(Int orderId)
+* void receiveOrderRequest(Customer customer,OrderInformation orderInformation)
+* void deliver(Customer customer)
+* void setDeliverDate(OrderInformation orderInformation,Date deliverDate)
+* void setTrackingURL(OrderInformation orderInformation,String trackingURL)
+* void setTrackingId(OrderInformation orderInformation,StringTrackingId)
+* void setStatus(OrderInformation orderInformation,String status)
+* void updateCustomer(Customer customer, OrderInformation orderInformation)
 
 </details>
 </ul>
@@ -398,6 +401,7 @@ HashMap <Int,Product> products
 
 ##### Variables: 
 
+* String productName
 * String status
 * Int quantity
 * Date orderDate
