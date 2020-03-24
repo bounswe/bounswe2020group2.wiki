@@ -81,6 +81,20 @@
 
 </details>
 </ul>
+<ul>
+<details>
+<summary> <strong> OrderController </strong> </summary>
+
+##### Variables:
+
+* HashMap<Int,OrderInformation> orders
+
+##### Methods:
+
+* createOrder
+
+</details>
+</ul>
 
 <ul>
 <details>
@@ -265,7 +279,6 @@ HashMap <Int,Product> products
 
 ##### Variables:
 
-* HashMap<Int,OrderInformation> orders
 * List<Product> shoppingCart
 * List<Card> creditCard
 * ProductListController lists
@@ -348,6 +361,7 @@ HashMap <Int,Product> products
 
 ##### Variables: 
 
+* String status
 * Date orderDate
 * Date deliverDate
 * String trackingId
