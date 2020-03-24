@@ -25,6 +25,7 @@
   + [User Scenario #3: Searching](https://github.com/bounswe/bounswe2020group2/wiki/User-Scenario-%233:-Searching)
        + [Mockup](https://github.com/bounswe/bounswe2020group2/wiki/Mockup-For-Scenario-%233:-Searching)
 * [Use-Case Diagram](https://github.com/bounswe/bounswe2020group2/wiki/Use-Case-Diagram)
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2020group2/wiki/Sequence-Diagrams)
 ### 📆 Meeting Notes
 
 * [Meeting Notes #1(13.02.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-1)
