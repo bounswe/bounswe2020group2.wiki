@@ -366,7 +366,8 @@ HashMap <Int,Product> products
 * void setDate(Date date)
 * Date getDate()
 
-
+</details>
+</ul>
 
 <ul>
 <details>
