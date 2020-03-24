@@ -83,7 +83,7 @@
 </ul>
 <ul>
 <details>
-<summary> <strong> OnlineStore </strong> </summary>
+<summary> <strong> ProductDeliverySystem </strong> </summary>
 
 ##### Variables:
 
