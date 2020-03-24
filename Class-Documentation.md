@@ -83,7 +83,7 @@
 </ul>
 <ul>
 <details>
-<summary> <strong> OrderController </strong> </summary>
+<summary> <strong> OnlineStore </strong> </summary>
 
 ##### Variables:
 
@@ -91,7 +91,6 @@
 
 ##### Methods:
 
-* Boolean validateOrderAddress(Int productId,Location address)
 * void setOrdered(OrderInformation orderInformation)
 * OrderInformation createOrder(Date orderDate, String status, Date deliverDate, String trackingId,String trackingURL)
 * void receiveOrderRequest(Date orderDate,Product product)
@@ -100,6 +99,30 @@
 
 </details>
 </ul>
+
+</details>
+</ul>
+<ul>
+<details>
+<summary> <strong> OrderController </strong> </summary>
+
+##### Variables:
+
+* HashMap<Int,OrderInformation> orders
+
+##### Methods:
+
+* void setOrdered(OrderInformation orderInformation)
+* OrderInformation createOrder(Date orderDate, String status, Date deliverDate, String trackingId,String trackingURL)
+* void receiveOrderRequest(Date orderDate,Product product)
+* void deliver(Int orderId)
+
+
+</details>
+</ul>
+
+
+
 
 <ul>
 <details>
@@ -201,14 +224,14 @@ List <Notification>
 * List<Product> orders
 * Card card
 * Location billingAddress
-* Location deliverableAddress
+* Location deliveryAddress
 
 ##### Methods:
 
 * Boolean setBillingAddress(Location billingAddress)
 * Location getBillingAddress()
-* Boolean setBillingAddress(Location billingAddress)
-* Location getBillingAddress()
+* Boolean setDeliveryAddress(Location deliveryAddress)
+* Location getDeliveryAddress()
 * Double getTotalAmount()
 * Boolean verifyCard()
 * Boolean makePayment(Product product)
