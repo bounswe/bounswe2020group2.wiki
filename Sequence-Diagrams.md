@@ -4,7 +4,7 @@
 
 ## Search with sorting 
 
-<img alt="https://github.com/bounswe/bounswe2020group2/blob/master/images/Sequence%20Diagrams/search.jpeg" />
+<img alt="https://github.com/bounswe/bounswe2020group2/blob/master/images/SequenceDiagrams/search.jpeg" />
 
 ## Admin deletes an abusive comment
 
