@@ -85,6 +85,24 @@
 
 <ul>
 <details>
+<summary> <strong> RecommenderSystem </strong> </summary>
+
+##### Variables:
+
+* Stack<Product> recommended
+
+##### Methods:
+
+* Stack <Product> getRecommended
+* Boolean validateList()
+* void addRecommendedProduct(Product product)
+
+
+</details>
+</ul>
+
+<ul>
+<details>
 <summary> <strong> Database </strong> </summary>
 
 ##### Variables:
