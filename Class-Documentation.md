@@ -158,23 +158,6 @@ List <Notification>
 </details>
 </ul>
 
-<ul>
-<details>
-<summary> <strong> Database </strong> </summary>
-
-##### Variables:
-
-* String email
-* String encryptedPassword
-* Boolean signedUpWithGoogle
-* String authenticationToken
-* String authorizationToken
-* String expirationDate
-
-##### Methods:
-
-</details>
-</ul>
 
 <ul>
 <details>
@@ -213,6 +196,8 @@ List <Notification>
 <summary> <strong> User </strong> </summary>
 
 ##### Variables:
+
+String authenticationToken
 
 ##### Methods:
 
@@ -305,6 +290,12 @@ HashMap <Int,Product> products
 * MessageController messageController
 
 ##### Methods:
+
+* Boolean signInWithGoogle()
+* Boolean signIn(String email,string password)
+* Boolean changePassword(String email, string password)
+
+
 
 
 </details>
@@ -518,6 +509,7 @@ HashMap <Int,Product> products
 
 ##### Variables:
 
+HashMap <String, Date> authenticationSession
 
 ##### Methods:
 
@@ -528,16 +520,13 @@ HashMap <Int,Product> products
 * Boolean signIn(String email,String password)
 * Boolean signInWithGoogle()
 * void sendPasswordResetEmail(String email)
-* String getEncryptedPassword(String password)
-* String getDecryptedPassword(String encryptedPassword)
 * Boolean validatePassword(String password)
 * Boolean validateUsername(String username)
 * Boolean validateLocation(Location location)
-* Boolean updateEmail(String newUserEmail)
 * Boolean verifyEmail(String email)
 * void setVerified(Boolean isVerified)
 * Boolean updatePassword(String newPassword)
-* Boolean signOut()
+* Boolean signOut(String authenticationToken)
 * RegisteredUser signUp(Personal Information personalInformation)
 * RegisteredUser signUpWithGoogle()
 * Boolean checkGoogleSignIn(String email)
