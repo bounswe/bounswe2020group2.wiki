@@ -1,1 +1,1 @@
-![usecase](https://user-images.githubusercontent.com/9049313/77470308-80acb600-6e21-11ea-8ed0-937341aa802a.png)
+![usecasediagram](https://user-images.githubusercontent.com/9049313/77475724-4b589600-6e2a-11ea-84e5-ef6dab0f3b73.png)
