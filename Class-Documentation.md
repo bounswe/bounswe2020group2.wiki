@@ -116,8 +116,9 @@
 * OrderInformation getOrderInformation(Int orderId)
 * void cancelOrder(Int orderId)
 * Boolean validateOrderCancellation(Int orderId)
-* List<
-
+* void updateStatus(Int orderId, String status)
+* void updateTrackingURL(Int orderId, String trackingURL)
+* void updateTrackingId(Int orderId,String trackingId)
 
 </details>
 </ul>
@@ -234,6 +235,7 @@ List <Notification>
 * Location getBillingAddress()
 * Boolean setDeliveryAddress(Location deliveryAddress)
 * Location getDeliveryAddress()
+* Boolean validateDeliveryAddress(Product product)
 * Double getTotalAmount()
 * Boolean verifyCard()
 * Boolean makePayment(Product product)
@@ -241,6 +243,7 @@ List <Notification>
 * List<Product> getOrders()
 * OrderInformation createOrder(Int orderId,Date orderDate)
 * void saveOrder(OrderInformation orderInformation)
+* void notifyVendor(OrderInformation orderInformation)
 
 </details>
 </ul>
