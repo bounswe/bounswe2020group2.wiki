@@ -60,8 +60,9 @@
 ##### Methods:
 
 * void createCard(Int securityCode, String owner, Date expirationDate)
+* Boolean validateCardId(Long id)
+* Boolean verifyCard(Int securityCode,Date expirationDate)
 * void deleteCard(Long id)
-
 
 </details>
 </ul>
@@ -113,7 +114,7 @@
 
 ##### Variables:
 
-* ProductController ProductController	
+* ProductController productController	
 * CompanyInformation company	
 * Rating rating
 
@@ -371,11 +372,10 @@ List<Product> products
 
 ##### Variables:
 
+*
+
 ##### Methods:
 
-* Boolean isAdmin(String authenticationToken)
-* Boolean isVendor()
-* Boolean isCustomer()
 * Boolean isAuthorized(String authorizationToken)  
 * void setAuthorized(Boolean isAuthorized)
 * String getAuthorization(String authenticationToken)
