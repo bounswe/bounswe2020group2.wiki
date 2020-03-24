@@ -37,9 +37,10 @@
 
 * Message createMessage(Product product,String text,RegisteredUser sender,RegisteredUser receiver)
 * Boolean sendMessage(Message message)
-* Boolean receiveMessage(Message message)
-* Boolean validateReceiver(RegisteredUser receiver,RegisteredUser)
+* void receiveMessage(Message message)
 * Boolean validateOrder(Product product, RegisteredUser sender)
+* Boolean validateReceiver(RegisteredUser receiver,RegisteredUser)
+* void createNotification(Message message)
 
 </details>
 </ul>
@@ -60,7 +61,7 @@
 ##### Methods:
 
 * Boolean validateCardId()
-* Boolean verifyCard()
+* Boolean verify()
 
 </details>
 </ul>
@@ -396,8 +397,8 @@ HashMap <Int,
 * void setUpdateProductInformationPermission(String authenticationToken)
 * Boolean checkUpdateStockInformationPermission(String authorizationToken)
 * void setUpdateStockInformationPermission(String authenticationToken)
-
-
+* Boolean checkSendMessagePermission(String authorizationToken)
+* void setSendMessagePermission(String authenticationToken)
 
 </details>
 </ul>
