@@ -42,7 +42,6 @@
 * Boolean receiveMessage(Message message)
 * Boolean validateOrder(Int productId)
 * Boolean validateReceiver(RegisteredUser receiver)
-* MessageNotification createNotification(Message message)
 * List<Message> getChat(RegisteredUser user)
 * HashMap<RegisteredUser,List < Message >>  getChats()
 
@@ -77,6 +76,19 @@
 ##### Variables:
 
 * int threshold
+
+##### Methods:
+
+</details>
+</ul>
+
+<ul>
+<details>
+<summary> <strong> NotificationSystem </strong> </summary>
+
+##### Variables:
+
+List <Notification> 
 
 ##### Methods:
 
