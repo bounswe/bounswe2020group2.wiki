@@ -179,7 +179,8 @@ List <Notification>
 
 ##### Variables:
 
-* ProductController productController	
+* ProductController productController
+* ProductDeliverySystem productDeliverySystem	
 * CompanyInformation company	
 * Rating rating
 
@@ -307,16 +308,15 @@ HashMap <Int,Product> products
 
 ##### Variables:
 
-* List<Product> shoppingCart
+* HashMap<Product,Int> shoppingCart
 * List<Card> creditCard
-* ProductListController lists
+* PaymentController paymentController
+* OrderController orderController
+* ProductListController productListController
 
 
 ##### Methods:
 
-* Boolean writeComment(String commentText)
-* ProductList createList(Product[] products)
-* Boolean cancelOrder(Order order)
 
 </details>
 </ul>
