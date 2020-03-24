@@ -119,9 +119,7 @@
 * OrderInformation getOrderInformation(Int orderId)
 * void cancelOrder(Int orderId)
 * Boolean validateOrderCancellation(Int orderId)
-* void updateStatus(Int orderId, String status)
-* void updateTrackingURL(Int orderId, String trackingURL)
-* void updateTrackingId(Int orderId,String trackingId)
+* void updateOrderInformation(OrderInformation orderInformation)
 
 </details>
 </ul>
