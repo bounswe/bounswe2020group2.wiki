@@ -182,19 +182,6 @@ List <Notification>
 </details>
 </ul>
 
-<ul>
-<details>
-<summary> <strong> Admin <i>extends RegisteredUser<i> </strong> </summary>
-
-##### Variables:
-
-##### Methods:
-
-
-
-
-</details>
-</ul>
 
 <ul>
 <details>
@@ -203,8 +190,6 @@ List <Notification>
 ##### Variables:
 
 ##### Methods:
-
-
 
 
 </details>
