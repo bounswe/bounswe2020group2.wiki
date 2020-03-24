@@ -39,7 +39,7 @@
 
 * Message createMessage(Int productId,String context,RegisteredUser receiver)
 * Boolean sendMessage(Message message)
-* void receiveMessage(Message message)
+* Boolean receiveMessage(Message message)
 * Boolean validateOrder(Int productId)
 * Boolean validateReceiver(RegisteredUser receiver)
 * MessageNotification createNotification(Message message)
