@@ -30,7 +30,7 @@
 
 ##### Variables:
 
-* HashMap<RegisteredUser,List<Message>> chats
+* HashMap<RegisteredUser,List < Message > > chats
 
 
 ##### Methods:
