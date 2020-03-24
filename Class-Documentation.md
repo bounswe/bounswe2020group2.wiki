@@ -266,7 +266,7 @@ HashMap <Int,
 
 * ProductInformation productInformation
 * Enum status
-* Location deliverableTo
+* List<Location> deliverableTo
 * Vendor vendor
 * Rating rating
 * List<Comment> comments
@@ -275,9 +275,11 @@ HashMap <Int,
 ##### Methods:
 
 * ProductInformation getProductInfo()
-
 * Vendor getVendor()
 * List<Comment> getComments()
+* void addLocation(Location newLocation)
+* void setDeliverableTo(List<Location> locations)
+* void setVendor(Vendor vendor)
 
 
 
@@ -360,6 +362,17 @@ HashMap <Int,
 ##### Methods:
 
 * String getLocation()
+* String getCity()
+* String getCountry()
+* String getStreet()
+* String getAdditional()
+* Int getPostalCode()
+* void setCity(String city)
+* void setCountry(String country)
+* void setStreet(String street)
+* void setAdditional(String additional)
+* void setPostalCode(Int postalCode)
+* Boolean validate()
 
 </details>
 </ul>
