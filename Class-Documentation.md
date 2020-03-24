@@ -1,26 +1,29 @@
 # Classes:
 
-
 <ul>
 <details>
 <summary><strong> Message </strong></summary>
 
 ##### Variables:
 
-* Product subject
+* Int productId
 * String text
 * Date date
 * RegisteredUser sender
 * RegisteredUser receiver
 
-
 ##### Methods:
 
-* Product getSubject()
+* RegisteredUser getSender()
+* RegisteredUser getReceiver()
+* Int getSubject()
 * String getText()
 * Date getDate()
 * void setReceiver(RegisteredUser user)
-
+* void setSender(RegisteredUser user)
+* void setDate(Date date)
+* void setText(String context)
+* void setProductId(Int id)
 
 </details>
 </ul>
@@ -32,19 +35,39 @@
 
 * HashMap<RegisteredUser,List < Message >> chats
 
-
 ##### Methods:
 
-* Message createMessage(Product product,String text,RegisteredUser sender,RegisteredUser receiver)
+* Message createMessage(Int productId,String context,RegisteredUser sender,RegisteredUser receiver)
 * Boolean sendMessage(Message message)
 * void receiveMessage(Message message)
 * Boolean validateOrder(Product product, RegisteredUser sender)
 * Boolean validateReceiver(RegisteredUser receiver,RegisteredUser)
 * void createNotification(Message message)
+* List<Message> getChat(RegisteredUser user)
+* HashMap<RegisteredUser,List < Message >>  getChats()
 
 </details>
 </ul>
 
+<ul>
+<details>
+<summary><strong> Notification </strong></summary>
+
+##### Variables:
+
+* Long id 
+* Int securityCode
+* String owner
+* Date expirationDate
+* Enum type
+
+##### Methods:
+
+* Boolean validateCardId()
+* Boolean verify()
+
+</details>
+</ul>
 
 <ul>
 <details>
@@ -72,10 +95,7 @@
 
 ##### Variables:
 
-* registeredUser user
-* boolean thresholdexist
 * int threshold
-* Product product
 
 ##### Methods:
 
