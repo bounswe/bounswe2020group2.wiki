@@ -23,7 +23,7 @@
   + [User Scenario #2: Purchasing](https://github.com/bounswe/bounswe2020group2/wiki/User-Scenario-%232---Purchase)
        + [Mockup](https://github.com/bounswe/bounswe2020group2/wiki/Purchasing-Scenario-Mockup)
   + [User Scenario #3: Searching](https://github.com/bounswe/bounswe2020group2/wiki/User-Scenario-%233:-Searching)
-       + [Mockup](https://github.com/bounswe/bounswe2020group2/wiki/Mockup-For-Scenario-%233:-Searching)
+       + [Mockup](https://github.com/bounswe/bounswe2020group2/wiki/Searching-Scenario-Mockup)
 * [Use-Case Diagram](https://github.com/bounswe/bounswe2020group2/wiki/Use-Case-Diagram)
 * [Class Diagram](https://github.com/bounswe/bounswe2020group2/wiki/Class-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2020group2/wiki/Sequence-Diagrams)
