@@ -1,2 +1,2 @@
-You can also have a look at [this link](https://www.lucidchart.com/documents/edit/e6286375-c622-4d80-a195-0f64661f55f5/HWEp-vi-RSFO)
+You can also have a look at [this link].(https://www.lucidchart.com/documents/edit/e6286375-c622-4d80-a195-0f64661f55f5/HWEp-vi-RSFO)
 ![](https://github.com/bounswe/bounswe2020group2/blob/master/images/ClassDiagram.png)
