@@ -22,3 +22,4 @@ I'm Aslı, a computer engineering student at Bogazici University.
 # Contact
 - [LinkedIn](https://www.linkedin.com/in/asl%C4%B1-aykan-b3ba29152/)
 - [GitHub](https://github.com/asliayk)
+- [E-Mail](mailto:asliaykan97@gmail.com?subject=[GitHub]%20Source%20Han%20Sans)
