@@ -98,3 +98,13 @@ _The list was moved to GitHub by Victor Felder for collaborative updating and ma
 
 _The repo is now administered by the Free Ebook Foundation, a not-for-profit organization devoted to promoting the creation, distribution, archiving and sustainability of free ebooks. Donations to the Free Ebook Foundation are tax-deductible in the US._
 
+# [Coding Interview University](https://github.com/jwasham/coding-interview-university) - [Aslı Aykan](https://github.com/bounswe/bounswe2020group2/wiki/Aslı-Aykan)
+
+Coding Interview University is a wonderful study plan for computer science students who wish to be really good software engineers, as we all wish. Especially for the ones who want to gain confidence in computer science fundamentals but don't know how and where to start, this repository can be really helpful.
+
+* The external resources that can be reached via links in readme are very beneficial.
+* There are so many subjects and related resources, almost every student can find something new to learn.
+* Although the readme file is really huge, it is also so ordinate in which you can easily find and learn what you look for.
+* It also contains beneficial advice for students such as how to practise coding, how to do in a job interview etc.
+* It motivates students like us to learn new things and be like `jwasham` who has studied hard, created this study plan and now works at Amazon. He says: _"I was pretty amazed I had gotten so far in my career without even knowing how a CPU processed a program, how memory worked, or any of it. I had known “just enough” to be a success._"
+
