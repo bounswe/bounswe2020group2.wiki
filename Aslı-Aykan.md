@@ -20,6 +20,5 @@ I'm Aslı, a computer engineering student at Bogazici University.
 - JavaScript
 
 # Contact
-- [E-Mail](asliaykan97@gmail.com)
 - [LinkedIn](https://www.linkedin.com/in/asl%C4%B1-aykan-b3ba29152/)
 - [GitHub](https://github.com/asliayk)
