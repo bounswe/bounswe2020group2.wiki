@@ -63,6 +63,26 @@ To see the information about **past commits**, you can use the following command
 
 `git log`
 
+To **push commits** from local branch to remote repository:
+
+`git push`
+
+To **update local repository** with the changes from remote repository:
+
+`git pull`
+
+To **view changes** in local repository:
+
+`git diff`
+
+To **search for a pattern** and print lines matching it:
+
+`git grep 'something'`
+
+To **view local branches**:
+
+`git branch`
+
 
 
 
