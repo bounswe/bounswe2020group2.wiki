@@ -1,6 +1,15 @@
 ### Persona
+* Murat Yılmaz
+* 22 years old
+* Mechanical engineering student
+* Lives in Izmir
+* Punctual
+* Perfectionist
+* Loner
 
-Murat Yılmaz is a 22 years old engineering student. As if exams are not enough, his professors give a lot of homework and Mehmet struggles to keep all this content in proper order. So he decides to buy a tablet with a pencil to store everything digitally. Then he discovers our user-friendly e-commerce platform and starts to look for tablets.
+### User Story
+
+Murat is a hard-working student and wants to get good grades. However, his lessons are very hard and as if exams are not enough, his professors give a lot of homework. Thus, he struggles to keep all this content in proper order. So he decides to buy a tablet with a pencil to store everything digitally. Then he discovers our user-friendly e-commerce platform and starts to look for tablets.
 
 ### Preconditions
 * Murat must already have signed up to the platform
