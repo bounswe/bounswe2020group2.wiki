@@ -4,6 +4,7 @@
 
 * [A. Furkan Varol](https://github.com/bounswe/bounswe2020group2/wiki/Furkan-Varol)
 * [Aleyna Kara](https://github.com/bounswe/bounswe2020group2/wiki/Aleyna-Kara)
+* [Aslı Aykan](https://github.com/bounswe/bounswe2020group2/wiki/Aslı-Aykan)
 * [Burak Çetin](https://github.com/bounswe/bounswe2020group2/wiki/Burak-Çetin)
 * [Furkan Nane](https://github.com/bounswe/bounswe2020group2/wiki/Furkan-Nane)
 * [Hande Şirikçi](https://github.com/bounswe/bounswe2020group2/wiki/hande-sirikci#group-members)
@@ -12,7 +13,6 @@
 * [Mehmet Umut Öksüz](https://github.com/bounswe/bounswe2020group2/wiki/Mehmet-Umut-%C3%96ks%C3%BCz)
 * [Ömer Faruk Deniz](https://github.com/bounswe/bounswe2020group2/wiki/%C3%96mer-Faruk-Deniz)
 * [Özdeniz Dolu](https://github.com/bounswe/bounswe2020group2/wiki/%C3%96zdeniz-Dolu)
-* [Aslı Aykan](https://github.com/bounswe/bounswe2020group2/wiki/Aslı-Aykan)
 
 ### 💻 Project
 
