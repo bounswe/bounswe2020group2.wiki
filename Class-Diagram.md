@@ -1,2 +1,2 @@
 You can also have a look at [this link](https://www.lucidchart.com/invitations/accept/a3b1195b-02df-475c-8f15-51a9a259df28).
-![](https://github.com/bounswe/bounswe2020group2/blob/master/images/class_diagram.png)
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/new_class.png)
