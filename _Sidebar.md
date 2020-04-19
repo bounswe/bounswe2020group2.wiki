@@ -18,6 +18,7 @@
 
 * [Project Requirements](https://github.com/bounswe/bounswe2020group2/wiki/Project-Requirements)
 * [Customer Q&A](https://github.com/bounswe/bounswe2020group2/wiki/Customer-Q&A)
+* [Project Plan](https://raw.githubusercontent.com/bounswe/bounswe2020group2/master/images/output.png)
 * #### User Scenarios
   + [User Scenario #1: Tracking](https://github.com/bounswe/bounswe2020group2/wiki/User-Scenario-%231)
        + [Mockup](https://github.com/bounswe/bounswe2020group2/wiki/Tracking-Scenario-Mockup)
