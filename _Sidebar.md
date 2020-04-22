@@ -18,7 +18,7 @@
 
 * [Project Requirements](https://github.com/bounswe/bounswe2020group2/wiki/Project-Requirements)
 * [Customer Q&A](https://github.com/bounswe/bounswe2020group2/wiki/Customer-Q&A)
-* [Project Plan](https://raw.githubusercontent.com/bounswe/bounswe2020group2/wiki/Project-Plan)
+* [Project Plan](https://github.com/bounswe/bounswe2020group2/wiki/Project-Plan)
 * [RAM](https://github.com/bounswe/bounswe2020group2/wiki/RAM)
 * #### User Scenarios
   + [User Scenario #1: Tracking](https://github.com/bounswe/bounswe2020group2/wiki/User-Scenario-%231)
