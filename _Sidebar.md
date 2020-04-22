@@ -32,7 +32,7 @@
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2020group2/wiki/Sequence-Diagrams)
 ### 📆 Meeting Notes
 
-* [Meeting Notes #1(13.02.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-1)
+* [Meeting Notes #1(13.02.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-%231)
 * [Meeting Notes #2(20.02.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-2)
 * [Meeting Notes #3(26.02.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-3)
 * [Meeting Notes #4(04.03.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-%234)
