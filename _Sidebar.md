@@ -1,4 +1,4 @@
-![Atatürk](https://github.com/bounswe/bounswe2020group2/blob/master/images/1505308483_1499480537_ATATU%CC%88RK.gif)
+![Atatürk](https://github.com/bounswe/bounswe2020group2/blob/master/images/de1a541dcb7e3644d89aa67b6c5f7e17.gif)
 
 
 ![TurkishFlag](https://github.com/bounswe/bounswe2020group2/blob/master/images/file.gif)
