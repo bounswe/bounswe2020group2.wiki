@@ -31,11 +31,11 @@ __Time:__ 17:00 - 18:00
 
 ## 2. Agenda
 
-**2.1** 
+**2.1** Preparing 451 project plan
 
-**2.2** 
+**2.2** Reviewing 352 project plan accroding to the feedback
 
-**2.3** 
+**2.3** Discussing the new assignment
 
 **2.4.** 
 
