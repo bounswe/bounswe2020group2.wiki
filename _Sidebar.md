@@ -2,6 +2,10 @@
 
 
 ![TurkishFlag](https://github.com/bounswe/bounswe2020group2/blob/master/images/file.gif)
+
+
+🎈 🎈 🎈 🎈 🎈 🎈 🎈 🇹🇷  🎈 🎈 🎈 🎈 🎈 🎈 🎈  🎈
+
 ### 🏠 [Home](https://github.com/bounswe/bounswe2020group2/wiki)
 
 ### 👤 Group Members
