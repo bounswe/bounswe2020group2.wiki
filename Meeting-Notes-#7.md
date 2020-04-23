@@ -9,64 +9,56 @@ __Time:__ 17:00 - 18:00
 
 * [ ] Alaaddin Furkan Varol
 
-* [ ] Aleyna Kara
+* [x] Aleyna Kara
 
-* [ ] Aslı Aykan
+* [x] Aslı Aykan
 
 * [ ] Burak Çetin 
 
-* [ ] Furkan Nane
+* [x] Furkan Nane
 
-* [ ] Hande Şirikçi
+* [x] Hande Şirikçi
 
-* [ ] Hüseyin Seyyid Kaplan
+* [x] Hüseyin Seyyid Kaplan
 
-* [ ] Mehdi Saffar
+* [x] Mehdi Saffar
 
-* [ ] Mehmet Umut Öksüz
+* [x] Mehmet Umut Öksüz
 
-* [ ] Ömer Faruk Deniz
+* [x] Ömer Faruk Deniz
 
-* [ ] Özdeniz Dolu
+* [x] Özdeniz Dolu
 
 ## 2. Agenda
 
 **2.1** Preparing 451 project plan
 
-**2.2** Reviewing 352 project plan accroding to the feedback
+**2.2** Reviewing 352 project plan according to the feedback
 
-**2.3** Discussing the new assignment
+**2.3** Discussing the new assignments on API and milestone reports
 
-**2.4.** 
+**2.4** Discussing revision of deliverables of milestone 1
 
 ## 3. Discussion
 
-**3.1** 
+**3.1** We have discussed how we should add 451 project plan.
 
-**3.2** 
+**3.2** Also someone should prepare a RAM according to the new project plan. 
 
-**3.3** 
+**3.3** We are going to revise the deliverables of milestone 1 and prepare the report in remaining days.
 
-**3.4** 
-
-**3.5** 
-
-**3.6** 
-
-**3.7** 
-
-**3.8** 
-
-**3.9** 
-
-**3.10** 
+**3.4** We are going to do research on APIs and do some thought work on the API assignment for a week.
 
 ## 4. Action Items
 
 | Id |                             Who                              |            Task            |                  Deadline | Issue(s) |
 |----|:------------------------------------------------------------:|:--------------------------:|--------------------------:|-:|
-| 1  |                 **Furkan Nane**         |  Write the project plan until milestone 1  | 17.04.2020 Friday @23.59 |
-| 2  |                **Özdeniz Dolu, Hande Şirikçi**     | Write the project plan between milestone 1 and 2 | 17.04.2020 Friday @23.59 |
-| 3  |         **Mehdi Saffar**           |     Compile project plan into Gantt chart      |  20.04.2020 Monday @23.59 | [#58](https://github.com/bounswe/bounswe2020group2/issues/58)
-| 4  |         **Aslı Aykan, Aleyna Kara**           |    Compile RAM & Revise project plan      |  21.04.2020 Monday @23.59 | 
+| 1  |                 **Hande Şirikçi, Furkan Nane**         |  Create a new project plan for (451) implementation part also revise consisting project plan. | 25.04.2020 Saturday @10.00 |
+| 2  |                **Aslı Aykan**     | Update the RAM for the project plan of 451. | 26.04.2020 Sunday @23.59 |
+| 3  |         **Hüseyin Seyyid Kaplan, Aslı Aykan**           |     Revise mock-ups with considering feedbacks.  |  29.04.2020 Wednesday @23.59 | 
+| 4  |         **Umut Öksüz, Özdeniz Dolu, Aleyna Kara**           |    Revise class diagram and sequence diagrams.      |  29.04.2020 Wednesday @23.59 | 
+| 5  |         **Ömer Faruk Deniz**           |    Revise use-case diagram      |  29.04.2020 Wednesday @23.59 |
+| 6  |         **Mehdi Saffar**           |    Revise Gantt chart for first project plan and create a chart for 451 project plan.     |  25.04.2020 Saturday @23.59|
+| 7  |         **Everyone**           |    Do research and think on API assignment.    |  29.04.2020 Wednesday @23.59 |
+
 
