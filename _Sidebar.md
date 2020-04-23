@@ -5,7 +5,7 @@
 ![TurkishFlag](https://github.com/bounswe/bounswe2020group2/blob/master/images/file.gif)
 
 
-:boy: :girl: :boy: :girl: :boy: :girl: :boy: :girl: :boy: :girl:
+:boy: :girl: :boy: :girl: :boy: :girl: :boy: :girl:
 
 
 ### 🏠 [Home](https://github.com/bounswe/bounswe2020group2/wiki)
