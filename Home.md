@@ -1,3 +1,8 @@
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/de1a541dcb7e3644d89aa67b6c5f7e17.gif)
+
+
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/1514126812_tumblr_ov9jwo4DYM1v791ndo1_400.gif)
+
 
 # Welcome !
 ![](https://github.com/bounswe/bounswe2020group2/blob/master/images/logo.jpg)
