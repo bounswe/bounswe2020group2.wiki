@@ -1,6 +1,6 @@
 ![Atatürk](https://github.com/bounswe/bounswe2020group2/blob/master/images/de1a541dcb7e3644d89aa67b6c5f7e17.gif)
 
-🎈 🎈 🎈 🎈 🎈 🎈 🎈 🎈 🎈
+
 
 ![TurkishFlag](https://github.com/bounswe/bounswe2020group2/blob/master/images/file.gif)
 
