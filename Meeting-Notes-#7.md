@@ -59,6 +59,6 @@ __Time:__ 17:00 - 18:00
 | 4  |         **Umut Öksüz, Özdeniz Dolu, Aleyna Kara**           |    Revise class diagram and sequence diagrams.      |  29.04.2020 Wednesday @23.59 | 
 | 5  |         **Ömer Faruk Deniz**           |    Revise use-case diagram      |  29.04.2020 Wednesday @23.59 |
 | 6  |         **Mehdi Saffar**           |    Revise Gantt chart for first project plan and create a chart for 451 project plan.     |  25.04.2020 Saturday @23.59|
-| 7  |         **Everyone**           |    Do research and think on API assignment. Discuss your ideas on the corresponding issue.    |  29.04.2020 Wednesday @23.59 |
+| 7  |         **Everyone**           |    Do research and think on API assignment. Discuss your ideas on the corresponding issue.    |  29.04.2020 Wednesday @23.59 | [Issue #61](https://github.com/bounswe/bounswe2020group2/issues/61) |
 
 
