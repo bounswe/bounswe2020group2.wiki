@@ -1,6 +1,6 @@
 # Project Plan
 
-[![Project Plan](https://raw.githubusercontent.com/bounswe/bounswe2020group2/master/project_plan/gantt1.png)]( https://github.com/bounswe/bounswe2020group2/tree/master/project_plan/gantt2.png)
+[![Project Plan](https://raw.githubusercontent.com/bounswe/bounswe2020group2/master/project_plan/gantt2.png)]( https://github.com/bounswe/bounswe2020group2/tree/master/project_plan/gantt2.png)
 
 Link to image in repo: [Image](https://github.com/bounswe/bounswe2020group2/tree/master/project_plan/gantt2.png)
 
