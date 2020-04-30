@@ -31,11 +31,11 @@ __Time:__ 18:00 - 19:00
 
 ## 2. Agenda
 
-**2.1** 
+**2.1** Discussing the Milestone 1 assignment.
 
-**2.2** 
+**2.2** Discussing API assignment.
 
-**2.3** 
+**2.3** Deciding the language 
 
 **2.4**
 
