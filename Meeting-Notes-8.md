@@ -81,7 +81,7 @@ Possible APIs:
 | 4  |                    Furkan Nane                     |           Prepare Requirements            | 02.05.2020 Saturday @23:59 |        |
 | 5  |                     Aslı Aykan                     |       Prepare Scenarios and Mockups       | 02.05.2020 Saturday @23:59 |        |
 | 6  |  Ömer Faruk Deniz, Aleyna Kara, Mehmet Umut Öksüz  |       Prepare UML Software Designs        | 02.05.2020 Saturday @23:59 |        |
-| 7  |                   Hande Şirikci                    |           Prepare Project Plan            | 02.05.2020 Saturday @23:59 |        |
+| 7  |                   Hande Şirikci                    |           Prepare Project Plan            | 02.05.2020 Saturday @23:59 |  [Issue #67](https://github.com/bounswe/bounswe2020group2/issues/67)       |
 | 8  |                     Aslı Aykan                     |                Prepare RAM                | 02.05.2020 Saturday @23:59 |        |
 | 9  | Mehdi Saffar, Aleyna Kara, Aslı Aykan, Furkan Nane | Prepare Evaluation of Tools and Processes | 02.05.2020 Saturday @23:59 |        |
 | 10 |                      Everyone                      |  Prepare Individual summary of work done  | 02.05.2020 Saturday @23:59 |        |
