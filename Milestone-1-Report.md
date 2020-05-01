@@ -32,6 +32,14 @@ Communication Plan plays a very crucial part in communication between group memb
 
 # Evaluation of Tools and Processes
 
+## ProjectLibre (Reviewed by Mehdi Saffar)
+
+![ProjectLibre Logo](https://raw.githubusercontent.com/bounswe/bounswe2020group2/master/images/projectlibre_logo.png)
+
+_ProjectLibre_ is a free open-source project management software that helped me prepare the project plan as a Gantt chart. The desktop version is unfortunately very dated and buggy. There was no way to import the excel data containing the `task_name, start_date, end_date, duration, predecessors, assignees` of the project plan. It was also very finnicky to use, where errors are silent, behaviour unpredictable. I tried hacking away around its limitations, by for example imitating its copy & paste of the rows with more or less success. It also had nasty bugs where changing a cell of a row would for some reason also change the duration of a cell somewhere. This had me check each duration, and I found that almost 70% of them had changed value as I was updated the assignees column. The export to PDF also had its issues, notably the bad support of Turkish diacritics.
+
+_ProjectLibre_ did its job, but gave me headaches personally. I wouldn't recommend to use it in the future. Other solutions should be researched
+
 ## Zoom and Slack
 Zoom and Slack are a part of the communication plan and they have been used heavily to communicate by our group members. Zoom is quite useful at conducting online meetings and it definitely helped our group to communicate faster than texting during covid-19 lockdown. Slack is a texting tool that offers a bunch of useful tools and it fits very nicely into group projects. 
 
