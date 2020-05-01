@@ -77,8 +77,8 @@ Possible APIs:
 |:--:|:--------------------------------------------------:|:-----------------------------------------:|:--------------------------:|:------:|
 | 1  |                    Mehdi Saffar                    | Create poll for API programming language  | 30.04.2020 Thursday @20:00 |        |
 | 2  |                    Mehdi Saffar                    |         Prepare Executive Summary         | 02.05.2020 Saturday @23:59 |        |
-| 3  |                    Furkan Nane                     |        Prepare Communication Plan         | 02.05.2020 Saturday @23:59 |        |
-| 4  |                    Furkan Nane                     |           Prepare Requirements            | 02.05.2020 Saturday @23:59 |        |
+| 3  |                    Furkan Nane                     |        Prepare Communication Plan         | 02.05.2020 Saturday @23:59 |    [Issue #69](https://github.com/bounswe/bounswe2020group2/issues/69)    |
+| 4  |                    Furkan Nane                     |           Prepare Requirements            | 02.05.2020 Saturday @23:59 |     [Issue #69](https://github.com/bounswe/bounswe2020group2/issues/69)   |
 | 5  |                     Aslı Aykan                     |       Prepare Scenarios and Mockups       | 02.05.2020 Saturday @23:59 |        |
 | 6  |  Ömer Faruk Deniz, Aleyna Kara, Mehmet Umut Öksüz  |       Prepare UML Software Designs        | 02.05.2020 Saturday @23:59 |        |
 | 7  |                   Hande Şirikci                    |           Prepare Project Plan            | 02.05.2020 Saturday @23:59 |  [Issue #67](https://github.com/bounswe/bounswe2020group2/issues/67)       |
