@@ -53,7 +53,7 @@ The tasks are broken down as follows:
 1. **Evaluation of Tools and Processes**: 
     - **ProjectLibre**: Mehdi Saffar
     - **Lucidchart**: Aleyna Kara
-    - **Balsemic**: Aleyna Kara
+    - **Balsamiq**: Aleyna Kara
     - **Excel**: Aslı Aykan
     - **Slack & Zoom vs.**: Furkan Nane
 1. **Summary of work done**: Everyone
