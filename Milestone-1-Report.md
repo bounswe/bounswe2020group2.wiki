@@ -19,7 +19,7 @@ Communication Plan plays a very crucial part in communication between group memb
 # Evaluation of Tools and Processes
 
 ## Zoom and Slack
-Zoom and Slack are a part of the communication plan and they have been used heavily to communicate by our group members. Zoom is quite useful at conducting online meetings and it definitely helped our group to communicate faster than texting in covid-19 lockdown. Slack is a texting tool that offers a bunch of useful tools and it fits very nicely into group projects. 
+Zoom and Slack are a part of the communication plan and they have been used heavily to communicate by our group members. Zoom is quite useful at conducting online meetings and it definitely helped our group to communicate faster than texting during covid-19 lockdown. Slack is a texting tool that offers a bunch of useful tools and it fits very nicely into group projects. 
 
 # Individual contributions by each member
 
