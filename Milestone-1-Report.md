@@ -18,5 +18,13 @@ Changes
 # Individual contributions by each member
 
 
-# Deliverables
+# Communication plan
 
+
+# Requirements
+
+
+# Mockups
+
+
+# Design
