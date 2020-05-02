@@ -28,6 +28,20 @@ In the next few weeks, we will practicing together as a team by implementing an 
 
 # List and status of deliverables
 
+|     Deliverable    | Status      | Update frequency | Description                                                                                                   |
+|:------------------:|-------------|------------------|---------------------------------------------------------------------------------------------------------------|
+| README             | Complete    | When required    | Github README that contains a welcome message, a member list and a brief description of the project           |
+| Github Wiki        | Complete    | Weekly           | Github Wiki which contains all project related resource                                                       |
+| Github Issues      | Complete    | When required    | Decide on issue labels and use issues to track lifecycle of action items                                      |
+| Meeting notes      | In Progress | Weekly           | Publish meeting notes which contains agenda and action items                                                  |
+| Communication Plan | Complete    | When required    | Decide on mutiple communication channels. Adapt to COVID-19 situation                                         |
+| Requirements       | Complete    | When required    | Analyze project and meet with customer to define the requirements                                             |
+| User scenarios     | Complete    | When required    | Come up with three different personas with their stories                                                      |
+| Mockups            | Complete    | When required    | Make a visual story out of the user scenarios to show the steps and user interface on the different platforms |
+| Designs            | Complete    | When required    | Create Use case, Class and Sequence diagrams                                                                  |
+| Project Plan       | Complete    | When required    | Publish Gantt chart of project plan for past and future tasks                                                 |
+| RAM                | Complete    | When required    | Create Responsibility Assignment Matrix for past and future tasks                                             |
+
 
 # Evaluation of the status of deliverables and its impact on project
 ## Requirements
