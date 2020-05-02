@@ -458,8 +458,28 @@ Wide Web Consortium (W3C)](https://www.w3.org/standards/)
 
 
 # Design
+
 ## Class Diagram
+
 ![](https://github.com/bounswe/bounswe2020group2/blob/master/images/new_class_diagram.png)
+
+## Sequence Diagrams
+
+### Guest tries to buy product in his or her shopping cart.
+
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/sequenceDiagram1.png)
+
+### Customer adds comment to his or her delivered order.
+
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/sequenceDiagram2.png)
+
+### Customer sends message to the vendor of his or her order.
+
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/sequenceDiagram3.png)
+
+### Customer checks out his or her shopping cart.
+
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/sequenceDiagram4.png)
 
 # Project Plan
 
