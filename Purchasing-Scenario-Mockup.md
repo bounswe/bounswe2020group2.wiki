@@ -2,7 +2,7 @@
 In this scenario Alper Keten is a 32 years old architect. He has an old PC and architecture design softwares do not run smooth on his current PC. He has been saving money to buy a better PC for buying new one.
 
 ## 1.Alper is already logged in, and he goes to Electronics -> Computers -> Notebooks page using navigation.
-![1](https://user-images.githubusercontent.com/56061820/80768337-ce1fef80-8b52-11ea-8aa5-6f9610b7b074.png)
+![New Wireframe 1 copy 3](https://user-images.githubusercontent.com/56061820/80860300-6d3a0980-8c6f-11ea-904f-7233f6c34872.png)
 
 ## 2.Alper filters products by brand.
 ![2](https://user-images.githubusercontent.com/56061820/80768408-01627e80-8b53-11ea-83b2-61a00bdb9b1f.png)
