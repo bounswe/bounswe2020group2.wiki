@@ -469,6 +469,178 @@ Wide Web Consortium (W3C)](https://www.w3.org/standards/)
 </ul>
 
 # Mockups
+# [User Scenario 1](https://github.com/bounswe/bounswe2020group2/wiki/User-Scenario-%231)
+In this scenario Ergin Özdemir is a 20 years old university student. He ordered a guitar and has been waiting for it for 5 days. He gets worried and tries to get information.
+
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/Mockup/MockupScenario1/1.png)
+
+
+
+
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/Mockup/MockupScenario1/2.png)
+
+
+
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/Mockup/MockupScenario1/New%20Wireframe%202%20copy%203.png)
+
+
+
+
+
+## Ergin goes to orders page to see his order's status.
+
+
+
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/Mockup/MockupScenario1/New%20Wireframe%202%20copy.png)
+
+
+
+
+## Ergin sees that his order's status is "at cargo" and then goes to the page of the vendor of the product.
+
+
+
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/Mockup/MockupScenario1/New%20Wireframe%203%20copy.png)
+
+
+
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/Mockup/MockupScenario1/New%20Wireframe%203%20copy%202.png)
+
+
+
+
+## Ergin goes to comment section of the vendor.
+
+
+
+
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/Mockup/MockupScenario1/111.png)
+
+
+
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/Mockup/MockupScenario1/222png.png)
+
+
+
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/Mockup/MockupScenario1/New%20Wireframe%203.png)
+
+
+
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/Mockup/MockupScenario1/New%20Wireframe%203%20copy%203.png)
+
+
+
+
+## Ergin direct messages the vendor about the delivery.
+
+
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/Mockup/MockupScenario1/New%20Wireframe%205.png)
+
+
+
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/Mockup/MockupScenario1/New%20Wireframe%205%20copy.png)
+
+
+
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/Mockup/MockupScenario1/New%20Wireframe%205%20copy%202.png)
+
+
+
+
+## Vendor responds back with via direct message.
+
+
+
+
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/Mockup/MockupScenario1/New%20Wireframe%205%20copy%203.png)
+
+# [User Scenario #2](https://github.com/bounswe/bounswe2020group2/wiki/User-Scenario-%232---Purchase)
+In this scenario Alper Keten is a 32 years old architect. He has an old PC and architecture design softwares do not run smooth on his current PC. He has been saving money to buy a better PC for buying new one.
+
+## 1.Alper is already logged in, and he goes to Electronics -> Computers -> Notebooks page using navigation.
+![New Wireframe 1 copy 3](https://user-images.githubusercontent.com/56061820/80860300-6d3a0980-8c6f-11ea-904f-7233f6c34872.png)
+
+## 2.Alper filters products by brand.
+![New Wireframe 1 copy 12 (1)](https://user-images.githubusercontent.com/56061820/80860798-d4a58880-8c72-11ea-9c83-c903f801fa10.png)
+
+## 3.Alper sorts by price, ascending.
+![New Wireframe 1 copy 14](https://user-images.githubusercontent.com/56061820/80860739-7ed0e080-8c72-11ea-8e34-8daa2496c7e3.png)
+
+## 4&5.Alper goes to the page of a specific computer he wants to purchase and looks at the rating of the product.
+![New Wireframe 1 copy 21](https://user-images.githubusercontent.com/56061820/80860751-a031cc80-8c72-11ea-8915-cfbfafb57fad.png)
+![New Wireframe 1 copy 9](https://user-images.githubusercontent.com/56061820/80794627-0d762c80-8ba3-11ea-81dd-9f7ee78fc08f.png)
+
+## 6&7.Alper goes to the comments section, reads some comments and sees most is satisfied with this product and adds the product to the shopping cart.
+![New Wireframe 1 copy 22 (1)](https://user-images.githubusercontent.com/56061820/80768838-2d323400-8b54-11ea-8e0c-d3848b58e41d.png)
+
+## 8&9.Alper goes to shopping cart page and gives his address info for shipment and payment info then completes the purchase.
+![son](https://user-images.githubusercontent.com/56061820/80794380-79a46080-8ba2-11ea-8fb5-4595cc8bbeb2.png)
+
+# User Scenario #3:
+> In this scenario,
+> Murat Yılmaz is a 22 years old engineering student. 
+> He decides to buy a tablet.
+
+
+## Murat logins as a customer by clicking on login button
+
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/New%20Wireframe%201.png)
+
+## He decides to login with his Google account by clicking on Login with Google button
+
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/New%20Wireframe%201%20copy.png)
+
+## He gets transferred to the Google login UI. He enters his email and password and clicks continue
+
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/New%20Wireframe%201%20copy%207.png)
+
+## He gets transferred back to the homepage and can verify that he is logged in by seeing his username and profile picture in the top right corner of the page
+
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/New%20Wireframe%201%20copy%208.png)
+
+## He clicks on the search bar and starts typing
+
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/New%20Wireframe%201%20copy%209.png)
+
+## As soon as he starts typing, the bottom half of the page fades out and gives "semantic search" suggestions to the user.
+
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/New%20Wireframe%201%20copy%205.png)
+
+## He presses enter to confirm his search query and after a moment the results are listed
+
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/New%20Wireframe%201%20copy%206.png)
+
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/New%20Wireframe%201%20copy%2010.png)
+
+## He cannot immediately find the result he is looking for, therefore he adds price range as filter from filters
+
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/New%20Wireframe%201%20copy%202.png)
+
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/New%20Wireframe%201%20copy%2018.png)
+
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/New%20Wireframe%201%20copy%2020.png)
+
+## He chooses the bestseller for sorting from the dropdown.
+
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/New%20Wireframe%201%20copy%2019.png)
+
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/New%20Wireframe%201%20copy%2013.png)
+
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/New%20Wireframe%201%20copy%2015.png)
+
+## He finds a product that fits him in terms of price in the second result cell. 
+
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/New%20Wireframe%201%20copy%2017.png)
+
+## He checks out the different pictures of the product by hovering over the image and waiting for a few milliseconds. When hovering long enough, pictures start cycling.
+
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/New%20Wireframe%201%20copy%2016.png)
+
+
+## He clicks on the product and is led to the product detail page where he can analyze the product, read the comments and see if it corresponds to what he is looking for exactly. 
+
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/ajhj.png)
+
 
 
 # Design
