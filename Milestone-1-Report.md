@@ -101,3 +101,7 @@ I have used Excel to create the responsibility assignment matrix. Excel is a pop
 
 
 # Design
+
+
+#Project Plan
+[![Project Plan](https://raw.githubusercontent.com/bounswe/bounswe2020group2/master/project_plan/gantt2.png)]( https://github.com/bounswe/bounswe2020group2/tree/master/project_plan/gantt2.png)
