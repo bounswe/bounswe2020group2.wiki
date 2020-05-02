@@ -1,3 +1,9 @@
+![Logo](https://github.com/bounswe/bounswe2020group2/blob/master/images/Logo.png)
+
+![Team](https://github.com/bounswe/bounswe2020group2/blob/master/images/milestone1.jpg)
+
+![group2](https://github.com/bounswe/bounswe2020group2/blob/master/images/_photo_image-editor-200108.jpg)
+
 # Executive Summary
 ## Introduction
 
