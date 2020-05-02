@@ -1,3 +1,5 @@
+![Logo](https://github.com/bounswe/bounswe2020group2/blob/master/images/Logo.png)
+
 ### 🏠 [Home](https://github.com/bounswe/bounswe2020group2/wiki)
 
 ### 👤 Group Members
