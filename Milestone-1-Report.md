@@ -34,6 +34,11 @@ Communication Plan plays a very crucial part in communication between group memb
 
 A class diagram identifies the structure of a system by showing the system's classes, their attributes, operations, and the relation among objects. It models which classes are able to communicate with which and how ,what object we must implement, what behaviors an object is able to do and  what information an object must know and manipulate in both convenient and compact way. It can be seen as a visual representation of our requirements. Furthermore, the design of a good class diagram also affects sequence diagrams. Therefore, we attach an importance of our class diagram to be comprehensive in order to not limit our feature works. There are 29 classes and 3 enumerations in our class diagram. User hierarchy is included and all systems are separated into controllers. Authentication and authorization system check permissions of end users determined in requirements.  Classes called SearchEngine and RecommenderSystem implements the current technology to our project. 
 
+## Project Plan
+Creating a high level project plan that outlines the major activities and milestones helps us in  a way that tracking our progress with our plan.
+The aim of the plan is to provide the work by estimating the effort and resources needed to complete the tasks  and to compare the execution. Also in this way, we are able to evaluate how we are progressing.On the other hand, it helps to answer these kind of questions:Where are we now according to plan?Where actually should we be in our project according to plan?Is there any difference and if it is, how to make up the difference?
+
+
 # Evaluation of Tools and Processes
 
 ## ProjectLibre (Reviewed by Mehdi Saffar)
