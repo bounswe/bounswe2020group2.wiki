@@ -61,7 +61,7 @@ _ProjectLibre_ is a free open-source project management software that helped me 
 _ProjectLibre_ did its job, but gave me headaches personally. I wouldn't recommend to use it in the future. Other solutions should be researched
 
 ## Lucidchart (Reviewed by Aleyna Kara)
-![Lucidchart logo](https://github.com/bounswe/bounswe2020group2/blob/master/images/06YObVDr7uw4cNU60vecZHi-5.fit_scale.size_1028x578.v_1582304652.jpg)
+![Lucidchart logo](https://github.com/bounswe/bounswe2020group2/blob/master/images/Logo-Lucidchart-wp-Primary-Default-RGB.png)
 I have used Lucidchart to create the design of class diagram which includes functions, variables and classes of our project as an object oriented manner. Lucidchart has quick user interface and large amount of shapes and icons to be used in diagrams. On the other hand, you can use objects up to 60 and not be able to get much space to save documents if you don't upgrade to a paid account. 
 ## Balsamiq (Reviewed by Aleyna Kara)
 ![Balsamiq logo](https://github.com/bounswe/bounswe2020group2/blob/master/images/LJf-7p3B.png)
