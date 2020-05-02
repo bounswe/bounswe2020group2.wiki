@@ -95,6 +95,354 @@ I have used Excel to create the responsibility assignment matrix. Excel is a pop
 | Zoom                  |           Online team communication and online education            |  Appointed   |    Whole Team |
 
 # Requirements
+## 1. Functional Requirements
+
+
+<ul>
+<details>
+<summary> <strong>  1.1. User Requirements </strong> </summary>
+
+* **1.1.1 Sign Up**
+
+  + **1.1.1.1** Customer, Vendor users shall be able to sign up to the system via one of the following methods:
+
+    - **1.1.1.1.1** Regular sign up
+    - **1.1.1.1.2** Google sign up
+
+  + **1.1.1.2** Customer, Vendor and Admin users shall be able to use regular sign up by providing the following required information:
+
+    - **1.1.1.2.1** Username
+    - **1.1.1.2.2** Password
+    - **1.1.1.2.3** E-mail
+    - **1.1.1.2.4** Name
+    - **1.1.1.2.5** Surname
+    - **1.1.1.2.6** Location (not mandatory for customers)
+
+  + **1.1.1.3** Vendor users shall enter at least one location, while Customer shall be able to enter location information if they wish to
+
+  + **1.1.1.4** Customer and Vendor users shall verify their account via a link sent by the system to their e-mail account before being able to checkout a cart.
+
+  + **1.1.1.5** Guest users must read and accept the Terms of Services to be able to sign up.
+
+* **1.1.2 Login**
+
+  + **1.1.2.1** Registered Users who signed up with their Google account shall be able to login with their Google account
+
+  + **1.1.2.2** Registered Users who signed up with a regular signup shall be able to login by providing the following information.
+
+    - **1.1.2.1.1** Username
+    - **1.1.2.1.2** Password
+
+* **1.1.3 Search**
+
+  * **1.1.3.1**  Guest and Registered Users shall be able to perform a semantic search for a product over:
+      * **1.1.3.1.1** Name of the product
+      * **1.1.3.1.2** Description of the product
+      * **1.1.3.1.3** Type of the product
+      * **1.1.3.1.4** Vendor of the product
+
+  + **1.1.3.2 Filter**
+
+    * **1.1.3.2.1** Guest and Registered Users shall be able to filter the products according to:  
+     
+      * **1.1.3.2.1.1**  Product's Average customer review (Product rating)
+      * **1.1.3.2.1.2**  Product vendor
+      * **1.1.3.2.1.3**  Product brand
+      * **1.1.3.2.1.4**  Product price range
+
+  + **1.1.3.3 Sort**
+
+    - **1.1.3.3.1** Guest and Registered Users shall be able to sort the products according to:  
+
+      * **1.1.3.3.1.1**  Best sellers
+      * **1.1.3.3.1.2**  Newest arrivals
+      * **1.1.3.3.1.3**  Price
+      * **1.1.3.3.1.4**  Average customer review (Rating)
+      * **1.1.3.3.1.5**  Number of comments
+
+  + **1.1.3.4** Guest and Registered Users shall be able to see the information below about the products they searched:
+
+      * **1.1.3.4.1**  Product type
+      * **1.1.3.4.2**  Product picture
+      * **1.1.3.4.3**  Price
+      * **1.1.3.4.4**  Product vendor
+      * **1.1.3.4.5**  Average Customer Review (Rating)
+      * **1.1.3.4.6**  Comments about the product
+      * **1.1.3.4.6**  Description about the product
+      
+  
+  + **1.1.3.5** Guest and Registered Users shall be able to see the information below about the vendors they searched:
+
+      * **1.1.3.5.1**  Company name or personal name
+      * **1.1.3.5.2**  Company logo picture or personal picture
+      * **1.1.3.5.3**  Average customer review (Rating)
+      * **1.1.3.5.4**  Products of this vendor
+      * **1.1.3.5.5**  Comments about the vendor
+ 
+  + **1.1.3.6** Guest and Registered Users shall be able to search a product by entering their name or type.
+
+  + **1.1.3.7** Guest and Registered Users shall be able to search a vendor by entering their name.
+
+* **1.1.4 Product Details**
+
+  + **1.1.4.1** Guest and Customer users shall be able to see a product's or a vendor's information even if they did not search for the product. **1.1.3.4** and **1.1.3.5** specifies what information users shall be able to see.
+
+  + **1.1.4.2** Vendor users shall be able to update the product's detail information
+
+  + **1.1.4.3** Vendor users shall specify the stock information of a product. This requires:
+    - Stock status information: `Available`, `Out of Stock`, `Online only`
+    - Locations to which the product is deliverable.
+
+* **1.1.5 Comment**
+
+  + **1.1.5.1** Customer users shall be able to comment on a product only if they have purchased that product.
+  + **1.1.5.1** Customer users shall be able to comment on a vendor only if they have purchased a product from that vendor.
+  + **1.1.5.2** All users shall be able to see the comments about a product or a vendor.
+  + **1.1.5.3** Vendor users shall be able to reply to comments.
+  + **1.1.5.4** Customer users shall be able to like or dislike comments.
+
+* **1.1.6 List**
+
+  + **1.1.6.1** Customer users shall be able to create a list of products they would like to keep an eye on.
+  + **1.1.6.2** Customer users shall be able to name their lists.
+  + **1.1.6.3** Customer users shall be able to edit their lists.
+  + **1.1.6.4** Customer users shall be able to delete their lists.
+
+* **1.1.7 Shopping Cart**
+
+  + **1.1.7.1** Guest and Customer users shall be able to add products to their shopping carts.
+  + **1.1.7.2** Guest and Customer users shall be able to edit their shopping carts.
+  + **1.1.7.3** Guest and Customer users shall be able to view their shopping carts.
+  + **1.1.7.4** Guest users shall be able to checkout their shopping cart only after creating a Customer user account with a Quick registration option.
+  + **1.1.7.5** Customer users shall be able to checkout their shopping cart only after verifying their account. Please look at **1.1.1.4** and the glossary for details about Account verification.
+
+* **1.1.8 Order**
+
+  + **1.1.8.1** Customers shall be able to see their active (not delivered) orders with their status.
+    + **1.1.8.1.1** Status shall be `At store` or `At cargo`.
+
+  + **1.1.8.2.1** Guest and Customers shall be able to see their delivered orders with information according to:
+
+    + **1.1.8.2.1** Order date
+    + **1.1.8.2.2** Selling price
+    + **1.1.8.2.3** Cargo tracking ID
+    + **1.1.8.2.4** Cargo tracking link
+    + **1.1.8.2.5** Estimated delivery date
+
+  + **1.1.8.3** Customers shall be able to cancel their active orders that have the `At store` status.
+  + **1.1.8.4** Customers shall be able to return their delivered orders.
+  + **1.1.8.5** Customers shall be able to see the total amount they spent on orders.
+  + **1.1.8.6** Vendors shall be able to cancel an order during the order processing stage when vendors face a problem related to their order. In such case, the Vendor is required to:
+    - specify the reason of the cancellation
+    - specify their refund policy
+
+* **1.1.9 Direct Messaging**
+
+  + **1.1.9.1** Customers shall be able to communicate with the vendors or admins about orders via direct message.
+  + **1.1.9.2** Vendors shall be able to communicate with the customers or admins about a certain product or order via direct message.
+
+* **1.1.10 Notifications**
+
+  + **1.1.10.1** Customers shall be able to choose to get notified whenever the price of any product in their list changes.
+  + **1.1.10.2** Customers shall be able to choose to set an alarm for a certain price threshold in order to be notified about whether the price of selected product downs below the threshold price.
+
+* **1.1.11 Customer Review**
+
+  + **1.1.11.1** Customers shall be able to rate a product they have "bought and received".
+  + **1.1.11.2** Customers shall be able to rate a vendor from which they have "bought and received" a product.
+
+* **1.1.12 Purchase**
+
+  + **1.1.12.1** Customer users shall be able to purchase the products in their shopping cart by using one of the following payment methods:.
+    + **1.1.12.1.1** Debit card
+    + **1.1.12.1.2** Credit card
+
+  + **1.1.12.2** Customer users shall agree to the contract of sale before proceeding with the payment.
+  + **1.1.12.3** Customer users shall be able to see if the payment is successfully completed or not.
+
+* **1.1.11 Online Shop**
+  + **1.1.11.1** Vendor users shall be able to open an online shop
+    + **1.1.11.1.1** Vendor users shall be able to put the following information in their online shop:
+        + **1.1.11.1.1.1** Vendor information
+        + **1.1.11.1.1.2** Active products
+        + **1.1.11.1.1.3** Location of physical stores (if any)
+    + **1.1.11.1.2** Vendor users should be able to customize the online shop to their liking. 
+
+
+</details>
+</ul>
+<ul>
+<details>
+<summary> <strong> 1.2. System requirements </strong> </summary>
+
+* **1.2.1** The system shall have 4 different user types:
+
+  + **1.2.1.1** Guest
+  + **1.2.1.2** Customer
+  + **1.2.1.3** Vendor
+  + **1.2.1.4** Admin
+
+* **1.2.2 Signup Functionality**
+
+  + **1.2.2.1** The system shall provide Regular signup and Google signup.
+  + **1.2.2.2** The system shall require acceptance of Terms of Service by the user before continuing with the signup processing.
+  + **1.2.2.3** The system shall not allow Guest users to checkout their shopping cart
+  + **1.2.2.4** The system shall confirm the user email by sending a link to the email account and receiving a confirmation from the user.
+  + **1.2.2.5** The system shall not allow unverified Customer account to checkout their shopping cart
+  + **1.2.2.6** The system shall only let confirmed users make transactions. Confirmation is via Google or e-mail.
+
+* **1.2.3 Search Functionality**
+
+  + **1.2.4.1** The system shall provide a semantic search functionality which finds products and vendors based on contextual information. The information shall be looked for in 
+  
+    + **1.2.4.1.1** Product title
+    + **1.2.4.1.1** Product description
+    + **1.2.4.1.1** Product details
+
+  + **1.2.3.2** The system shall be able to filter search results according to:
+
+    * **1.2.3.2.1**  Average customer review of the product
+    * **1.2.3.2.2**  Vendor of the product
+    * **1.2.3.2.3**  Brand of the product
+    * **1.2.3.2.4**  Price range of the product
+
+  + **1.2.3.3** The system shall be able to sort search results according to:
+
+    * **1.2.3.3.1**  The rate of sale 
+    * **1.2.3.3.2**  Arrival time
+    * **1.2.3.3.3**  Price
+    * **1.2.3.3.4**  Average customer review
+    * **1.2.3.3.5**  Number of comments
+
+* **1.2.3** Products in the system may be discovered in various categories:
+
+  + **1.2.3.1** Arts & Crafts
+  + **1.2.3.2** Automotive
+  + **1.2.3.3** Baby 
+  + **1.2.3.4** Beauty & Personal Care 
+  + **1.2.3.6** Books
+  + **1.2.3.7** Boys' Fashion
+  + **1.2.3.8** Computers
+  + **1.2.3.9** Camera & Photo
+  + **1.2.3.10** Cell Phones & Accessories
+  + **1.2.3.11** Digital Videos
+  + **1.2.3.12** Electronics
+  + **1.2.3.13** Furniture
+  + **1.2.3.14** Girls' Fashion
+  + **1.2.3.15** Health & Households
+  + **1.2.3.16** Home & Garden
+  + **1.2.3.17** Industrial & Scientific
+  + **1.2.3.18** Luggage
+  + **1.2.3.19** Men's Fashion
+  + **1.2.3.20** Movies & TVs
+  + **1.2.3.21** Music & CDs
+  + **1.2.3.22** Pet Supplies
+  + **1.2.3.23** Software
+  + **1.2.3.24** Sports & Outdoor
+  + **1.2.3.25** Toys & Games
+  + **1.2.3.26** Video Games
+  + **1.2.3.27** Women's Fashion
+
+* **1.2.4** The system shall distinguish between same products that are sold by different vendors.
+
+* **1.2.5 Product List Functionality**
+
+  + **1.2.5.1** Product Lists created by users shall be private.
+
+* **1.2.6** The system shall have a shopping cart functionality.
+
+* **1.2.7 Order Functionality**
+
+  + **1.2.7.1** System shall show the following information about past orders:
+
+    - **1.2.7.1.1** Order date
+    - **1.2.7.1.2** Product price
+    - **1.2.7.1.3** Cargo information (Cargo tracking ID and a link to the tracking page)
+    - **1.2.7.1.4** Delivery date
+    - **1.2.7.1.5** Order status
+
+  * **1.2.7.2** The system shall accept transactions made only with Credit Card or Debit Card.
+
+* **1.2.8 Price Tracking Functionality**
+
+  + **1.2.8.1** The system shall track changes in the prices of the products and alert users if requested.
+
+* **1.2.9 Notification Functionality**
+
+  + **1.2.9.1** The system shall notify users of direct messages.
+  + **1.2.9.2** The system shall -if requested- notify users of price changes.
+  + **1.2.9.3** The system shall -if it is set- notify users of price alarms.
+  + **1.2.9.4** The system shall notify users of changes in order status.
+  + **1.2.9.5** The system shall -if requested- notify users of sales and campaigns.
+
+* **1.2.10 Recommendation Functionality**
+
+  + **1.2.10.1** The system shall recommend certain products to the users based on their interactions on the platform.
+
+* **1.2.11 Direct Messaging Functionality**
+  + **1.2.11.1** The system shall provide direct messaging functionality between customers and vendors.
+  + **1.2.11.2** The system shall provide direct messaging functionality between admin users and registered users for support.
+
+* **1.2.12** The system provides a like and comment functionality but only to the users whose products has been delivered.
+
+* **1.2.13 Product Details Functionality**
+
+  + **1.2.13.1** The system must keep track of the history of product information updates made by Vendors to avoid Vendors changing product information after bad reviews from Customers. 
+</details>
+</ul>
+
+## 2. Non-Functional requirements
+
+<ul>
+<details>
+<summary> <strong> 2.1. Availability and Accessibility </strong> </summary>
+
+  + **2.1.1** The system should work on wide range of web browsers (Chrome, Firefox, Safari, Microsoft Edge, Opera).
+  + **2.1.2** The mobile app shall be developed natively for Android 7 and newer versions.
+  + **2.1.3** Customer and Vendor users shall be able to verify their account via a link sent by the system to their e-mails.
+
+</details>
+</ul>
+<ul>
+<details>
+<summary> <strong>2.2. Performance </strong> </summary>
+
+  + **2.2.1** System should be responsive (5 seconds in the worst case).
+  + **2.2.2** Android application should be optimized well to work smoothly with lower hardware resources.
+
+</details>
+</ul>
+<ul>
+<details>
+<summary> <strong>2.3. Security </strong> </summary>
+
+  + **2.3.1** Authentication and authorization shall always be done in the server side.
+  + **2.3.2** Passwords should be hashed and salted to prevent accounts to be stolen in a database injection.
+  + **2.3.3** Input to the system shall be properly validated.
+  + **2.3.4** Sensitive data (such as passwords) should always be encrypted in requests.
+  + **2.3.5** After 3 unsuccessful login attempts, owner of the account shall be informed via e-mail by the system.
+
+</details>
+</ul>
+<ul>
+<details>
+<summary> <strong>2.4. Protocols and Privacy </strong> </summary>
+
+  + **2.4.1** Rules defined by [GDPR](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32016R0679) and [KVKK](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf) and shall be followed strictly when developing the system.
+  + **2.4.2** The implementation of the system should follow [the standards introduced by the World
+Wide Web Consortium (W3C)](https://www.w3.org/standards/)
+  + **2.4.3** W3C Activity Streams protocol should be supported by the system.
+  + **2.4.4** Privacy policy should be defined exactly and shown to users in registration process and users will be forced to accept it to complete registration.
+  + **2.4.5** Distant sales contract should be defined clearly according to regulations, and customers shall be forced to accept it before purchasing any goods.
+</details>
+</ul>
+<ul>
+<details>
+<summary> <strong> 2.5. Development and Publish </strong> </summary>
+
+  + **2.5.1** System shall be deployed to Amazon EC2 servers or Digital Ocean.
+  + **2.5.2** System shall be dockerized to ease development process.
+  + **2.5.3** System shall have monthly periodic maintenance operations.
 
 
 # Mockups
