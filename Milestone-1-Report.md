@@ -34,6 +34,14 @@ User scenarios should be real-life examples, understandable by everyone and show
 
 Mockups should be realistic, demonstrate the needed functionalities for specific scenarios and show all the steps of the users from the scenarios on the platform clearly. We created two web mockups and one mobile mockup for three scenarios we wrote. We paid attention to make all these three mockups look compatible with each other. Creating mockups helped us to test the usability of the platform. Additionally, as when writing scenarios, it helped us to come up with new design and feature ideas, because it really facilitates to visualize the platform and see our abstract ideas in a clear way.
 
+## Use-Case Diagram
+
+The purpose of the Use-Case Diagram is to show the dynamic view of the system that is the users, the cases and the relationships among them. 
+It is fundamentally designed considering the requirements of the project. 
+In our Use-Case Diagram, we have 4 types of user Guest, namely the unregistered user, and Customer, 
+Vendor and Admin which are registered users. The basic relationship among them is that
+registered users can do anything the Guest can do other than registering since they already did.
+
 ## Class Diagram
 
 A class diagram identifies the structure of a system by showing the system's classes, their attributes, operations, and the relation among objects. It models which classes are able to communicate with which and how ,what object we must implement, what behaviors an object is able to do and  what information an object must know and manipulate in both convenient and compact way. It can be seen as a visual representation of our requirements. Furthermore, the design of a good class diagram also affects sequence diagrams. Therefore, we attach an importance of our class diagram to be comprehensive in order to not limit our feature works. There are 29 classes and 3 enumerations in our class diagram. User hierarchy is included and all systems are separated into controllers. Authentication and authorization system check permissions of end users determined in requirements.  Classes called SearchEngine and RecommenderSystem implements the current technology to our project. 
