@@ -465,3 +465,7 @@ Wide Web Consortium (W3C)](https://www.w3.org/standards/)
 [![Project Plan](https://raw.githubusercontent.com/bounswe/bounswe2020group2/master/project_plan/gantt2.png)]( https://github.com/bounswe/bounswe2020group2/tree/master/project_plan/gantt2.png)
 
 ![Gantt Chart](https://raw.githubusercontent.com/bounswe/bounswe2020group2/master/images/ganttchart.png)
+
+# Responsibility Assignment Matrix
+
+<img width="1101" alt="sonmatrix" src="https://user-images.githubusercontent.com/56061820/80869757-f3c00c80-8caa-11ea-80ee-4a4da7bf65c5.png">
