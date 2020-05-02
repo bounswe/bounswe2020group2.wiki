@@ -473,6 +473,9 @@ Wide Web Consortium (W3C)](https://www.w3.org/standards/)
 
 # Design
 
+## Use-Case Diagram
+
+![](https://user-images.githubusercontent.com/9049313/80632942-9f295100-8a60-11ea-8bd7-60d04048a6df.png)
 ## Class Diagram
 
 ![](https://github.com/bounswe/bounswe2020group2/blob/master/images/new_class_diagram.png)
