@@ -1,4 +1,4 @@
-![Logo](https://github.com/bounswe/bounswe2020group2/blob/master/images/Logo.png)
+![Logo](https://github.com/bounswe/bounswe2020group2/blob/master/images/_photo_image-editor-200108.jpg)
 
 ### 🏠 [Home](https://github.com/bounswe/bounswe2020group2/wiki)
 
