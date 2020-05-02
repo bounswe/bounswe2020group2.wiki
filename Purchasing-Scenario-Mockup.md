@@ -5,13 +5,13 @@ In this scenario Alper Keten is a 32 years old architect. He has an old PC and a
 ![New Wireframe 1 copy 3](https://user-images.githubusercontent.com/56061820/80860300-6d3a0980-8c6f-11ea-904f-7233f6c34872.png)
 
 ## 2.Alper filters products by brand.
-![2](https://user-images.githubusercontent.com/56061820/80768408-01627e80-8b53-11ea-83b2-61a00bdb9b1f.png)
+![New Wireframe 1 copy 12 (1)](https://user-images.githubusercontent.com/56061820/80860798-d4a58880-8c72-11ea-9c83-c903f801fa10.png)
 
 ## 3.Alper sorts by price, ascending.
-![New Wireframe 1 copy 14](https://user-images.githubusercontent.com/56061820/80768456-22c36a80-8b53-11ea-8334-721c01183bcd.png)
+![New Wireframe 1 copy 14](https://user-images.githubusercontent.com/56061820/80860739-7ed0e080-8c72-11ea-8e34-8daa2496c7e3.png)
 
 ## 4&5.Alper goes to the page of a specific computer he wants to purchase and looks at the rating of the product.
-![New Wireframe 1 copy 21](https://user-images.githubusercontent.com/56061820/80768901-55219780-8b54-11ea-84e4-0d28de641824.png)
+![New Wireframe 1 copy 21](https://user-images.githubusercontent.com/56061820/80860751-a031cc80-8c72-11ea-8915-cfbfafb57fad.png)
 ![New Wireframe 1 copy 9](https://user-images.githubusercontent.com/56061820/80794627-0d762c80-8ba3-11ea-81dd-9f7ee78fc08f.png)
 
 ## 6&7.Alper goes to the comments section, reads some comments and sees most is satisfied with this product and adds the product to the shopping cart.
