@@ -451,6 +451,8 @@ Wide Web Consortium (W3C)](https://www.w3.org/standards/)
   + **2.5.2** System shall be dockerized to ease development process.
   + **2.5.3** System shall have monthly periodic maintenance operations.
 
+</details>
+</ul>
 
 # Mockups
 
