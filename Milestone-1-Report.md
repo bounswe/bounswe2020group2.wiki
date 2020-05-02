@@ -458,7 +458,8 @@ Wide Web Consortium (W3C)](https://www.w3.org/standards/)
 
 
 # Design
-
+## Class Diagram
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/new_class_diagram.png)
 
 # Project Plan
 
