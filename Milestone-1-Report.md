@@ -45,6 +45,10 @@ We have created 10 sequence diagrams to show how and which classes interact in o
 Creating a high level project plan that outlines the major activities and milestones helps us in  a way that tracking our progress with our plan.
 The aim of the plan is to provide the work by estimating the effort and resources needed to complete the tasks  and to compare the execution. Also in this way, we are able to evaluate how we are progressing.On the other hand, it helps to answer these kind of questions:Where are we now according to plan?Where actually should we be in our project according to plan?Is there any difference and if it is, how to make up the difference?
 
+## Responsibility Assignment Matrix
+Responsibility assignment matrix is an efficient way to show all the contributions made by each group member on each task of the project. It is also very helpful while making new task distributions for next tasks by examining the matrix and realizing whether a member took too much or too few responsibilities. For a matrix to be well prepared, much attention should be paid to identifying and defining the roles well by examining the tasks and what is done so far. We created our matrix with four roles which are lead, support, reviewer and contributor, and defined these roles clearly. We paid attention to make it look compatible with project plan and Gantt chart. Since we continue to develop our project, our matrix will be also updated with new tasks and new responsibilities. Although we also identified future tasks and showed them both in Gantt chart and responsibility assignment matrix, they are open to change with changes in our task distribution or assignments we should do.
+
+
 
 # Evaluation of Tools and Processes
 
