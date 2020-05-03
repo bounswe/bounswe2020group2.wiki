@@ -1,3 +1,10 @@
+The PDF report can be found [here](https://github.com/bounswe/bounswe2020group2/blob/master/deliverables/M1-Group2.pdf)
+
+The below Markdown document was used to gather the content. Please read the PDF report instead.
+
+
+----
+
 ---
     title: CMPE352 - Milestone 1 Report 
     author:
