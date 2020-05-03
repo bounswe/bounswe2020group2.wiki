@@ -1,3 +1,22 @@
+---
+    title: CMPE352 - Milestone 1 Report 
+    author:
+        - name: A. Furkan Varol
+        - name: Aleyna Kara
+        - name: Aslı Aykan
+        - name: Burak Çetin
+        - name: Furkan Nane
+        - name: Hande Şirikçi
+        - name: Hüseyin Seyyid Kaplan
+        - name: Mehdi Saffar (Communicator)
+        - name: Mehmet Umut Öksüz
+        - name: Ömer Faruk Deniz
+        - name: Özdeniz Dolu
+    date: 03-04-2020
+---
+
+
+
 ![Logo](https://github.com/bounswe/bounswe2020group2/blob/master/images/Logo.png)
 
 ![Team](https://github.com/bounswe/bounswe2020group2/blob/master/images/milestone1.jpg)
