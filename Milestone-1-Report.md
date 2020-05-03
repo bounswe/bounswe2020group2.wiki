@@ -49,13 +49,13 @@ Requirements is arguably one of the most important parts in the project because 
 
 ## Communication Plan
 Communication Plan plays a very crucial part in communication between group members. Without a communication plan it is impossible to establish healthy interactions between team members because communication plan defines the mediums of interaction and guides group members to use those mediums according to the written purpose in the plan. Moreover communication plan also brings attention to communication and forces group members to think and reflect on how to establish communication in the group. Therefore communication plan brings full attention to communication and thus it maximizes the possibility of success. Our group have prepared a communication plan at the beginning of the semester and ever since it played a huge role on communication between group members and also with customer.
+
 ## User Scenarios and Mockups
 User scenarios should be real-life examples, understandable by everyone and show different kinds of people with various wishes in order to prove the usability and globality of the platform. We wrote three user scenarios which are tracking, purchasing and searching. We clearly identified the personal background of different users, what the users want, the preconditions, goals and acceptance criterias for these scenarios from the requirements. Thinking of the actions step by step for the scenarios helped us to come up with new design and feature ideas for our platform which will help users to use the platform in a more efficient way.
 
 Mockups should be realistic, demonstrate the needed functionalities for specific scenarios and show all the steps of the users from the scenarios on the platform clearly. We created two web mockups and one mobile mockup for three scenarios we wrote. We paid attention to make all these three mockups look compatible with each other. Creating mockups helped us to test the usability of the platform. Additionally, as when writing scenarios, it helped us to come up with new design and feature ideas, because it really facilitates to visualize the platform and see our abstract ideas in a clear way.
 
 ## Use-Case Diagram
-
 The purpose of the Use-Case Diagram is to show the dynamic view of the system that is the users, the cases and the relationships among them. 
 It is fundamentally designed considering the requirements of the project. 
 In our Use-Case Diagram, we have 4 types of user Guest, namely the unregistered user, and Customer, 
@@ -63,7 +63,6 @@ Vendor and Admin which are registered users. The basic relationship among them i
 registered users can do anything the Guest can do other than registering since they already did.
 
 ## Class Diagram
-
 A class diagram identifies the structure of a system by showing the system's classes, their attributes, operations, and the relation among objects. It models which classes are able to communicate with which and how ,what object we must implement, what behaviors an object is able to do and  what information an object must know and manipulate in both convenient and compact way. It can be seen as a visual representation of our requirements. Furthermore, the design of a good class diagram also affects sequence diagrams. Therefore, we attach an importance of our class diagram to be comprehensive in order to not limit our feature works. There are 29 classes and 3 enumerations in our class diagram. User hierarchy is included and all systems are separated into controllers. Authentication and authorization system check permissions of end users determined in requirements.  Classes called SearchEngine and RecommenderSystem implements the current technology to our project. 
 
 ## Sequence Diagram
@@ -71,12 +70,10 @@ We have created 10 sequence diagrams to show how and which classes interact in o
 
 ## Project Plan
 Creating a high level project plan that outlines the major activities and milestones helps us in  a way that tracking our progress with our plan.
-The aim of the plan is to provide the work by estimating the effort and resources needed to complete the tasks  and to compare the execution. Also in this way, we are able to evaluate how we are progressing.On the other hand, it helps to answer these kind of questions:Where are we now according to plan?Where actually should we be in our project according to plan?Is there any difference and if it is, how to make up the difference?
+The aim of the plan is to provide the work by estimating the effort and resources needed to complete the tasks  and to compare the execution. Also in this way, we are able to evaluate how we are progressing. On the other hand, it helps to answer these kind of questions:Where are we now according to plan? Where actually should we be in our project according to plan? Is there any difference and if it is, how to make up the difference?
 
 ## Responsibility Assignment Matrix
 Responsibility assignment matrix is an efficient way to show all the contributions made by each group member on each task of the project. It is also very helpful while making new task distributions for next tasks by examining the matrix and realizing whether a member took too much or too few responsibilities. For a matrix to be well prepared, much attention should be paid to identifying and defining the roles well by examining the tasks and what is done so far. We created our matrix with four roles which are lead, support, reviewer and contributor, and defined these roles clearly. We paid attention to make it look compatible with project plan and Gantt chart. Since we continue to develop our project, our matrix will be also updated with new tasks and new responsibilities. Although we also identified future tasks and showed them both in Gantt chart and responsibility assignment matrix, they are open to change with changes in our task distribution or assignments we should do.
-
-
 
 # Evaluation of Tools and Processes
 
@@ -91,17 +88,18 @@ _ProjectLibre_ did its job, but gave me headaches personally. I wouldn't recomme
 ## Lucidchart (Reviewed by Aleyna Kara)
 ![Lucidchart logo](https://github.com/bounswe/bounswe2020group2/blob/master/images/Logo-Lucidchart-wp-Primary-Default-RGB.png)
 I have used Lucidchart to create the design of class diagram which includes functions, variables and classes of our project as an object oriented manner. Lucidchart has quick user interface and large amount of shapes and icons to be used in diagrams. On the other hand, you can use objects up to 60 and not be able to get much space to save documents if you don't upgrade to a paid account. 
+
 ## Balsamiq (Reviewed by Aleyna Kara)
 ![Balsamiq logo](https://github.com/bounswe/bounswe2020group2/blob/master/images/LJf-7p3B.png)
 
-I have used Balsamiq to create designs of mockups that share the idea of a design to stakeholders without presenting a completed design. It supports a wide range of prototypes from web prototyping to mobile UI prototyping. Since it is easy to use, one does not need to be a design expert to create wireframes using Balsamiq
+I have used Balsamiq to create designs of mockups that share the idea of a design to stakeholders without presenting a completed design. It supports a wide range of prototypes from web prototyping to mobile UI prototyping. Since it is easy to use, one does not need to be a design expert to create wireframes using Balsamiq.
 
 ## Zoom and Slack (Reviewed by Furkan Nane)
 
 Zoom and Slack are a part of the communication plan and they have been used heavily to communicate by our group members. Zoom is quite useful at conducting online meetings and it definitely helped our group to communicate faster than texting during covid-19 lockdown. Slack is a texting tool that offers a bunch of useful tools and it fits very nicely into group projects. 
 
 ## Excel (Reviewed by Aslı Aykan)
-![indir](https://user-images.githubusercontent.com/56061820/80864078-e2660880-8c88-11ea-8b00-1e470ac0d34c.png)
+![Excel](https://user-images.githubusercontent.com/56061820/80864078-e2660880-8c88-11ea-8b00-1e470ac0d34c.png)
 
 I have used Excel to create the responsibility assignment matrix. Excel is a popular spreadsheet program which is developed by Microsoft and part of the Microsoft Office. Because it is intended for everyone to benefit easily, it’s really easy to learn to organize, sort and filter data in rows and columns, and also to create charts&graphs. With the help of this program, I have easily divided the tasks into subgroups and used different colors for different types of responsibilities. As we continue to develop our project, I will continue to use Excel for updating the RAM with new tasks and weekly task distribution.
 
@@ -114,7 +112,7 @@ I have used Excel to create the responsibility assignment matrix. Excel is a pop
 |      Aslı Aykan       |   Joined the project group after the first 1.5 months of the spring term. Created my personal wiki page, contributed to Repositories We Liked and Git&Github pages. Reviewed almost all the works done by my friends before joining the group which are requirements, glossary, scenarios, mockups, and diagrams. Read all the past feedbacks and contributed on the searching scenario accordingly. Created some logos for our e-commerce platform and opened a poll for all logo ideas of the group. Created responsibility assignment matrix with Aleyna Kara by reviewing project plan and Gantt chart, and continued to update it. Recreated the purchasing scenario mockup with Balsamiq to make it compatible with other mockups which are also created with it. Attended all the meetings after joining the group. Wrote the evaluations of scenarios&mockups and RAM, and also review of Excel for the Milestone 1 Report.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 |      Burak Çetin      |    Attended the physical meetings that happened before the covid-19 lockdown and contributed in the brainstorming sessions. I was assigned the task of visualizing the mockups but in the end Aleyna did them for practical reasons and consistency. Took the role of the moderator when we were deciding the name for our project and provided ideas on the logo as well. After the lockdown I had personal problems with motivation and could not contribute much to the first milestone but I am currently up to date with our project and hoping to accomplish more and take on more tasks.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 |      Furkan Nane      |     I prepared the communication plan. I attended the customer meeting, created the user requirements part of the requirements and involved in revision of requirements. I created the tracking user scenario. I involved in creation of the class diagram. I involved in creation of the project plan. I attended all of the meeetings, tried to coordinate the group, tried to unfold the assignments by asking questions to the Meriç Turan. I wrote the evaluation of requirements,communication plan, zoom and slack parts of the Milestone 1 report.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-|     Hande Şirikçi     |     During the time that we were working on completing Milestone1, approximately whole semester;  i attended all meetings and have taken meeting notes in most of them. The first task assigned to me was about Wiki Structure. I tried to classify things in wiki and learned how to use it.  I reviewed and corrected project requirements, especially non-functional part of it.I created tracking scenario, by this way we have already prepared the break points of some cases. I attended diagrams ps in order to learn about them and inform other members about diagrams by sending my notes. I was involved in creation of class diagram, tried to decide on class hierarchies and had a meeting about it. I have also been assigned to create  our high level project plan, regularly update it.I wrote the evaluation of Project Plan part of Milestone1 Report. I used sharable documents while working, opened issues for each task and created channels on slack for each task that we do together in order to synchronize with my group members, to keep in touch. I was always aware that this class is not just about completing tasks before deadlines but rather about good communication between us.|                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+|     Hande Şirikçi     |     During the time that we were working on completing Milestone1, approximately whole semester;  I attended all meetings and have taken meeting notes in most of them. The first task assigned to me was about Wiki Structure. I tried to classify things in wiki and learned how to use it.  I reviewed and corrected project requirements, especially non-functional part of it.I created tracking scenario, by this way we have already prepared the break points of some cases. I attended diagrams ps in order to learn about them and inform other members about diagrams by sending my notes. I was involved in creation of class diagram, tried to decide on class hierarchies and had a meeting about it. I have also been assigned to create  our high level project plan, regularly update it.I wrote the evaluation of Project Plan part of Milestone1 Report. I used sharable documents while working, opened issues for each task and created channels on slack for each task that we do together in order to synchronize with my group members, to keep in touch. I was always aware that this class is not just about completing tasks before deadlines but rather about good communication between us.|                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 | Hüseyin Seyyid Kaplan |      Determined the tags, labels and colors as 24 labels in addition to 9 default GitHub labels.  Prepared my own wiki-page(to includes parts of About, Skills and Contact) on GitHub. Searched for useful Github repositories that most of people benefit from on web and when I skimmed over lists of repo’s I picked one of them that I liked. Created a page for GitHub repositories that I liked. Studied git as a version management system and watched a video that is recommended to us. Analysed the websites about commercial platform like N11, hepsiburada, Amazon, sahibinden. Created purchasing mockup via Mockflow. Created agenda files for adding issues of week on Wiki pages. Worked on designing a logo and searched several sites. Used brandmark.io to create a logo.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 |   Mehmet Umut Öksüz   |      I have prepared a doodle poll to decide out permanent meeting time in the very first week. I have written non-functional requirements part of requirements. And I also have reviewed functional requirements and given feedback to my team. I have contributed to Purchasing scenario of our project and reviewed mockups. I have also designed some logo ideas for my team and contributed to decision of project name. After we get the feedback of requirements v1.0, I have done some changes on requirements accordingly. I have drawn 4 of our sequence diagrams. I contributed to our project plan using ProjectLibre software. I have written evalution of sequence diagrams. I have attended most of our group meetings.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 |   Ömer Faruk Deniz    |  To consistently follow the updates, I attended all meetings from the beginning of the semester and tried to take active duties. At the beginning, I researched about the Git as a Version Management System. I created my own Wiki page after learning using Markdown. I researched and examined several repositories to present in our Wiki and then added Scikit-Learn to our Wiki page as an example. I designed our Labels by putting great effort to choosing names, colors and explanations as catchy as possible. I involved in the requirements revision. I designed the user story, preconditions and the acceptance criteria of the Searching Scenario and reviewed the completed versions of Searching, Purchasing and Tracking Scenarios. I also designed the initial draft of the Use-Case diagram with my team, done extensive review and reimplemented it with creately.com from scratch. I also reviewed and implemented new features according to the given feedback. I also designed the paper-version of the Vendor adding a new product to help the Sequence Diagram team. I wrote the Use-Case Diagram related parts of the Milestone Report and my individual contributions. And finally and maybe most importantly, I consistently checked and updated our Wiki page neatness of which is crucial for our team.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
@@ -484,7 +482,7 @@ Wide Web Consortium (W3C)](https://www.w3.org/standards/)
 </ul>
 
 # Mockups
-# [User Scenario 1](https://github.com/bounswe/bounswe2020group2/wiki/User-Scenario-%231)
+## [User Scenario 1](https://github.com/bounswe/bounswe2020group2/wiki/User-Scenario-%231)
 In this scenario Ergin Özdemir is a 20 years old university student. He ordered a guitar and has been waiting for it for 5 days. He gets worried and tries to get information.
 
 ![](https://github.com/bounswe/bounswe2020group2/blob/master/images/Mockup/MockupScenario1/1.png)
@@ -502,7 +500,7 @@ In this scenario Ergin Özdemir is a 20 years old university student. He ordered
 
 
 
-## Ergin goes to orders page to see his order's status.
+### Ergin goes to orders page to see his order's status.
 
 
 
@@ -511,7 +509,7 @@ In this scenario Ergin Özdemir is a 20 years old university student. He ordered
 
 
 
-## Ergin sees that his order's status is "at cargo" and then goes to the page of the vendor of the product.
+### Ergin sees that his order's status is "at cargo" and then goes to the page of the vendor of the product.
 
 
 
@@ -524,7 +522,7 @@ In this scenario Ergin Özdemir is a 20 years old university student. He ordered
 
 
 
-## Ergin goes to comment section of the vendor.
+### Ergin goes to comment section of the vendor.
 
 
 
@@ -546,7 +544,7 @@ In this scenario Ergin Özdemir is a 20 years old university student. He ordered
 
 
 
-## Ergin direct messages the vendor about the delivery.
+### Ergin direct messages the vendor about the delivery.
 
 
 ![](https://github.com/bounswe/bounswe2020group2/blob/master/images/Mockup/MockupScenario1/New%20Wireframe%205.png)
@@ -562,72 +560,72 @@ In this scenario Ergin Özdemir is a 20 years old university student. He ordered
 
 
 
-## Vendor responds back with via direct message.
+### Vendor responds back with via direct message.
 
 
 
 
 ![](https://github.com/bounswe/bounswe2020group2/blob/master/images/Mockup/MockupScenario1/New%20Wireframe%205%20copy%203.png)
 
-# [User Scenario #2](https://github.com/bounswe/bounswe2020group2/wiki/User-Scenario-%232---Purchase)
+## [User Scenario #2](https://github.com/bounswe/bounswe2020group2/wiki/User-Scenario-%232---Purchase)
 In this scenario Alper Keten is a 32 years old architect. He has an old PC and architecture design softwares do not run smooth on his current PC. He has been saving money to buy a better PC for buying new one.
 
-## 1.Alper is already logged in, and he goes to Electronics -> Computers -> Notebooks page using navigation.
+### 1.Alper is already logged in, and he goes to Electronics -> Computers -> Notebooks page using navigation.
 ![New Wireframe 1 copy 3](https://user-images.githubusercontent.com/56061820/80860300-6d3a0980-8c6f-11ea-904f-7233f6c34872.png)
 
-## 2.Alper filters products by brand.
+### 2.Alper filters products by brand.
 ![New Wireframe 1 copy 12 (1)](https://user-images.githubusercontent.com/56061820/80860798-d4a58880-8c72-11ea-9c83-c903f801fa10.png)
 
-## 3.Alper sorts by price, ascending.
+### 3.Alper sorts by price, ascending.
 ![New Wireframe 1 copy 14](https://user-images.githubusercontent.com/56061820/80860739-7ed0e080-8c72-11ea-8e34-8daa2496c7e3.png)
 
-## 4&5.Alper goes to the page of a specific computer he wants to purchase and looks at the rating of the product.
+### 4&5.Alper goes to the page of a specific computer he wants to purchase and looks at the rating of the product.
 ![New Wireframe 1 copy 21](https://user-images.githubusercontent.com/56061820/80860751-a031cc80-8c72-11ea-8915-cfbfafb57fad.png)
 ![New Wireframe 1 copy 9](https://user-images.githubusercontent.com/56061820/80794627-0d762c80-8ba3-11ea-81dd-9f7ee78fc08f.png)
 
-## 6&7.Alper goes to the comments section, reads some comments and sees most is satisfied with this product and adds the product to the shopping cart.
+### 6&7.Alper goes to the comments section, reads some comments and sees most is satisfied with this product and adds the product to the shopping cart.
 ![New Wireframe 1 copy 22 (1)](https://user-images.githubusercontent.com/56061820/80768838-2d323400-8b54-11ea-8e0c-d3848b58e41d.png)
 
-## 8&9.Alper goes to shopping cart page and gives his address info for shipment and payment info then completes the purchase.
+### 8&9.Alper goes to shopping cart page and gives his address info for shipment and payment info then completes the purchase.
 ![son](https://user-images.githubusercontent.com/56061820/80794380-79a46080-8ba2-11ea-8fb5-4595cc8bbeb2.png)
 
-# User Scenario #3:
+## User Scenario #3:
 > In this scenario,
 > Murat Yılmaz is a 22 years old engineering student. 
 > He decides to buy a tablet.
 
 
-## Murat logins as a customer by clicking on login button
+### Murat logins as a customer by clicking on login button
 
 ![](https://github.com/bounswe/bounswe2020group2/blob/master/images/New%20Wireframe%201.png)
 
-## He decides to login with his Google account by clicking on Login with Google button
+### He decides to login with his Google account by clicking on Login with Google button
 
 ![](https://github.com/bounswe/bounswe2020group2/blob/master/images/New%20Wireframe%201%20copy.png)
 
-## He gets transferred to the Google login UI. He enters his email and password and clicks continue
+### He gets transferred to the Google login UI. He enters his email and password and clicks continue
 
 ![](https://github.com/bounswe/bounswe2020group2/blob/master/images/New%20Wireframe%201%20copy%207.png)
 
-## He gets transferred back to the homepage and can verify that he is logged in by seeing his username and profile picture in the top right corner of the page
+### He gets transferred back to the homepage and can verify that he is logged in by seeing his username and profile picture in the top right corner of the page
 
 ![](https://github.com/bounswe/bounswe2020group2/blob/master/images/New%20Wireframe%201%20copy%208.png)
 
-## He clicks on the search bar and starts typing
+### He clicks on the search bar and starts typing
 
 ![](https://github.com/bounswe/bounswe2020group2/blob/master/images/New%20Wireframe%201%20copy%209.png)
 
-## As soon as he starts typing, the bottom half of the page fades out and gives "semantic search" suggestions to the user.
+### As soon as he starts typing, the bottom half of the page fades out and gives "semantic search" suggestions to the user.
 
 ![](https://github.com/bounswe/bounswe2020group2/blob/master/images/New%20Wireframe%201%20copy%205.png)
 
-## He presses enter to confirm his search query and after a moment the results are listed
+### He presses enter to confirm his search query and after a moment the results are listed
 
 ![](https://github.com/bounswe/bounswe2020group2/blob/master/images/New%20Wireframe%201%20copy%206.png)
 
 ![](https://github.com/bounswe/bounswe2020group2/blob/master/images/New%20Wireframe%201%20copy%2010.png)
 
-## He cannot immediately find the result he is looking for, therefore he adds price range as filter from filters
+### He cannot immediately find the result he is looking for, therefore he adds price range as filter from filters
 
 ![](https://github.com/bounswe/bounswe2020group2/blob/master/images/New%20Wireframe%201%20copy%202.png)
 
@@ -635,7 +633,7 @@ In this scenario Alper Keten is a 32 years old architect. He has an old PC and a
 
 ![](https://github.com/bounswe/bounswe2020group2/blob/master/images/New%20Wireframe%201%20copy%2020.png)
 
-## He chooses the bestseller for sorting from the dropdown.
+### He chooses the bestseller for sorting from the dropdown.
 
 ![](https://github.com/bounswe/bounswe2020group2/blob/master/images/New%20Wireframe%201%20copy%2019.png)
 
@@ -643,20 +641,18 @@ In this scenario Alper Keten is a 32 years old architect. He has an old PC and a
 
 ![](https://github.com/bounswe/bounswe2020group2/blob/master/images/New%20Wireframe%201%20copy%2015.png)
 
-## He finds a product that fits him in terms of price in the second result cell. 
+### He finds a product that fits him in terms of price in the second result cell. 
 
 ![](https://github.com/bounswe/bounswe2020group2/blob/master/images/New%20Wireframe%201%20copy%2017.png)
 
-## He checks out the different pictures of the product by hovering over the image and waiting for a few milliseconds. When hovering long enough, pictures start cycling.
+### He checks out the different pictures of the product by hovering over the image and waiting for a few milliseconds. When hovering long enough, pictures start cycling.
 
 ![](https://github.com/bounswe/bounswe2020group2/blob/master/images/New%20Wireframe%201%20copy%2016.png)
 
 
-## He clicks on the product and is led to the product detail page where he can analyze the product, read the comments and see if it corresponds to what he is looking for exactly. 
+### He clicks on the product and is led to the product detail page where he can analyze the product, read the comments and see if it corresponds to what he is looking for exactly. 
 
 ![](https://github.com/bounswe/bounswe2020group2/blob/master/images/ajhj.png)
-
-
 
 # Design
 
@@ -687,10 +683,12 @@ In this scenario Alper Keten is a 32 years old architect. He has an old PC and a
 
 # Project Plan
 
-[![Project Plan](https://raw.githubusercontent.com/bounswe/bounswe2020group2/master/project_plan/gantt2.png)]( https://github.com/bounswe/bounswe2020group2/tree/master/project_plan/gantt2.png)
+<!-- [![Project Plan](https://raw.githubusercontent.com/bounswe/bounswe2020group2/master/project_plan/gantt2.png)](https://github.com/bounswe/bounswe2020group2/tree/master/project_plan/gantt2.png) -->
 
 ![Gantt Chart](https://raw.githubusercontent.com/bounswe/bounswe2020group2/master/images/ganttchart.png)
 
 # Responsibility Assignment Matrix
 
-<img width="1101" alt="sonmatrix" src="https://user-images.githubusercontent.com/56061820/80869757-f3c00c80-8caa-11ea-80ee-4a4da7bf65c5.png">
+<!-- <img width="1101" alt="sonmatrix" src="https://user-images.githubusercontent.com/56061820/80869757-f3c00c80-8caa-11ea-80ee-4a4da7bf65c5.png"> -->
+
+![RAM](https://user-images.githubusercontent.com/56061820/80869757-f3c00c80-8caa-11ea-80ee-4a4da7bf65c5.png)
