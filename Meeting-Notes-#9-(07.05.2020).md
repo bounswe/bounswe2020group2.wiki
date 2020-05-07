@@ -45,23 +45,36 @@ __Time:__ 18:00 - 19:00
 
 **3.2** We have decided on using a currency and location API and show updated product prices with the currency of the requester. 
 
-Hande Şirikçi, Özdeniz Dolu
+Assigned to:
+* Hande Şirikçi
+* Özdeniz Dolu
 
 **3.3** We have decided on using a translation API and show translated product info and comments.
 
-Furkan Varol, Hüseyin Seyyid Kaplan
+Assigned to:
+* Furkan Varol 
+* Hüseyin Seyyid Kaplan
 
 **3.4** We have decided on using Twilio API to send SMS messages to customers.
 
-Burak Çetin, Aleyna Kara, Aslı Aykan
+Assigned to:
+* Burak Çetin
+* Aleyna Kara
+* Aslı Aykan
 
 **3.5** We have decided on using Yandex Map API to show locations.
 
-Mehdi Saffar, Umut Öksüz
+Assigned to:
+
+* Mehdi Saffar 
+* Umut Öksüz
 
 **3.6** We have decided on using Covid-19 API to show updated Covid-19 info about location of customer.
 
-Furkan Nane, Ömer Faruk Deniz
+Assigned to:
+
+* Furkan Nane
+* Ömer Faruk Deniz
 
 
 
