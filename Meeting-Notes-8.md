@@ -27,7 +27,7 @@ __Time:__ 18:00 - 19:00
 
 * [X] Ömer Faruk Deniz
 
-* [X] Özdeniz Dolu
+* [ ] Özdeniz Dolu
 
 ## 2. Agenda
 
