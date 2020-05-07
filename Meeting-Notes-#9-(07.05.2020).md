@@ -76,15 +76,10 @@ Furkan Nane, Ömer Faruk Deniz
 
 | ID |                        Who                         |                   Task                    |          Deadline          |                               Issues                                |
 |:--:|:--------------------------------------------------:|:-----------------------------------------:|:--------------------------:|:-------------------------------------------------------------------:|
-| 1  |                    Mehdi Saffar                    | Create poll for API programming language  | 30.04.2020 Thursday @20:00 |                            Done on Slack                            |
-| 2  |                    Mehdi Saffar                    |         Prepare Executive Summary         | 02.05.2020 Saturday @23:59 | [Issue #70](https://github.com/bounswe/bounswe2020group2/issues/70) |
-| 3  |                    Furkan Nane                     |        Prepare Communication Plan         | 02.05.2020 Saturday @23:59 | [Issue #69](https://github.com/bounswe/bounswe2020group2/issues/69) |
-| 4  |                    Furkan Nane                     |           Prepare Requirements            | 02.05.2020 Saturday @23:59 | [Issue #69](https://github.com/bounswe/bounswe2020group2/issues/69) |
-| 5  |                     Aslı Aykan                     |       Prepare Scenarios and Mockups       | 02.05.2020 Saturday @23:59 | [Issue #74](https://github.com/bounswe/bounswe2020group2/issues/74) |                                                                   
-| 6  |  Ömer Faruk Deniz, Aleyna Kara, Mehmet Umut Öksüz  |       Prepare UML Software Designs        | 02.05.2020 Saturday @23:59 |[Issue #73](https://github.com/bounswe/bounswe2020group2/issues/73) |
-| 7  |                   Hande Şirikci                    |           Prepare Project Plan            | 02.05.2020 Saturday @23:59 | [Issue #67](https://github.com/bounswe/bounswe2020group2/issues/67) |
-| 8  |                     Aslı Aykan                     |                Prepare RAM                | 02.05.2020 Saturday @23:59 | [Issue #74](https://github.com/bounswe/bounswe2020group2/issues/74) |                                                                   
-| 9  | Mehdi Saffar, Aleyna Kara, Aslı Aykan, Furkan Nane | Prepare Evaluation of Tools and Processes | 02.05.2020 Saturday @23:59 | [Issue #71](https://github.com/bounswe/bounswe2020group2/issues/71),[Issue #73](https://github.com/bounswe/bounswe2020group2/issues/73) | |
-| 10 |                      Everyone                      |  Prepare Individual summary of work done  | 02.05.2020 Saturday @23:59 | [Issue #72](https://github.com/bounswe/bounswe2020group2/issues/72) |
-| 11 |                    Furkan Nane                     |   Ask questions about API assignements    | 30.04.2020 Thursday @23:59 |                           Done on Piazza                            |
-| 12 |                    Burak Çetin                     |         Review Milestone 1 Report         |  03.05.2020 Sunday @23:59  |                                                                     |
+| 1  |                    Hande Şirikçi, Özdeniz Dolu                    | Implement the location and currency update functionality of the API and create basic front-end to demonstrate  | 13.05.2020 Thursday @23:59 |                                                   |
+| 2  |                    Furkan Varol, Hüseyin Seyyid Kaplan                  | Implement the traslation functionality of the API and create basic front-end to demonstrate  | 13.05.2020 Thursday @23:59 |                                                        |
+| 3  |                    Burak Çetin, Aleyna Kara, Aslı Aykan                  | Implement the SMS functionality of the API and create basic front-end to demonstrate  | 13.05.2020 Thursday @23:59 |                                                  |
+| 4  |                    Mehdi Saffar, Umut Öksüz                  | Implement the map functionality of the API and create basic front-end to demonstrate  | 13.05.2020 Thursday @23:59 |                                                  |
+| 5  |                    Furkan Nane, Ömer Faruk Deniz                  | Implement the Covid-19 related functionality of the API and create basic front-end to demonstrate  | 13.05.2020 Thursday @23:59 |                                                  |
+
+
