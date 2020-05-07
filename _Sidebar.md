@@ -42,6 +42,7 @@
 * [Meeting Notes #6(16.04.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-%236)
 * [Meeting Notes #7(23.04.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-%237)
 * [Meeting Notes #8(30.04.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-8)
+* [Meeting Notes #9(07.05.2020] (https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-%239-(07.05.2020))
 
 ### 📈 Milestones
 
