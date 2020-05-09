@@ -85,6 +85,6 @@ __Time:__ 18:00 - 19:00
 | 3  | Furkan Varol, Hüseyin Seyyid Kaplan  |         Implement the translation functionality of the API and create basic front-end to demonstrate          | 13.05.2020 Thursday @23:59 |                                                                     |
 | 4  | Burak Çetin, Aleyna Kara, Aslı Aykan |             Implement the SMS functionality of the API and create basic front-end to demonstrate              | 13.05.2020 Thursday @23:59 |                                                                     |
 | 5  |       Mehdi Saffar, Umut Öksüz       |             Implement the map functionality of the API and create basic front-end to demonstrate              | 13.05.2020 Thursday @23:59 | [Issue #77](https://github.com/bounswe/bounswe2020group2/issues/77) |
-| 6  |    Furkan Nane, Ömer Faruk Deniz     |       Implement the Covid-19 related functionality of the API and create basic front-end to demonstrate       | 13.05.2020 Thursday @23:59 |                                                                     |
+| 6  |    Furkan Nane, Ömer Faruk Deniz     |       Implement the Covid-19 related functionality of the API and create basic front-end to demonstrate       | 13.05.2020 Thursday @23:59 |       [Issue #77](https://github.com/bounswe/bounswe2020group2/issues/80)                                                              |
 
 
