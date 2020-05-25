@@ -1,5 +1,77 @@
-# 1)Executive Summary
-# 2)List and status of deliverables and Evaluation of the status of deliverables
-# 3)A brief and clear summary of the work done by each team member 
-# 4)Evaluation of tools and processes you have used to manage your team project
-# 5)API documentation and URL
+# Executive Summary
+# List and status of deliverables and Evaluation of the status of deliverables
+# A brief and clear summary of the work done by each team member 
+# Evaluation of tools and processes you have used to manage your team project
+
+## Next.js (by Mehdi Saffar)
+After voting for using Javascript for the API assignment, I took the initiative
+of building the inital template for our project. We had to have a way to build
+frontend and backend easily. One way would be to create a server that serves
+only the frontend and another only for the backend. This setting would slow down
+the development as one would have to spin up two servers any time they would
+like to develop a new feature, and would have code spread over two projects.
+Instead, Next.js allows to have a unified environment where you could write
+client-side and server-side code easily. It also comes preconfigured with a
+testing framework so that adding unit tests is easy. Next.js uses React for the
+frontend which allows for declarative/functional approach for builiding user
+interfaces using a syntax very similar to that of HTML called JSX. Thanks to
+Next.js we were able to build a frontend and backend easily.
+
+## Jest (by Mehdi Saffar)
+Jest is a popular Javascript unit-testing framework that comes bundled with
+Next.js. It works both on the client-side (browser) and server-side (node)
+environment. It is very easy to use and has provides a rich terminal output with
+satisfying colors. One neat thing about it is that it has a watch mode, which
+executes the tests every time a change in code is made. This allows for fast
+feedback which is especially crucical for TDD (Test Driven Development). It is
+also smart enough to only run the tests whose results are most likely to be
+affected by the current code change.
+
+## Husky (by Mehdi Saffar)
+Husky is a Javascript package that allows developers to insert git hooks into
+their Javascript project. With the power of Husky, it is possible to do some
+processing when a developer makes some changes to the code and commits it. In
+our case, I used Husky to enforce code quality and format with `eslint` and
+`prettier`. 
+
+## Eslint (by Mehdi Saffar)
+ESlint is a linting tool for Javascript. It prevents common code problems by
+analyzing the source code and pattern matching against its continously
+increasing database. Not only does it warn for code mistakes, by reporting what
+is wrong with and where it occured, it also allows to fixing mistakes
+automatically if it knows that it is safe to do so. I have used ESLint with its
+autofix mode to get rid of a certain class of problems, and have added it to the
+Husky pipeline.
+
+## Prettier (by Mehdi Saffar)
+Prettier is an opinionated Javascript formatting tool. With a single command, it
+goes through all the files and formats them according to strict rules. This
+removes any trailing whitespaces, breaks down long lines into shorter neater
+lines and much more. It is part of our Husky pipeline which guarantees that
+everyone's code looks the same, improving readability of both our code and the
+git diffs, since it prevents commits that only contain formatting difference. 
+
+## Docker (by Mehdi Saffar)
+Docker is containerization tool that we use for deploying our app. With a simple
+Dockerfile description, we are able to create a clean, predictable, reproducible
+environment for our app. By publishing the image to Dockerhub, we are able to
+deploy our app to AWS EC2 instance. It is easy to use and we practically only
+had to use two commands, one for building an image and one for running it.
+
+## Github Pull requests (by Mehdi Saffar)
+Github Pull requests is probably the best tool we have used for this project
+team. Once a member finishes developing a feature or subfeature and testing it,
+they can easily open a pull request to merge that branch into master. Through
+its slick and modern interface, the developer is able to request its peer to
+review their work. We have asked that every one who opens a PR must provide a
+clear title, description and a test report. I have reviewed many pull requests
+and I love the Github interface for doing so. By going into the Files Changed
+tab, I am able to see exactly which lines changed when compared to master. I am
+able to comment on a specific line or even a group of lines in one go, which
+makes the feedback very specific and localized. I also like that it provides a
+Review session workflow which considers all review comments as part of one
+atomic review session. Once review is done, it gives the choices between simply
+commenting, approving PR or requesting changes. This allowed us to keep a
+certain standard when it comes to our code quality. 
+
+# API documentation and URL
