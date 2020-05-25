@@ -48,6 +48,7 @@
 ### 📈 Milestones
 
 * [Milestone 1](https://github.com/bounswe/bounswe2020group2/wiki/Milestone-1-Report)
+* [Milestone 2](https://github.com/bounswe/bounswe2020group2/wiki/Milestone-2-Report)
 
 ### 📜 Assignments
 
