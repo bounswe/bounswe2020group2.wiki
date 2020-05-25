@@ -1,9 +1,27 @@
 # Executive Summary
+
 # List and status of deliverables and Evaluation of the status of deliverables
+
 # A brief and clear summary of the work done by each team member 
+
+## Mehdi Saffar (Communicator)
+
+I opened a poll for deciding the language to be used in the project. I volunteered to prepare a
+project template which comes with a README, comments about different parts and where things
+should go, examples of a route and how to call it from the frontend, and an example of unit test.
+I have also created a Husky pipeline to make sure that every commited code gets linted and
+formatted properly. I wrote and tested the Dockerfile. Through multiple announcements, and with
+the help of Furkan Nane, I describe how the template is to be used, how pull requests should be
+etc. I asked any questions we had on Piazza. I coordinated with my subgroup teammate Mehmet Umut
+to build our Location from map feature. I have extensively reviewed the pull requests of many of
+my peers, making sure that a certain standard of code quality is held. I have helped Asli and
+Aleyna on multiple occasions through a collaboration session over Visual Studio
+Code LiveShare, as well as many other members.
+
 # Evaluation of tools and processes you have used to manage your team project
 
 ## Next.js (by Mehdi Saffar)
+
 After voting for using Javascript for the API assignment, I took the initiative
 of building the inital template for our project. We had to have a way to build
 frontend and backend easily. One way would be to create a server that serves
@@ -18,6 +36,7 @@ interfaces using a syntax very similar to that of HTML called JSX. Thanks to
 Next.js we were able to build a frontend and backend easily.
 
 ## Jest (by Mehdi Saffar)
+
 Jest is a popular Javascript unit-testing framework that comes bundled with
 Next.js. It works both on the client-side (browser) and server-side (node)
 environment. It is very easy to use and has provides a rich terminal output with
@@ -28,13 +47,15 @@ also smart enough to only run the tests whose results are most likely to be
 affected by the current code change.
 
 ## Husky (by Mehdi Saffar)
+
 Husky is a Javascript package that allows developers to insert git hooks into
 their Javascript project. With the power of Husky, it is possible to do some
 processing when a developer makes some changes to the code and commits it. In
 our case, I used Husky to enforce code quality and format with `eslint` and
-`prettier`. 
+`prettier` . 
 
 ## Eslint (by Mehdi Saffar)
+
 ESlint is a linting tool for Javascript. It prevents common code problems by
 analyzing the source code and pattern matching against its continously
 increasing database. Not only does it warn for code mistakes, by reporting what
@@ -44,6 +65,7 @@ autofix mode to get rid of a certain class of problems, and have added it to the
 Husky pipeline.
 
 ## Prettier (by Mehdi Saffar)
+
 Prettier is an opinionated Javascript formatting tool. With a single command, it
 goes through all the files and formats them according to strict rules. This
 removes any trailing whitespaces, breaks down long lines into shorter neater
@@ -52,6 +74,7 @@ everyone's code looks the same, improving readability of both our code and the
 git diffs, since it prevents commits that only contain formatting difference. 
 
 ## Docker (by Mehdi Saffar)
+
 Docker is containerization tool that we use for deploying our app. With a simple
 Dockerfile description, we are able to create a clean, predictable, reproducible
 environment for our app. By publishing the image to Dockerhub, we are able to
@@ -59,8 +82,9 @@ deploy our app to AWS EC2 instance. It is easy to use and we practically only
 had to use two commands, one for building an image and one for running it.
 
 ## Github Pull requests (by Mehdi Saffar)
+
 Github Pull requests is probably the best tool we have used for this project
-team. Once a member finishes developing a feature or subfeature and testing it,
+team. Once a member finishes developing a feature or subfeature and testing it, 
 they can easily open a pull request to merge that branch into master. Through
 its slick and modern interface, the developer is able to request its peer to
 review their work. We have asked that every one who opens a PR must provide a
