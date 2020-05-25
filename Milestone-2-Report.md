@@ -1,6 +1,7 @@
 # Executive Summary
 
 # List and status of deliverables and Evaluation of the status of deliverables
+I, Furkan Nane, will write this part into overleaf latex editor in a tabular form directly so creating another tabular form would be waste of time.
 
 # A brief and clear summary of the work done by each team member 
 
