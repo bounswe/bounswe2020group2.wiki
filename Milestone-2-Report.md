@@ -18,6 +18,11 @@ my peers, making sure that a certain standard of code quality is held. I have he
 Aleyna on multiple occasions through a collaboration session over Visual Studio
 Code LiveShare, as well as many other members.
 
+## Burak Çetin
+
+After our group decided on using Next.js first of all we had a meeting to decide on the API's we will use. At first I was assigned to a group who will work on Twilio API (An SMS based service.) but after consideration we decided it can be problematic if we run out of the free trial of this API. Then I decided to switch to Reddit API and started reading about it. At the same time I learned basics of JavaScript because I had no prior knowledge on the language. I decided to implement the front-end demo for this API as a simple post collector from country based subreddits. Since other API's we are including in the project are also about information about countries I think this was a good decision. I implemented basic GET requests to the reddit API and it collects top 10 posts from a designated subreddit. And I took the selected country information from the index.js page as the designated subreddit. After making sure it did not create errors on corner cases I implemented unit tests using Jest as our team decided upon.
+
+
 # Evaluation of tools and processes you have used to manage your team project
 
 ## Next.js (by Mehdi Saffar)
@@ -34,10 +39,6 @@ testing framework so that adding unit tests is easy. Next.js uses React for the
 frontend which allows for declarative/functional approach for builiding user
 interfaces using a syntax very similar to that of HTML called JSX. Thanks to
 Next.js we were able to build a frontend and backend easily.
-
-## Burak Çetin
-
-After our group decided on using Next.js first of all we had a meeting to decide on the API's we will use. At first I was assigned to a group who will work on Twilio API (An SMS based service.) but after consideration we decided it can be problematic if we run out of the free trial of this API. Then I decided to switch to Reddit API and started reading about it. At the same time I learned basics of JavaScript because I had no prior knowledge on the language. I decided to implement the front-end demo for this API as a simple post collector from country based subreddits. Since other API's we are including in the project are also about information about countries I think this was a good decision. I implemented basic GET requests to the reddit API and it collects top 10 posts from a designated subreddit. And I took the selected country information from the index.js page as the designated subreddit. After making sure it did not create errors on corner cases I implemented unit tests using Jest as our team decided upon.
 
 ## Jest (by Mehdi Saffar)
 
