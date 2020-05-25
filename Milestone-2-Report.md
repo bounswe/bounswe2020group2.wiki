@@ -103,4 +103,8 @@ atomic review session. Once review is done, it gives the choices between simply
 commenting, approving PR or requesting changes. This allowed us to keep a
 certain standard when it comes to our code quality. 
 
+## Reddit API (by Burak Çetin)
+
+Reddit API is a really good starting point for someone who is new to REST API's and similar concepts. It is doucumented well with an active community on /r/redditdev where one can ask questions and see example projects. Also, as long as your script do not add posts or comments to reddit forums there is no need for an API key so this also lowers the knowledge barrier for entry. Though I used a really small poriton of the data provided by the API about posts one can parse or collect a lot of real world text data through reddit API without hassling with web crawlers.
+
 # API documentation and URL
