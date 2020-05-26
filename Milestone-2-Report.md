@@ -143,14 +143,42 @@ To implement our map functionality we decided to use PositionStack API which is 
 
 To show the top 10 death statistics in the world, I used `chartjs`. It has a clean and tidy documentation and sample videos with a lot of easy-to-use features and different chart types.
 
-## Google Product Search&Vision API
+## Google Product Search&Vision API (by Aleyna Kara and Aslı Aykan)
 
 ### Description(by Aleyna Kara)
 
 Google Product Search&Vision API is a very useful API for our e-commerce project. It has lots of functionalities and a well-written documentation in which you can descriptions, possible errors, features of parameters and examples of each function. 
 This API consists of products and product sets. We thought that each brand should have its own set and be able to add a product, delete a product, update a feature of a product, create a product set and delete a product set. On the other hand, customers should be able to reach products by listing all products, products in a specific set, all sets and products in a category with filtering feature. Lastly, it has also a very unique functionality for customers. A customer just enters the file path of a product picture on his/her own computer and similar products on Getflix will be listed by applying machine learning and comparing the pictures of products. With the help of this unique feature, Getflix can easily stand out among other e-commerce platforms and be preferred by a wide range of customers.
 
-# Functionality(by Aslı Aykan)
+### Functionality(by Aslı Aykan)
+
+Here are the brief descriptions of basic functionalities from the Google Product&Vision API which we also used in our API.
+
+Functionalites for Vendors:
+
+- Create product set: Vendor can create its own set by entering unique set id and set name, and if a set with that
+id doesn't exist, a new set will be created.   
+- Delete product set: Vendor enters a set id and if a set with that id exists, it will
+be deleted.    
+- Add product to a product set: Vendor enters unique product id, set id, product name, product category, product description, color and style to add that product to that product set.     
+- Update product: Vendor enters product id, key name and value for that key of the product to update the key value.
+- Delete product: Vendor enters the unique id of the product s/he wants to delete and product will be deleted.
+- Add reference image for a product: Vendor adds a picture from Google Cloud storage for a product by entering unique product id and reference image uri. All pictures are stored in Google Cloud storage. 
+
+Functionalities for Customers:
+
+- List all products: Customer can see the list of all products.
+
+- List sets: Customer can see the list of all sets.
+
+- List products in product set: Customer can see the list of all products in a set by entering unique set id.
+
+- Filter products by category in a product set: Customer can see filtered products of a specific set by entering unique
+set id and category name. 
+
+- List similar products: Customer can see whether there exists a similar product for a product that s/he wants to buy or look for by giving a product picture url(file path) from his/her computer, its category name, filter (ex. style=men), and list for similar products and similarity scores will be shown as a sorted list by their scores.  
+
+
 
 # API documentation and URL
 URL: ?
