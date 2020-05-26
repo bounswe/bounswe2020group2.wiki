@@ -243,3 +243,17 @@ Responses in JSON. With the following information:
 * **posts**: a list of top 10 posts where each element of the list is a dictionary with the keys:
   * **title**: title of the post
   * **permalink**: permalink of the post
+
+### GET /api/getTranslation
+Using a country code, translates the given text to the language spoken in that country.
+
+**Parameters:**
+* **text**: text to be translated
+* **sl**: name of language that the text is written in
+* **countryCode**: country code of the country 
+
+**Response:**
+Responses in JSON. With the following information:
+* **answered**: validity of the response
+* **sourceLanguage**: 
+* **translation**: translated text
