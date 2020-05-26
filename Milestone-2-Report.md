@@ -141,3 +141,16 @@ To implement our map functionality we decided to use PositionStack API which is 
 To show the top 10 death statistics in the world, I used `chartjs`. It has a clean and tidy documentation and sample videos with a lot of easy-to-use features and different chart types.
 
 # API documentation and URL
+URL: ?
+### GET /api/getConvertedPrice
+Finds the currency of the country that given IP belongs to, converts the given price to that currency using exchange rates at the moment of the request.
+
+**Parameters:**
+* **ip**: any valid ip adress
+* **price**: a number representing the price
+* **srcCurrency**: a currency code representing the currency of the **price**
+
+**Response:**
+Responses in JSON. With the following information:
+* **price**: a number representing the converted price
+* **currency**: a currency code representing the currency of the **price**
