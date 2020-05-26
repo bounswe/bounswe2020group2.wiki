@@ -16,30 +16,7 @@ from Admins and comment on products they have purchases. Vendors are allowed to 
 an online shop where they can present their products on our platform. Admins maintain the
 system and make sure that operations go smoothly.
 ### 2. Work Done So Far
-The very first thing we did was, naturally, to get to know each other. We learned about each
-other’s background, exchanged contact informations and started building the infrastructure
-necessary for future work together. During the first week, we setup our Github repo, agreed
-on a communication plan, created a Slack workspace where realtime communication could
-happen. Each one of us researched about how to use github, picked a favorite repository and
-explained what we liked about it.
-Every week we would meet and discuss the assigned tasks. The major task we first accomplished
-was creating a requirements document based on the customer’s needs. This required
-multiple meetings, both within our team, as well as with the customer in order to better
-understand their needs and remove any ambiguities from the requirements.
-Once the requirements were reviewed and finalized, we started working on a more visual
-documentation. We prepared three scenarios based on three personas which describe the
-archetypes of users we are expecting to see on our platform. For each user scenario, we
-prepared a mockup that shows how that user would be able to achieve his/her end goal on
-our platform. Mockups are a series of images, either on our desktop or mobile app, that
-shows how the user interacts with our platform to achieve the desired effect.
-The next step was to create three detailed diagrams: Use case diagrams, Class Diagrams,
-and Sequence diagrams. These diagrams help clarify the technical aspect of the platform. It
-fleshes out the use cases, the potential classes (in the object-oriented sense) we might use
-during implementation. This brings our overview of the system to a more concrete level.
-In the final week, we took the time to produce a project plan that encompasses what we
-have done so far as well as a best guess estimation of the tasks we will have to do in the next
-course. This is materialized in the project plan and the RAM (Responsiblity Assignment
-Matrix)
+At the very beginning, we created a poll and decided to develop our API in the JavaScript ecosystem. One of our friends were quite experienced therefore he redirected us during the learning and development phase of the APIs. Before getting into the development phase, we decided which APIs will be developed and formed groups for the implementation. Each API is developed by two members and those members were also responsible for writing the tests. We then deployed our system to Amazon AWS and also created a description of our platform.
 ### 3. Future Work
 After getting our first team-wide API development experience, most people now believe that we should put considerable amount of effort to get better at the web development technologies. Also considering the current pandemic crisis, it was harder to work on the same code together without being in the same physical environment. Also reviewing many different works of groups, and sustaining a proper communication of the progresses of these works was hard. But we believe that these experiences will grow us as a team and make each one of us an excellent team-player. When it comes to future work on the platform, we will definitely be working on improving the design of our platform. We will be learning new technologies for efficient development phase and continue to improve API's of our platform.
 
