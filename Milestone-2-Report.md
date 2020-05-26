@@ -198,3 +198,11 @@ Responses in JSON. With the following information:
 * **deathToll**: death toll for the given country
 * **recovery**: total number of recovered for the given country
 * **infection**: total number of infected for the given country
+
+### GET /api/getCountriesWithMaxDeaths
+Responses with names and death tolls of the ten countries with the highest death toll of Covid-19 in the world.
+
+**Response:**
+Responses in JSON. With the following information:
+* **keys**: an ordered list of country names
+* **values**: an ordered list of death tolls
