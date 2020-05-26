@@ -154,3 +154,16 @@ Finds the currency of the country that given IP belongs to, converts the given p
 Responses in JSON. With the following information:
 * **price**: a number representing the converted price
 * **currency**: a currency code representing the currency of the **price**
+
+### GET /api/getLocationInfo
+Given longitude and latitude information, returns currency, language and country information corresponding to that location.
+
+**Parameters:**
+* **lat**: latitude 
+* **lng**: longitude
+
+**Response:**
+Responses in JSON. With the following information:
+* **country**: name of the country that the given location belongs to
+* **currency**: a dictionary containing the symbol, currency code and the name of the currency for the given location
+* **language**: a dictionary containing the name and the language code for the given location
