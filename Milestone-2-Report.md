@@ -168,6 +168,9 @@ To implement our map functionality we decided to use PositionStack API which is 
 
 To show the top 10 death statistics in the world, I used `chartjs`. It has a clean and tidy documentation and sample videos with a lot of easy-to-use features and different chart types.
 
+## Google Translate(by Alaaddin Furkan Varol)
+After intense searching for a translation API, I can say that Google Translation is the most reliable for short translations. It is certainly useful in a pinch to translate a few words or phrases. It is fast, has auto-detect source feature, and accurate if you are not translating a whole page.
+
 ## Google Product Search&Vision API (by Aleyna Kara and Aslı Aykan)
 
 ### Description(by Aleyna Kara)
