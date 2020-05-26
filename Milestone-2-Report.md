@@ -116,7 +116,7 @@ Reddit API is a really good starting point for someone who is new to REST API's 
 ## PositionStack (by Mehmet Umut Öksüz)
 To implement our map functionality we decided to use PositionStack API which is a Rest Api for forward geocoding and reverse geocoding. It can be used freely up to 25.000 requests per month. We got a free API key and used its reverse geocoding feature in our implementation. PositionStack's reverse geocoding function returns a response in json format containing various information about location specified with coordinates as  a query parameter. To get detailed data like language, currency one needs to set another parameter in query that is country_module. When we set country_module = 1 than API returns all data that we need. [API Website can be reached here.](https://positionstack.com/)
 
-## ChartJS
+## ChartJS (by Ömer Faruk Deniz)
 
 To show the top 10 death statistics in the world, I used `chartjs`. It has a clean and tidy documentation and sample videos with a lot of easy-to-use features and different chart types.
 
