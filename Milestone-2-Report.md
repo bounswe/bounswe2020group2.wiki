@@ -168,5 +168,10 @@ Given longitude and latitude information, returns currency, language and country
 **Response:**
 Responses in JSON. With the following information:
 * **country**: name of the country that the given location belongs to
-* **currency**: a dictionary containing the symbol, currency code and the name of the currency for the given location
-* **language**: a dictionary containing the name and the language code for the given location
+* **currency**: a dictionary containing:
+  * **symbol**: symbol of the currency of the country that the given location belongs to
+  * **code**: code of the currency of the country that the given location belongs to
+  * **name**: currency of the country that the given location belongs to
+* **language**: a dictionary containing:
+  * **name**: language of the country that the given location belongs to
+  * **code**: language code of the of the country that the given location belongs to
