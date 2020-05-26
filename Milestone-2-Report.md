@@ -46,6 +46,9 @@ After we decide JavaScript as our development language, I and Mehdi have taken M
 ## Ömer Faruk Deniz
 In this assignment, I was partner of Furkan Nane in Covid-19 API. We decided to use this API considering the need for fresh information about the Covid-19 in the public. We took the data from the apify.com's Covid-19 API. In my part, I tried to give the Top 10 Death Statistics in the world in a bar chart. Considering the fact that I had nearly no experience in JavaScript previously, I first tried to learn the basics of JavaScript. Then I analyzed the previously written `ReactJs` codes in the web. In the code, I took the data from the API and found the top 10 countries with maximum number of deaths. Then I plotted them in a bar chart using `chartjs`. In the unit tests, I checked wheter the number of countries and number of death numbers is equal to 10. Also, I reviewed the code of my friends and helped them overcome the problems they have during the development phase.
 
+## Özdeniz Dolu
+I have partnered up with Hande Şirikçi and we decided to add a price conversion route to our API. Together we have implemented the `/api/getConvertedPrice`. We have created a branch called `locationcurrencyapi` and worked on it. I have created the file `practice_app/pages/api/getConvertedPrice.js`. I have written the part in the `index.js` where we demonstrate how `getConvertedPrice `works. In the file `practice_app/services/getConvertedPrice.js`, I have created the functions `getCountry`,`getCurrency`,`processIPInfo`,`getInfoFromIP` and first part of `getConvertedPrice`. In the file `/practice_app/pages/api/getConvertedPrice.spec.js`.
+
 # Evaluation of tools and processes you have used to manage your team project
 
 ## Next.js (by Mehdi Saffar)
