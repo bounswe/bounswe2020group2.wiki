@@ -272,10 +272,10 @@ Using a country code, translates the given text to the language spoken in that c
 **Parameters:**
 * **text**: text to be translated
 * **sl**: name of language that the text is written in
-* **countryCode**: country code of the country 
+* **countryCode**: country code of the country(iso code of target language of the translation) 
 
 **Response:**
 Responses in JSON. With the following information:
 * **answered**: validity of the response
-* **sourceLanguage**: 
+* **sourceLanguage**: name of language of the input text
 * **translation**: translated text
