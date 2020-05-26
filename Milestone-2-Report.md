@@ -52,6 +52,25 @@ I have partnered up with Hande Şirikçi and we decided to add a price conversio
 ## Hande Sirikci
 After the meeting that we have done to organize API tasks, we have decided on working with Ozdeniz Dolu and adding a price conversion route to our API  by processing on two different third party API’s .Because that was the first time that i am coding in JavaScript, i watched several tutorials and Ozdeniz also helped me to get familiarize with JS. Ozdeniz completed the part that takes ip address and returns the currency type of country that ip address belongs to. After deciding which API that i will use, i implemented the part that takes target currency type and price of the product in any other currency type then calculates the price of the product in target currency type by using up to date currency values taken from API response. Because we completed our task much earlier than deadline we have not decided on test procedure as a group yet. So i checked my code manually and made a pull request. After deciding on using Jest by the all group members, i watched a tutorial about it and we revised our code with Ozdeniz to make it testable. After revising the code, it has been modified much and we decided to delete first pull request and  created a new branch.  I added 7 unit tests to check my part of program. Ozdeniz made a pull request and i checked the part that he added to `index.js` file after my commit.  I have also reviewed other group members' codes and given feedback.
 
+## Aleyna Kara
+I have utilized Google Product Search API with Aslı Aykan in order to show the similarity between the product that is given by the user and products that are stored in the system with applying machine learning algorithms of this API. To use this functionality of Google Product Search API, users can create their products, product sets and images. Furthermore, the update and delete operations of product and product sets are allowed to users.
+Therefore, 
+
+- I have written parts which respond to **‘POST’** request with the type of productSet, **‘DELETE’** request with type of `‘product’` and **‘PATCH’**  request in `practice_app/pages/api/getProductCatalog.js.`
+
+- I have worked on `practice_app/pages/api/getAllProducts.js` in order to get all products the product catalog currently has.
+
+- I have committed `practice_app/pages/api/getAllProductsInSet.js` in order to retrieve products belonging to the product set that is given by end user.
+
+After the completion of  the implementation of functions regarding to the product catalog, we have written `I have utilized Google Product Search API with Aslı Aykan in order to show the similarity between the product that is given by the user and products that are stored in the system with applying machine learning algorithms of this API. To use this functionality of Google Product Search API, users can create their products, product sets and images. Furthermore, the update and delete operations of product and product sets are allowed to users. Therefore, 
+
+ I have written parts which respond to **‘POST’** request with the type of productSet, **‘DELETE’** request with type of `‘product'` and  **‘PATCH’**  request in `practice_app/pages/api/getProductCatalog.js.`
+I have worked on `practice_app/pages/api/getAllProducts.js` in order to get all products the product catalog currently has.
+I have committed `practice_app/pages/api/getAllProductsInSet.js` in order to retrieve products belonging to the product set that is given by end user.
+
+After the completion of  the implementation of functions regarding to the product catalog, we have written `practice_app/pages/api/getSimilarProducts.js` in order to sort products with respect to similarities relatively to the image which end user provides. 
+We have always been in contact with Aslı Aykan via zoom and practice pair programming during the implementation of the project. Since we have not enough experience on web development, we have gone down that road together and motivate each other. Overall, it took our two weeks to search next.js, learn the essentials of JavaScript, complete the project. In this two weeks, I have also written two tests in `practice_app/pages/api/getProductCatalog.test.js` which determines whether the update function of `practice_app/pages/api/getProductCatalog.js` works properly or not and checks the response of `practice_app/pages/api/getProductCatalog.js` after two delete operation. Then, I have reviewed Reddit API and  I have examined general operations of Covid API.
+
 # Evaluation of tools and processes you have used to manage your team project
 
 ## Next.js (by Mehdi Saffar)
