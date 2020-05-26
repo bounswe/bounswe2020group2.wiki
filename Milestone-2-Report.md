@@ -206,3 +206,16 @@ Responses with names and death tolls of the ten countries with the highest death
 Responses in JSON. With the following information:
 * **keys**: an ordered list of country names
 * **values**: an ordered list of death tolls
+
+### GET /api/getRedditData
+Collects titles and permalinks of top 10 posts from a given subreddit name.
+
+**Parameters:**
+* **country**: name of the country(or any subreddit)
+
+**Response:**
+Responses in JSON. With the following information:
+* **answered**: validity of the response
+* **posts**: a list of top 10 posts where each element of the list is a dictionary with the keys:
+  * **title**: title of the post
+  * **permalink**: permalink of the post
