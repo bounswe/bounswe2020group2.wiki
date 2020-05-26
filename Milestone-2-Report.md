@@ -168,14 +168,10 @@ be deleted.
 Functionalities for Customers:
 
 - List all products: Customer can see the list of all products.
-
 - List sets: Customer can see the list of all sets.
-
 - List products in product set: Customer can see the list of all products in a set by entering unique set id.
-
 - Filter products by category in a product set: Customer can see filtered products of a specific set by entering unique
 set id and category name. 
-
 - List similar products: Customer can see whether there exists a similar product for a product that s/he wants to buy or look for by giving a product picture url(file path) from his/her computer, its category name, filter (ex. style=men), and list for similar products and similarity scores will be shown as a sorted list by their scores.  
 
 
