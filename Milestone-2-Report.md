@@ -167,6 +167,7 @@ Given longitude and latitude information, returns currency, language and country
 
 **Response:**
 Responses in JSON. With the following information:
+* **valid**: validity of the response
 * **country**: name of the country that the given location belongs to
 * **currency**: a dictionary containing:
   * **symbol**: symbol of the currency of the country that the given location belongs to
@@ -175,3 +176,16 @@ Responses in JSON. With the following information:
 * **language**: a dictionary containing:
   * **name**: language of the country that the given location belongs to
   * **code**: language code of the of the country that the given location belongs to
+
+### GET /api/getStatistics
+Responses with recent statistics related to Covid-19 pandemic for the given country.
+
+**Parameters:**
+* **country**: name of the country
+
+**Response:**
+Responses in JSON. With the following information:
+* **answered**: validity of the response
+* **deathToll**: death toll for the given country
+* **recovery**: total number of recovered for the given country
+* **infection**: total number of infected for the given country
