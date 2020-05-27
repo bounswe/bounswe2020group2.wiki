@@ -16,7 +16,7 @@
 * [Ömer Faruk Deniz](https://github.com/bounswe/bounswe2020group2/wiki/%C3%96mer-Faruk-Deniz)
 * [Özdeniz Dolu](https://github.com/bounswe/bounswe2020group2/wiki/%C3%96zdeniz-Dolu)
 
-### [Practice App Documentation](https://github.com/bounswe/bounswe2020group2/wiki/Practice-App-Documentation)
+* [Practice App Documentation](https://github.com/bounswe/bounswe2020group2/wiki/Practice-App-Documentation)
 
 ### 💻 Project
 
