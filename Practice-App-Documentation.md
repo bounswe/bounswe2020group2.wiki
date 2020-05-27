@@ -1,6 +1,5 @@
 # API documentation and URL
-URL: [Practice App](http://ec2-18-208-120-34.compute-1.amazonaws.com/) 
-http://ec2-18-208-120-34.compute-1.amazonaws.com/
+URL: http://ec2-18-208-120-34.compute-1.amazonaws.com/
 ### GET /api/getConvertedPrice
 Finds the currency of the country that given IP belongs to, converts the given price to that currency using exchange rates at the moment of the request.
 
