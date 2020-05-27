@@ -1,3 +1,5 @@
+M2 Group Report PDF: [Here](https://github.com/bounswe/bounswe2020group2/blob/master/deliverables/M2-Group2.pdf) 
+
 # Executive Summary
 ### 1. Introduction
 Getflix is an online commerce platform that helps users find a plethora of products they
