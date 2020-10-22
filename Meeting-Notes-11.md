@@ -3,7 +3,7 @@ __Date:__ 22 Ekim 2020
 
 __Location:__ Zoom Meeting
 
-__Time:__ 18:30 - 19:55
+__Time:__ 18:30 - 18:55
 
 ### Attendees :
 
