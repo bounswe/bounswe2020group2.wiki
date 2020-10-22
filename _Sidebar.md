@@ -10,6 +10,7 @@
 * [Burak Çetin](https://github.com/bounswe/bounswe2020group2/wiki/Burak-Çetin)
 * [Furkan Nane](https://github.com/bounswe/bounswe2020group2/wiki/Furkan-Nane)
 * [Hande Şirikçi](https://github.com/bounswe/bounswe2020group2/wiki/Hande-%C5%9Eirik%C3%A7i)
+* [Huseyin Seyyid Kaplan]
 * [Mehdi Saffar](https://github.com/bounswe/bounswe2020group2/wiki/Mehdi-Saffar) *(Communicator)*
 * [Mehmet Umut Öksüz](https://github.com/bounswe/bounswe2020group2/wiki/Mehmet-Umut-%C3%96ks%C3%BCz)
 * [Ömer Faruk Deniz](https://github.com/bounswe/bounswe2020group2/wiki/%C3%96mer-Faruk-Deniz)
