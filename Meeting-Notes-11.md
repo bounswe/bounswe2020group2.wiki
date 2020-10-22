@@ -1,5 +1,5 @@
 ## 1. Details :
-__Date:__ 22 Ekim 2020
+__Date:__ 22 October 2020
 
 __Location:__ Zoom Meeting
 
