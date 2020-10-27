@@ -77,3 +77,4 @@ __Time:__ 15:00 - 17:00
 | 3  | **Bekir Yıldırım, Burak Çetin, Furkan Nane**                        | Revise requirements and decide on a list of questions (for clarification) to ask to customer next week.  | 02.11.2020 Monday @23.59  |          |
 | 4  | **Hande Şirikçi, Mehdi Saffar, Mehmet Umut Öksüz**                  | Revise and update the mockups                                                                                           | 02.11.2020 Monday @23.59  |          |
 | 5  | **Murat Can Bayraktar, Ömer Faruk Deniz , Özdeniz Dolu**            | Revise and update the design of the project                                                              | 02.11.2020 Monday @23.59  |          |
+| 6  | **Everyone**            | In order to get up to date on what we have done last semester, take a general look at the project.                                                    | 02.11.2020 Monday @23.59  |          |
