@@ -36,7 +36,7 @@
 * [Class Diagram](https://github.com/bounswe/bounswe2020group2/wiki/Class-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2020group2/wiki/Sequence-Diagrams)
 ### 📆 Meeting Notes
-
+#### CMPE352 Meeting notes
 * [Meeting Notes #1(13.02.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-%231)
 * [Meeting Notes #2(20.02.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-2)
 * [Meeting Notes #3(26.02.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-3)
@@ -47,6 +47,7 @@
 * [Meeting Notes #8(30.04.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-8)
 * [Meeting Notes #9(07.05.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-%239-(07.05.2020))
 * [Meeting Notes #10(14.05.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-10)
+#### CMPE451 Meeting notes
 * [Meeting Notes #11(22.10.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-11)
 * [Meeting Notes #12(27.10.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-12)
 
