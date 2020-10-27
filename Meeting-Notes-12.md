@@ -78,3 +78,4 @@ __Time:__ 15:00 - 17:00
 | 4  | **Hande Şirikçi, Mehdi Saffar, Mehmet Umut Öksüz**                  | Revise and update the mockups                                                                                           | 02.11.2020 Monday @23.59  |          |
 | 5  | **Murat Can Bayraktar, Ömer Faruk Deniz , Özdeniz Dolu**            | Revise and update the design of the project                                                              | 02.11.2020 Monday @23.59  |          |
 | 6  | **Everyone**            | In order to get up to date on what we have done last semester, take a general look at the project.                                                    | 02.11.2020 Monday @23.59  |          |
+| 7  | **Everyone**            | Communicate with your subgroup and decide on a language/framework to work with throughout semester.                                                    | 02.11.2020 Monday @23.59  |          |
