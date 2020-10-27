@@ -56,6 +56,24 @@ __Time:__ 15:00 - 17:00
 
 **3.2** We have decided that we have a problem on "instant" communication. As a solution we are going to open a Whatsapp group in order to make urgent calls to people. Our main communication channel is still Slack.
 
-**3.3** We have listed our preferences and skill sets. We have created a subgrouping as below. Each team are going to decide on a framework/language for their own subject this week. We also have designated leader for each subgroup.
+**3.3** We have listed our preferences and skill sets. We have created a subgrouping as below. Each team are going to decide on a framework/language for their own subject this week. We also have designated a leader for each subgroup.
+
+| *Backend*                 | *Frontend*           | *Android*           |
+|---------------------------|----------------------|---------------------|
+| Mehmet Umut Öksüz(Leader) | Mehdi Saffar(Leader) | Aslı Aykan(Leader)  |
+| Bekir Yıldırım            | Abdullah Yıldız      | Aleyna Kara         |
+| Ömer Faruk Deniz          | Özdeniz Dolu         | Hande Şirikçi       |
+| Furkan Nane               | A. Furkan Varol      | Murat Can Bayraktar |
+| Burak Çetin               |                      |                     |
 
 **3.4** We have assigned tasks related to assignment 1 as below.
+
+## 4. Action Items
+
+| Id | Who                                                                 | Task                                                                                                     | Deadline                  | Issue(s) |
+|----|---------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|---------------------------|----------|
+| 1  | **Bekir Yıldırım, Murat Can Bayraktar, Abdullah Yıldız**            | Create personal wiki page and add a link to the sidebar                                                  | 03.11.2020 Tuesday @10.00 |          |
+| 2  | **Abdullah Yıldız, Alaaddin Furkan Varol, Aleyna Kara, Aslı Aykan** | Revise and update the project plan                                                                       | 02.11.2020 Monday @23.59  |          |
+| 3  | **Bekir Yıldırım, Burak Çetin, Furkan Nane**                        | Revise requirements and decide on a list of questions (for clarification) to ask to customer next week.  | 02.11.2020 Monday @23.59  |          |
+| 4  | **Hande Şirikçi, Mehdi Saffar, Mehmet Umut Öksüz**                  | Revise and update the mockups                                                                                           | 02.11.2020 Monday @23.59  |          |
+| 5  | **Murat Can Bayraktar, Ömer Faruk Deniz , Özdeniz Dolu**            | Revise and update the design of the project                                                              | 02.11.2020 Monday @23.59  |          |
