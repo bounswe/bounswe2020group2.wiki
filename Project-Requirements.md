@@ -121,7 +121,7 @@
 
 * **1.1.4 Product Details**
 
-  + **1.1.4.1** Guest and Customer users shall be able to see a product's or a vendor's information even if they did not search for the product. **1.1.3.4** and **1.1.3.5** specifies what information users shall be able to see.
+  + **1.1.4.1** Guest and Customer users shall be able to see a product's or a vendor's information even if they did not search for the product (these products and vendors are shown to the customer users in the main page or offered to the customer users at the side of the page. **1.1.3.4** and **1.1.3.5** specifies what information users shall be able to see.
 
   + **1.1.4.2** Vendor users shall be able to update the product's detail information
 
