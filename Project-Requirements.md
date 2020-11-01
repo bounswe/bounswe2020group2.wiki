@@ -40,7 +40,7 @@
 
 * **1.1.1 Sign Up**
 
-  + **1.1.1.1** Customer, Vendor users shall be able to sign up to the system via one of the following methods:
+  + **1.1.1.1** Customer and Vendor users shall be able to sign up to the system via one of the following methods:
 
     - **1.1.1.1.1** Regular sign up
     - **1.1.1.1.2** Google sign up
@@ -52,13 +52,13 @@
     - **1.1.1.2.3** E-mail
     - **1.1.1.2.4** Name
     - **1.1.1.2.5** Surname
-    - **1.1.1.2.6** Location (not mandatory for customers)
+    - **1.1.1.2.6** Location (not mandatory for customer and admin users)
 
   + **1.1.1.3** Vendor users shall enter at least one location, while Customer shall be able to enter location information if they wish to
 
   + **1.1.1.4** Customer and Vendor users shall verify their account via a link sent by the system to their e-mail account before being able to checkout a cart.
 
-  + **1.1.1.5** Guest users must read and accept the Terms of Services to be able to sign up.
+  + **1.1.1.5** Guest users must read and accept the Terms of Services to be able to sign up as customer users.
 
 * **1.1.2 Login**
 
