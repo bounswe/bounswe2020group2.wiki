@@ -279,11 +279,11 @@
   + **1.2.3.26** Video Games
   + **1.2.3.27** Women's Fashion
 
-* **1.2.4** The system shall distinguish between same products that are sold by different vendors.
+* **1.2.4** The system shall distinguish between the same products that are sold by different vendors.
 
 * **1.2.5 Product List Functionality**
 
-  + **1.2.5.1** Product Lists created by users shall be private.
+  + **1.2.5.1** Product Lists created by users shall be private (meaning that only its owner and admins can view the list).
 
 * **1.2.6** The system shall have a shopping cart functionality.
 
@@ -299,7 +299,7 @@
 
   * **1.2.7.2** The system shall accept transactions made only with Credit Card or Debit Card.
 
-* **1.2.8 Price Tracking Functionality**
+* **1.2.8 Price Tracking and alarm Functionality**
 
   + **1.2.8.1** The system shall track changes in the prices of the products and alert users if requested.
 
