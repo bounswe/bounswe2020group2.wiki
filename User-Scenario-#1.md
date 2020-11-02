@@ -30,3 +30,5 @@
 1. **(1.1.3.4)** Guest and Customer users shall be able to see the comments about the vendors they searched.
 1. **(1.1.9.1)** Customers shall be able to communicate with the vendors or admins about orders via direct message.
 1. **(1.1.9.2)** Vendors shall be able to communicate with the customers or admins about a certain product or order via direct message.
+
+You can visualize the scenario with mockup screens [here](https://github.com/bounswe/bounswe2020group2/wiki/Tracking-Scenario-Mockup).
