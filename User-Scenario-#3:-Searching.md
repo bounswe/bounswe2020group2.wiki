@@ -38,3 +38,5 @@ Murat is a hard-working student and wants to get good grades. However, his lesso
 5. **(1.1.3.3.1)**	Guest and Customer users shall be able to see the price information about the products they searched.
 6. **(1.1.4.1)** Guest and Customer users shall be able to see a product's or a vendor's information even if they did not search for the product. 1.1.3.3 and 1.1.3.4 specifies which information users shall be able to see.
 7. **(1.1.5.2)** Guest and Customer users shall be able to see the comments about a product or a vendor.
+
+You can visualize the scenario with mockup screens [here](https://github.com/bounswe/bounswe2020group2/wiki/Searching-Scenario-Mockup).
