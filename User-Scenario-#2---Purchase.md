@@ -36,3 +36,5 @@ Then buy one that fits his needs and budget.
 7. **(1.1.7.1)** 	Customer users shall be able to add products to their carts to order the whole cart.
 8. **(1.1.7.3)**        Customer users shall be able to view their shopping carts.
 9. **(1.1.12.1)** 	Customer users shall be able to purchase the products in their shopping cart after they supply the information about their payment method.
+
+You can visualize the scenario with mockup screens [here](https://github.com/bounswe/bounswe2020group2/wiki/Purchasing-Scenario-Mockup).
