@@ -1,1 +1,0 @@
-You can visualize the scenario with mockup screens [here](https://github.com/bounswe/bounswe2020group2/wiki/Purchasing-Scenario-Mockup).
