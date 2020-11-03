@@ -17,6 +17,7 @@
 * [Özdeniz Dolu](https://github.com/bounswe/bounswe2020group2/wiki/%C3%96zdeniz-Dolu)
 * [Abdullah Yıldız](https://github.com/bounswe/bounswe2020group2/wiki/Abdullah-Y%C4%B1ld%C4%B1z)
 * [Murat Can Bayraktar](https://github.com/bounswe/bounswe2020group2/wiki/Murat-Can-Bayraktar)
+* [Bekir Yıldırım](https://github.com/bounswe/bounswe2020group2/wiki/Bekir-Y%C4%B1ld%C4%B1r%C4%B1m)
 
 ### Practice App
 * [Practice App Documentation](https://github.com/bounswe/bounswe2020group2/wiki/Practice-App-Documentation)
