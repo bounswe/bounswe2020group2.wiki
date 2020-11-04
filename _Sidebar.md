@@ -1,4 +1,4 @@
-![Logo](https://github.com/bounswe/bounswe2020group2/blob/master/images/_photo_image-editor-200108.jpg)
+![Logo](https://github.com/bounswe/bounswe2020group2/blob/master/images/getflix-sidebar-logo.jpg)
 
 ### 🏠 [Home](https://github.com/bounswe/bounswe2020group2/wiki)
 
