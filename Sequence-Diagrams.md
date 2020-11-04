@@ -36,7 +36,7 @@ You can also look at [this link.](https://www.lucidchart.com/invitations/accept/
 
 ## 9. Customer sends message to the vendor of his or her order.
 
-![](https://github.com/bounswe/bounswe2020group2/blob/master/images/sequenceDiagram3.png)
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/sequence-diagram-9.png)
 
 You can also look at [this link.](https://www.lucidchart.com/invitations/accept/sequence-diagram-9.png)
 
