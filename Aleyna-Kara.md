@@ -1,4 +1,4 @@
-![](https://github.com/bounswe/bounswe2020group2/blob/master/images/AleynaKara.JPG)
+![](https://github.com/bounswe/bounswe2020group2/blob/master/images/aleyna-kara.jpg)
 
 Hi,
 
