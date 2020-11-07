@@ -325,7 +325,7 @@
 
 * **1.2.13 Product Details Functionality**
 
-  + **1.2.13.1** The system must keep track of the history of product information updates made by Vendors to avoid Vendors changing product information after bad reviews from Customers. 
+  + **1.2.13.1** The system must keep the comments and reviews for a product even if that product is editted.
 </details>
 </ul>
 
