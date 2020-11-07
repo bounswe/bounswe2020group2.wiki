@@ -53,6 +53,7 @@
     - **1.1.1.2.4** Name
     - **1.1.1.2.5** Surname
     - **1.1.1.2.6** Location (not mandatory for customer and admin users)
+    - **1.1.1.2.6** Profile Picture (not mandatory)
 
 
   + **1.1.1.3** Vendor users shall enter at least one location, while Customer shall be able to enter location information if they wish to
@@ -65,7 +66,7 @@
 
   + **1.1.2.1** Registered Users who signed up with their Google account shall be able to login with their Google account
 
-  + **1.1.2.2** Registered Users who signed up with a regular signup shall be able to login by providing the following information.
+  + **1.1.2.2** Registered Users who signed up with a regular signup shall be able to login by providing the following information (password field will have an show/hide option) .
 
     - **1.1.2.1.1** Username
     - **1.1.2.1.2** Password
@@ -133,10 +134,10 @@
 * **1.1.5 Comment**
 
   + **1.1.5.1** Customer users shall be able to comment on a product only if they have purchased that product.
-  + **1.1.5.1** Customer users shall be able to comment on a vendor only if they have purchased a product from that vendor.
-  + **1.1.5.2** All users shall be able to see the comments about a product or a vendor.
-  + **1.1.5.3** Vendor users shall be able to reply to comments.
-  + **1.1.5.4** Customer users shall be able to like or dislike comments.
+  + **1.1.5.2** Customer users shall be able to comment on a vendor only if they have purchased a product from that vendor.
+  + **1.1.5.3** All users shall be able to see the comments about a product or a vendor.
+  + **1.1.5.4** Vendor users shall be able to reply to comments.
+  + **1.1.5.5** Customer users shall be able to like or dislike comments.
 
 * **1.1.6 List**
 
@@ -158,7 +159,7 @@
   + **1.1.8.1** Customers shall be able to see their active (not delivered) orders with their status.
     + **1.1.8.1.1** Status shall be `At store` or `At cargo`.
 
-  + **1.1.8.2.1** Guest and Customers shall be able to see their delivered orders with information according to:
+  + **1.1.8.2** Guest and Customers shall be able to see their delivered orders with information according to:
 
     + **1.1.8.2.1** Order date
     + **1.1.8.2.2** Selling price
@@ -172,6 +173,7 @@
   + **1.1.8.6** Vendors shall be able to cancel an order during the order processing stage when vendors face a problem related to their order. In such case, the Vendor is required to:
     - specify the reason of the cancellation
     - specify their refund policy
+  + **1.1.8.7** Vendors shall accept the returns from customers within the 3 days after the purchase date if a customer wants to return a product. Customers do not need to specify any reason for the return.
 
 * **1.1.9 Direct Messaging**
 
@@ -199,11 +201,11 @@
 
 * **1.1.11 Online Shop**
   + **1.1.11.1** Vendor users shall be able to open an online shop
-    + **1.1.11.1.1** Vendor users shall be able to put the following information in their online shop:
+    + **1.1.11.1.1** Vendor users shall be able to put the following information in their online shop (for reference: https://www.n11.com/magaza/trendimbu):
         + **1.1.11.1.1.1** Vendor information
         + **1.1.11.1.1.2** Active products
         + **1.1.11.1.1.3** Location of physical stores (if any)
-    + **1.1.11.1.2** Vendor users should be able to customize the online shop to their liking. 
+    + **1.1.11.1.2** Vendor users should be able to customize some features of the online shop to their liking like changing the colour of the background but in general online shops of the different vendors can be generic so how much a vendor can customize their online shop is a design choice.
 
 
 </details>
@@ -314,11 +316,10 @@
 
 * **1.2.10 Recommendation Functionality**
 
-  + **1.2.10.1** The system shall recommend certain products to the users based on their interactions on the platform.
+  + **1.2.10.1** The system shall recommend certain products to the users based on their interactions on the platform so recommendation will be personalized.
 
 * **1.2.11 Direct Messaging Functionality**
-  + **1.2.11.1** The system shall provide direct messaging functionality between customers and vendors.
-  + **1.2.11.2** The system shall provide direct messaging functionality between admin users and registered users for support.
+  + **1.2.11.1** The system shall provide direct messaging functionality between customers and vendors and admins via inbox and mail system.
 
 * **1.2.12** The system provides a like and comment functionality but only to the users whose products has been delivered.
 
