@@ -6,7 +6,7 @@ __Date:__ 11 November 2020
 
 __Location:__ Hangouts Meeting
 
-__Time:__ 15:00 - 17:00
+__Time:__ 16:15 - 18:15
 
 ### Attendees :
 
