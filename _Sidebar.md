@@ -56,7 +56,8 @@
 * [Meeting Notes #13(03.11.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-%2313)
 * [Meeting Notes #14(10.11.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-%2314)
 * [Meeting Notes #15(17.11.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-%2315(17.11.2020))
-* [(Frontend) Meeting Notes #15(11.11.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-%2315)
+* [(Frontend) Meeting Notes #1(11.11.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Frontend-Meeting-Notes-%231)
+* [(Frontend) Meeting Notes #2(17.11.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Frontend-Meeting-Notes-%232)
 
 ### 📈 Milestones
 
