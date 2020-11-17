@@ -63,3 +63,7 @@ __Time:__ 15:00 - 17:00
 | 1    | **Everyone**     | 1. Dockerizing the project and pushing to EC2 | 23.11.2020 Friday @23.59 | [#139](https://github.com/bounswe/bounswe2020group2/issues/139) |
 | 2    | **Backend Team** | Database dockerization                        | 23.11.2020 Friday @23.59 |                                                              |
 | 3    | **Burak Çetin**  | Email verification                            | 22.11.2020 Monday @23.59 |                                                              |
+| 4    | **Aleyna Kara**  | Product Layout (Android)                      | 19.11.2020 Thursday @23.59 |                                                              |
+| 5    | **Aslı Aykan**  | Necessary View Models & Refactoring (Android)                      | 19.11.2020 Thursday @23.59 |                                                              |
+| 6    | **Hande Şirikçi**  | Profile Fragment Design & Necessary Navigation (Android)                   | 19.11.2020 Thursday @23.59 |                                                              |
+| 7    | **Murat Can Bayraktar**  | Login Fragment Design & Register Fragment (Android)                    | 19.11.2020 Thursday @23.59 |                                                              |
