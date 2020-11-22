@@ -69,5 +69,5 @@ __Time:__ 17:10 : 18:15
 | ---- | ------------------- | ------------- | ------------------------ | -------- |
 | 1    | **Abdullah Yıldız** | 4.*<br />6.1  | 23.11.2020 Monday @23.59 |          |
 | 2    | **Mehdi Saffar**    | 5.* <br />3.* | 23.11.2020 Monday @23.59 |          |
-| 3    | **Özdeniz Dolu**    | 2.*<br />5.2  | 23.11.2020 Monday @23.59 |          |
+| 3    | **Özdeniz Dolu**    | 2.*<br />5.2  | 23.11.2020 Monday @23.59 | [PR #188](https://github.com/bounswe/bounswe2020group2/pull/188) |
 | 4    | **Furkan Varol**    | 1.*           | 23.11.2020 Monday @23.59 |          |
