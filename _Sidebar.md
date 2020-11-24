@@ -77,3 +77,5 @@
 
 ### * [Api Documentation](https://app.swaggerhub.com/apis/cmpe-451-2002-g2/ecommerce/1.0.0#/)
 ### * [Database Schema](https://github.com/bounswe/bounswe2020group2/blob/master/images/db%20design.png)
+
+### [Communication Plan](https://github.com/bounswe/bounswe2020group2/wiki/451-Milestone-1-Report)
