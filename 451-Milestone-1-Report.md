@@ -1,4 +1,4 @@
-## Executive Summary: Summary of project status and any changes that are planned for moving forward.
+## Executive Summary: Burak Çetin
 
 ## List and status of deliverables.
 Furkan Nane
@@ -13,7 +13,7 @@ Everyone
 | A. Furkan Varol             |               |
 | Aleyna Kara                 |               |
 | Aslı Aykan                  |               |
-| Burak Çetin                 |               |
+| Burak Çetin                 | Coding the google login endpoint for backend.              |
 | Furkan Nane                 |               |
 | Hande Şirikçi               |               |
 | Mehdi Saffar (Communicator) |               |
