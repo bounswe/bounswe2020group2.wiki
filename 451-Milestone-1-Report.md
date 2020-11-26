@@ -2,11 +2,47 @@
 
 ## List and status of deliverables.
 Furkan Nane
+
 ## Evaluation of the status of deliverables and their impact on the plan.
 Furkan Nane
+
 ## A summary of coding work done by each team member (in tabular format) 
 Everyone
-## A detailed explanation of the challenges you met during the deployment, dockerizing, and CI/CD processes.
+
+## A detailed explanation of the challenges you met during the deployment, dockerizing, and CI/CD processes. (by Mehdi Saffar)
+In order to facilitate deployments, and following the advice given in the course, we decided to work on a CI/CD solution. In the past practice app we didn't have time to work on CI/CD so deploying was a hassle. We wanted to do CI/CD to be able to ship features and fix bugs quickly, keeping both the team and the client happy. It reduces deployments to simple git pushes to the remote repo, and doesn't make anyone dependent on a single person to build the apps and deploy them. Also, Github offers a free CI/CD solution called Github Actions, so why not benefit from it?
+
+According to the requirements, we had to use EC2 instances and dockerize all of backend, frontend and database using Docker containers. Amazon also offers managed ECR instance specifically made to handle deployments with Docker but as far as we know that is also not allowed.
+
+Since I am leading the frontend team, I thought the first priority after initializing our subrepo would be to prepare the Dockerfile. I know from experience that is easier to deal with deployment-related issue from the beginning when the project is still new and relatively uncomplicated, rather than towards the end near the milestone. I researched on how to create Dockerfiles for React apps and followed tutorials online. I had a first solution but it wasn't perfect. Since react apps require node modules, the final size of the Docker image would be in the 1.4GBs. This was too big to store and upload to the EC2 instance. It turns out there is a way to shrink the final image by an extreme amount using multistage build. The idea is that building the react app takes a lot of memory and a lot of disk storage, but once the `build/` folder is created, it only requires a simple HTTP server to serve those files. The most used HTTP server for such a case is nginx. Once the second stage of the Dockerfile build is written, the final image shrinks down to 7.5MB which is a huge gain. 
+
+Now that we have the Dockerfile ready, we have to somehow build it and run it on the EC2 instance. First idea I tried was to clone the repo onto the EC2 instance and build the docker image there. The problem is that building uses too much resources and the build would just run out of memory or the EC2 would stop responding until it restarted. At first I thought I would have to build the Dockerfile somewhere else (like on local machine) then publish the image to Dockerhub and then pull it from inside the instance, but that would pose problems since the Docker image might contain secrets in the future and we can only use Dockerhub for public things, so I looked in the docs of Docker and found exactly what I needed: `docker save | gzip > image.tar.gz` to save a gzipped Docker image and `docker load -i image.tar.gz` to load the image on the EC2 instance. 
+
+I learned how to run commands remotely using SSH and copy files using SCP and I got used to running them through practice.
+
+Now that we know approximately what needed to be done, I forked the repo to my account and started writing a workflow file in github actions. The reason for the fork is that I needed to try Github Secrets which we cannot experiment with in the real repo due to lack of admin permissions. I didn't know how many Github Secrets I would need to keep, and having to ask a TA everytime would make the feedback loop too slow. I created the workflow and after many hours of trial I was able to deploy the frontend.
+
+In order not to be dependent on TAs to add/remove Github Secrets I made my own 'in-house' solution that works like this:
+    - Locally I would create an `unencypted-secrets/` that is .gitignore'd which would hold any secrets I want to have. (Amazon key pairs, Slack web hooks, API keys)
+    - A .gitignore'd bash script that would encrypt all the files with `gpg` and store them in `secrets/` folder which can be safely pushed to the repo
+    - Unencrypt the `secrets/` inside the VM of Github Actions with a long password stored in Github Secrets.
+
+The benefit is that all secrets depend on only one `GPG_PASSWORD`. Once set as a Github Secret, any other secrets can be added/removed safely without the need for external intervention.
+
+We met more challenges such as:
+    - Whenever an instance is stopped or crashes, Amazon assigns a new public IP address to it. This makes our workflow files brittle as anytime the IP address changes, someone has to update the IP and push a new commit just for editing those files. The solution was to associate a name tag to each instance (like backend, frontend, database) and ask the AWS CLI for the IP. For example, frontend need to have the IP of the backend to send REST requests, and backend needs IP of database for CRUD operations.
+    - Decide on a branching scheme. Ideally we would have master being the `deploy` branch and have another `development` branch for frequent commits. Since git is already confusing for many people we decided not to ask people to change the "main" branch they merge their PRs to but instead keep the current branching scheme and just have an extra branch called `deploy`. Whenever enough fixes/features have been added, it would take a simple merge to trigger the builds.
+    - Builds can take a long time, and it a stressful wait, so I created a new channel called `deployment`. Whenever a deployment is done, our `Deploy Guy` bot would send a notification with a happy message and a link to the frontend or backend.
+    - Running the docker is not enough, you need to remember that you need to configure security groups properly so that the ports on which the servers listen is exposed to Internet.
+    - We also needed to learn how to pass environment variables to docker, both at build time for frontend and run time for backend.
+    - The storage provided to docker containers is ephemeral storage by default, which is terrible to learn about when using dockerized databases. We had to learn what docker volumes were and how to use them to provide temporary disk storage for our PostgreSQL database.
+    - Since EC2 instance is just a virtual machine with no built-in Docker container management, we had to pay extra attention to "resetting" the state of the machine on every instance. That means deleting previous application workdir, stopping and deleting the previously running Docker container as well as the previous Docker image.
+
+Last thing we had to take care of was the always confusing CORS problems. I had to learn how to properly configure the nginx server to give allow for CORS as well as for the backend API to do the same.
+
+Now that we have a working CI/CD, deploying is a breeze and can be relied upon. 
+
+I would like to thank Özdeniz Dolu for working closely with me on CI/CD setup and troubleshooting the biggest problems, and Mehmet Umut Öksüz, Ömer Faruk Deniz, Bekir Yıldırım who helped me with setting up the deployment pipeline for the backend as well.
 
 ## Requirements. You should highlight and reason all changes that you have done in the CMPE451 semester.
 Furkan Nane
