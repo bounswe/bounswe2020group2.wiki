@@ -8,6 +8,21 @@ Furkan Nane
 
 ## A summary of coding work done by each team member (in tabular format) 
 Everyone
+|         Team Member         | Contributions |
+|:---------------------------:|:-------------:|
+| A. Furkan Varol             |               |
+| Aleyna Kara                 |               |
+| Aslı Aykan                  |               |
+| Burak Çetin                 |               |
+| Furkan Nane                 |               |
+| Hande Şirikçi               |               |
+| Mehdi Saffar (Communicator) |               |
+| Mehmet Umut Öksüz           |               |
+| Ömer Faruk Deniz            |               |
+| Özdeniz Dolu                |               |
+| Abdullah Yıldız             |               |
+| Murat Can Bayraktar         |               |
+| Bekir Yıldırım              |               |
 
 ## A detailed explanation of the challenges you met during the deployment, dockerizing, and CI/CD processes. (by Mehdi Saffar)
 In order to facilitate deployments, and following the advice given in the course, we decided to work on a CI/CD solution. In the past practice app we didn't have time to work on CI/CD so deploying was a hassle. We wanted to do CI/CD to be able to ship features and fix bugs quickly, keeping both the team and the client happy. It reduces deployments to simple git pushes to the remote repo, and doesn't make anyone dependent on a single person to build the apps and deploy them. Also, Github offers a free CI/CD solution called Github Actions, so why not benefit from it?
