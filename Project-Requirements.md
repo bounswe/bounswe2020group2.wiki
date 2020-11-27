@@ -326,6 +326,10 @@
 * **1.2.13 Product Details Functionality**
 
   + **1.2.13.1** The system must keep the comments and reviews for a product even if that product is editted.
+
+* **1.2.14 Language  Functionality**
+  + **1.2.14.1** The system must offer a language switch option.
+
 </details>
 </ul>
 
