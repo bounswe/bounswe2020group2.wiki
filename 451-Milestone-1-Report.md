@@ -6,23 +6,24 @@ Furkan Nane
 ## Evaluation of the status of deliverables and their impact on the plan.
 Furkan Nane
 
-## A summary of coding work done by each team member (in tabular format) 
+## A summary of coding work done by each team member (in tabular format)
+
 Everyone
-|         Team Member         | Contributions |
-|:---------------------------:|:-------------:|
-| A. Furkan Varol             |               |
-| Aleyna Kara                 |               |
-| Aslı Aykan                  |               |
-| Burak Çetin                 | Coding the google login endpoint for backend.              |
-| Furkan Nane                 |               |
-| Hande Şirikçi               |               |
-| Mehdi Saffar (Communicator) |               |
-| Mehmet Umut Öksüz           |               |
-| Ömer Faruk Deniz            |               |
-| Özdeniz Dolu                |               |
-| Abdullah Yıldız             |               |
-| Murat Can Bayraktar         |               |
-| Bekir Yıldırım              |               |
+|         Team Member         |                        Contributions                         |
+| :-------------------------: | :----------------------------------------------------------: |
+|       A. Furkan Varol       |                                                              |
+|         Aleyna Kara         |                                                              |
+|         Aslı Aykan          |                                                              |
+|         Burak Çetin         |        Coding the google login endpoint for backend.         |
+|         Furkan Nane         |                                                              |
+|        Hande Şirikçi        |                                                              |
+| Mehdi Saffar (Communicator) | Initialize frontend subrepo. Initiate multiple team lead meetings to agree on a few important things (git branching scheme, pull request templates, color palette for mobile and web, where to have the api doc, folder structure...). Setup husky pipeline to enforce code style automatically with a git pre-commit hook. Write Dockerfile for frontend. Open figma document to work on the design of the website collaboratively in real time. Have a tutorial/q&a zoom meeting to explain how react works, and how we will distribute the coding tasks. Explain how to use git command line and why we want to squash and merge instead of regular merge for the PR in order to have a cleaner git history and avoid pitfalls of last semester. Create the EC2 instances of backend frontend and database and setup docker, security groups etc. Work on CI/CD from beginning to end with testing and creating the related scripts (for example to encrypt secrets). PRs on initial layout (header content and footer) in react, global state management, page routing, show customer info when logged in, attaching request interceptor to add authorization header and storing token in localStorage, implement search page with multiple filters, sort by, pagination which use query params in url and refreshes properly, improve home page design, show cart button in header, and various last minute fixes and making sure everything works on the website before the demo. Reviewed all frontend PRs and a couple ones from backend. Rewrote the Dockerfile of backend to make it work and accept db params from environment. Helped members of my team multiple time by going through their code in Zoom sessions and debugging. Worked on fixing CORS problem between frontend and backend. |
+|      Mehmet Umut Öksüz      |                                                              |
+|      Ömer Faruk Deniz       |                                                              |
+|        Özdeniz Dolu         |                                                              |
+|       Abdullah Yıldız       |                                                              |
+|     Murat Can Bayraktar     |                                                              |
+|       Bekir Yıldırım        |                                                              |
 
 ## A detailed explanation of the challenges you met during the deployment, dockerizing, and CI/CD processes. (by Mehdi Saffar)
 In order to facilitate deployments, and following the advice given in the course, we decided to work on a CI/CD solution. In the past practice app we didn't have time to work on CI/CD so deploying was a hassle. We wanted to do CI/CD to be able to ship features and fix bugs quickly, keeping both the team and the client happy. It reduces deployments to simple git pushes to the remote repo, and doesn't make anyone dependent on a single person to build the apps and deploy them. Also, Github offers a free CI/CD solution called Github Actions, so why not benefit from it?
@@ -70,10 +71,13 @@ Furkan Nane
 
 ## User scenarios you presented during the milestone presentation
 
-## Branches, pull requests and general code process 
+## Branches, pull requests and general code process
+
 Everyone
 ## Evaluation of tools and managing the project. This is a lesson learned from the project development decisions made so far. Tools are for planning, IDE, frameworks, and everything. The management is the process used by the team, including how the tools are being effectively utilized. If there are some aspects that are not working out, what kind of changes are planned.
+
 Everyone 
 
 ## Assessment of the customer presentation. What did you learn from your interaction about the status and direction of your project? Also, did you learn anything about presenting? Difficulties? What went well, what needs improvement for next time.
+
 Furkan Nane
