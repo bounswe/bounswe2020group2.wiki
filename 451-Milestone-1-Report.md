@@ -96,7 +96,9 @@ The code work flow is like this:
 - The person keeps making commits until most reviewers accept the PR.
 - The person Squash and Merges the branch to `master` and deletes their branch since it is no longer needed.
 
-Once enough changes are integrated to `master`, we deploy the new app by merging `master` to `deploy`, and once the app is (hopefully) deployed, everyone in our Slack workspace receives a notification from our `Deploy Guy` bot!
+Once enough changes are integrated to `master`, we deploy the new app by merging `master` to `deploy`, and once the app is (hopefully) deployed, everyone in our Slack workspace receives a notification from our `Deploy Guy` bot!
+
+So far, 55 PRs have been opened since the beginning of the project.
 
 ## Evaluation of tools and managing the project. This is a lesson learned from the project development decisions made so far. Tools are for planning, IDE, frameworks, and everything. The management is the process used by the team, including how the tools are being effectively utilized. If there are some aspects that are not working out, what kind of changes are planned.
 
