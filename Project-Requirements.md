@@ -53,7 +53,7 @@
     - **1.1.1.2.4** Name
     - **1.1.1.2.5** Surname
     - **1.1.1.2.6** Location (not mandatory for customer and admin users)
-    - **1.1.1.2.6** Profile Picture (not mandatory)
+    - **1.1.1.2.7** Profile Picture (not mandatory)
 
 
   + **1.1.1.3** Vendor users shall enter at least one location, while Customer shall be able to enter location information if they wish to
