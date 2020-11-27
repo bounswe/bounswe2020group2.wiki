@@ -21,7 +21,7 @@ Everyone
 |      Mehmet Umut Öksüz      |                                                              |
 |      Ömer Faruk Deniz       |                                                              |
 |        Özdeniz Dolu         |                                                              |
-|       Abdullah Yıldız       |                                                              |
+|       Abdullah Yıldız       | I am a member of the frontend team. I have learned React and Antd UI framework until Milestone. I have contributed to the design process of our application in Figma. I took part in the shopping cart design, functionality and integration of multiple components with each other and also with the backend. I took part in creating product page. I created a component for url search bar. I reviewed most of the Pull requests.                                                         |
 |     Murat Can Bayraktar     |                                                              |
 |       Bekir Yıldırım        |                                                              |
 
