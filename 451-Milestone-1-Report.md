@@ -39,6 +39,7 @@ We focused on the requirements we had for this milestone and kept additional fun
 ### Planned Backend Changes
 * Finishing the google login and sign up endpoints that were not implemented in time for the milestone.
 * Adding filtering functionality to product listing requests.
+* Search functionality and recommendation functionality 
 
 ## List and status of deliverables.
 Furkan Nane
