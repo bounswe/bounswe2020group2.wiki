@@ -111,6 +111,12 @@ Furkan Nane
 
 ## User scenarios you presented during the milestone presentation
 
+### Android
+
+* **Registered User**: User opens the application then splash screen welcomes her. Login page appears and she types her username and password. User looks at the categories in the homepage, clicks on women wear and takes a look at the vertical product carts. Then she passes to the categories page and examines the subcategories. After that, user looks at the favorites page and saw her liked products in cart view which she can adds to her cart. Then she clicks on cart page and scrolls the page to see all of the products in her cart. After all, user comes to the profile page and examines her user information and clicks log out button.
+
+* **Guest User**: Guest user opens the application then splash screen welcomes her. Login page appears and she continues as a guest. User looks at the categories in the homepage, clicks on women wear and takes a look at the vertical product carts. Then she passes to the categories page and examines the subcategories. After that, user realizes that she can create a favorites list and cart list. After all, user comes to the profile page and by clicking login button she decided to sign up this application and clicks sign up button.
+
 ## Branches, pull requests and general code process
 
 In this project we are using the following git branching scheme:
