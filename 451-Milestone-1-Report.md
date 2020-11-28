@@ -214,7 +214,7 @@ Postman is an application that we used for testing purposes. Postman provides a 
 
 ### PgAdmin (by Ömer Faruk Deniz)
 
-Pg Admin is a management tool for PostgreSQL database. It provided us the interface to create, view, edit and delete the rows, tables and the database itself. It provided a great flexibility when I was creating and filling our sample database. Using its clean interface, we were easily find the bugs related to the database schema. It was simple, clean and fast. Therefore, it made working with database smoother for us.  
+PgAdmin is a management tool for PostgreSQL database. It provided us the interface to create, view, edit and delete the rows, tables and the database itself. It provided a great flexibility when I was creating and filling our sample database. Using its clean interface, we were easily find the bugs related to the database schema. It was simple, clean and fast. Therefore, it made working with database smoother for us.  
 
 ## Assessment of the customer presentation. What did you learn from your interaction about the status and direction of your project? Also, did you learn anything about presenting? Difficulties? What went well, what needs improvement for next time.
 
