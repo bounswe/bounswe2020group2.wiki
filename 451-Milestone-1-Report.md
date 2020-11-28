@@ -212,6 +212,10 @@ coding, Figma design let us visualize our components' internals. It made the cod
 
 Postman is an application that we used for testing purposes. Postman provides a set of tools by which one can document API, automate testing, send different kinds of requests and get responses. Since our documentation was in Swagger, we used Postman to only test our endpoints by sending different kind of requests before unit testing phase. Postman makes customising a request easy, it allows you to put any kind of authorization headers, body data, etc. That's why we decided to use Postman.
 
+### Pg Admin (by Ömer Faruk Deniz)
+
+Pg Admin is a management tool for PostgreSQL database. It provided us the interface to create, view, edit and delete the rows, tables and the database itself. It provided a great flexibility when I was creating and filling our sample database. Using its clean interface, we were easily find the bugs related to the database schema. It was simple, clean and fast. Therefore, it made working with database smoother for us.  
+
 ## Assessment of the customer presentation. What did you learn from your interaction about the status and direction of your project? Also, did you learn anything about presenting? Difficulties? What went well, what needs improvement for next time.
 
 Furkan Nane
