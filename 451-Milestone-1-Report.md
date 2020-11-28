@@ -128,6 +128,9 @@ create a realistic browser and mobile screens. It has very rich components like 
 We have imported a color palette, that we decided to use in our project, into Figma. In our first week, we have gathered as a team and created the design templates for frontend. Later on, as we got into the
 coding, Figma design let us visualize our components' internals. It made the coding part easier.
 
+### Postman (by Umut Öksüz)
+Postman is an application that we used for testing purposes. Postman provides a set of tools by which one can document API, automate testing, send different kinds of requests and get responses. Since our documentation was in Swagger, we used Postman to only test our endpoints by sending different kind of requests before unit testing phase. Postman makes customising a request easy, it allows you to put any kind of authorization headers, body data, etc. That's why we decided to use Postman.
+
 ## Assessment of the customer presentation. What did you learn from your interaction about the status and direction of your project? Also, did you learn anything about presenting? Difficulties? What went well, what needs improvement for next time.
 
 Furkan Nane
