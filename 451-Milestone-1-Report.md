@@ -121,6 +121,13 @@ It helps the developers to create basic HTML elements without worrying about its
 we have used various different ant design components like Button, Card, Rate, InputNumber, etc. For example, with the Card component, we were able to put an image,
 a paragraph and a title into simple component without doing the CSS. Also, all of the Antd components come with pre-defined functions that developers might use.
 
+### Figma (by Abdullah Yıldız)
+
+Figma is a collaborative interface design tool that we used as a team. Figma provides a common, intelligent design page for each of the team members. Figma supports tools and components to 
+create a realistic browser and mobile screens. It has very rich components like buttons, search bars, browser screen templates, images, icons etc. It also enables developers to add more library into it.
+We have imported a color palette, that we decided to use in our project, into Figma. In our first week, we have gathered as a team and created the design templates for frontend. Later on, as we got into the
+coding, Figma design let us visualize our components' internals. It made the coding part easier.
+
 ## Assessment of the customer presentation. What did you learn from your interaction about the status and direction of your project? Also, did you learn anything about presenting? Difficulties? What went well, what needs improvement for next time.
 
 Furkan Nane
