@@ -81,7 +81,7 @@ In this project we are using the following git branching scheme:
 
 - `deploy` is the deployment branch. Whenever we want to deploy our newest changes in `master` we merge from `master` to `deploy` and two Github Actions, one for deploying frontend and one for backend, get triggered automatically. The database is manually deployed.
 
-- All other branches are feature branches. We have agreed that each feature branch should be named as `{team}-{feature-description}` where `team` can be `F` for frontend, `B` for backend and `A` for android, and `feature-description` is a short description of the purpose of the branch. Example name: `F-add-login-form`, `B-fix-CORS` or `A-products-recycler-view`.
+- All other branches are feature branches. We have agreed that each feature branch should be named as `{team}-{feature-description}` where `team` can be `F` for frontend, `B` for backend and `A` for android, and `feature-description` is a short description of the purpose of the branch. Example name: `F-add-login-form`, `B-fix-CORS` or `A-products-recycler-view`.
 
   Ideally, each feature branch is to be used by a single developer, and should not be merged-from or merge to other feature branch. It strictly branches from `master` and merges back to it. Sometimes, intervention by another member is required so commits from multiple people on the same branch can happen. 
 
@@ -104,7 +104,13 @@ So far, 55 PRs have been opened since the beginning of the project.
 
 ## Evaluation of tools and managing the project. This is a lesson learned from the project development decisions made so far. Tools are for planning, IDE, frameworks, and everything. The management is the process used by the team, including how the tools are being effectively utilized. If there are some aspects that are not working out, what kind of changes are planned.
 
-Everyone 
+### Typora (by Mehdi Saffar)
+
+Typora is a free minimal markdown editor that we loved using since discovering it. It provides preview as you write (in a single pane, not two panes), supports syntax highlighting of multiple languages, tables and allows you to focus on the content thanks to its design inspired by minimalism and its Zen mode that hides any distraction. It also supports images, diagrams, inline styles and much more. Our meetings have become more focused and typing out the meeting notes has become a breeze. We stsarted sharing the screen so that everyone can see what we are talking about. It has also been helpful to communicate our demands to backend team. For example, after building all of login, signup, search pages etc I created a quick document showing what kind of data we can generate on the page with code blocks and went through it with the backend team, making necessary adjustments as we go. 
+
+### ReactJS (by Mehdi Saffar)
+
+ReactJS is a frontend framework that makes it painless to build modern websites. It provides a way to describe views for each component that is derived from state and efficiently, in the background, updates the HTML DOM for you. It is based on the principles of functional and declarative programming, where the developer simply describes how the view is generated from the state and React does the heavy lifting. It works by giving each component properties as input which combined with its internal state output some React elements. By keeping track of the previous HTML elements and currently rendered HTML elements, and by making optimizations based on the nature of each component, it is able to know exactly which components need to be re-rendered to the HTML DOM. This makes the job of the developer much easier, the code much more predictable and easier to debug. Since everything is neatly compartmentalized into components and since the communication between each components follows a clean hierarchy tree, dividing tasks among team members is easier than with other frameworks or with vanilla js. Usually, we would build the design in Figma collaboratively, try to define "borders" between each component and then assign those components to ourselves. Later, if needed, someone can take the work of all other team members and "stitches" them together, polishing things along the way and make sure everything is working as intended.
 
 ## Assessment of the customer presentation. What did you learn from your interaction about the status and direction of your project? Also, did you learn anything about presenting? Difficulties? What went well, what needs improvement for next time.
 
