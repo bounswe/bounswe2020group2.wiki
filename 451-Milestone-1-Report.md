@@ -28,6 +28,10 @@ We focused on the requirements we had for this milestone and kept additional fun
 * Recycler view that provides the efficient scrolling and listing for products and subcategories
 * Customized icons for not only representing categories in the home page but also for the symbolization for the structure of the app at tool bar
 * Design of the login page that is similar to the trending apps
+### Planned Android Changes
+* Changing login page to integrate google sign in.
+* Completing the product page.
+
 
 ## List and status of deliverables.
 Furkan Nane
