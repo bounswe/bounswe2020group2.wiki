@@ -138,6 +138,10 @@ Furkan Nane
 
 * **Guest User**: Guest user opens the application then splash screen welcomes her. Login page appears and she continues as a guest. User looks at the categories in the homepage, clicks on women wear and takes a look at the vertical product carts. Then she passes to the categories page and examines the subcategories. After that, user realizes that she can create a favorites list and cart list. After all, user comes to the profile page and by clicking login button she decided to sign up this application and clicks sign up button.
 
+### Frontend
+
+Ahmet is a white collar male aged 30. He wants to buy a present to his friend for his birthday. He finds Getflix and searches for a "watch".  He likes one of the watches in the search results. He clicks on it to see its product page to check on its details. He decides to buy it so he decides to register to the website. Clicks on the signup button on the right top corner of the page. He fills in the form and signs up. Then he gets redirected to the login form. He inputs his credentials and logs in. He gets to his account page through a dropdown list on the top right corner. He sees his account details. He comes back to the search page. He finds the watch he liked and adds it to his shopping cart. He also finds some products that he was thinking of buying and adds them to the shopping cart. Then he clicks on the shopping cart icon on the right top corner of the page and gets redirected to his shopping cart page. At the last minute, he decides that he also wants that watch for himself and he increases the amount of the product by 1 in the shopping cart. Then he proceeds to checkout.
+
 ## Branches, pull requests and general code process
 
 In this project we are using the following git branching scheme:
