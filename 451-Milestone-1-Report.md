@@ -114,6 +114,13 @@ ReactJS is a frontend framework that makes it painless to build modern websites.
 
 Android Studio is the official Integrated Development Environment (IDE) for Google's Android OS, which is used for Android app development and based on IntelliJ IDEA (a Java IDE for software). It is available for Windows, Linux and Mac desktop platforms. It was firstly announced on May, 2013 at Google conference, and replaced the Eclipse Android Development Tools, which was used for Android app development. For the ones who don't have a chance to run its app on an Android phone, it provides a feature-rich emulator(Android Virtual Device). It has also GitHub integration and a Gradle-based build system. The type of modules that each project on Android Studio may contain are Android app modules, library modules, and Google App Engine modules. It also has a very useful layout editor, in which users can easily create layouts by dragging/dropping UI components and giving fixed sizes/margins without writing code on .xml files. We could easily use the layout editor and ran the project on the Android emulator while implementing our app. GitHub integration also helped us while moving between branches, committing and resolving conflicts. However, sometimes the emulator could cause some problems, especially with the share screen feature on Zoom, it sometimes crashes. With an Android phone, however, everything works well and faster.
 
+### Ant Design (by Abdullah Yıldız)
+
+Antd is a UI design framework for multiple Javascript Languages. We have used Antd for React framework by importing it as npm package. 
+It helps the developers to create basic HTML elements without worrying about its internal representation or the design of it. Throughout the project,
+we have used various different ant design components like Button, Card, Rate, InputNumber, etc. For example, with the Card component, we were able to put an image,
+a paragraph and a title into simple component without doing the CSS. Also, all of the Antd components come with pre-defined functions that developers might use.
+
 ## Assessment of the customer presentation. What did you learn from your interaction about the status and direction of your project? Also, did you learn anything about presenting? Difficulties? What went well, what needs improvement for next time.
 
 Furkan Nane
