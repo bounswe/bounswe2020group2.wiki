@@ -31,7 +31,14 @@ We focused on the requirements we had for this milestone and kept additional fun
 ### Planned Android Changes
 * Changing login page to integrate google sign in.
 * Completing the product page.
-
+### Implemented Backend Features
+* Database deployment on amazon servers
+* Login and Signup endpoints
+* Endpoints for requesting product data
+* Endpoints for requesting and changing shopping cart data
+### Planned Backend Changes
+* Finishing the google login and sign up endpoints that were not implemented in time for the milestone.
+* Adding filtering functionality to product listing requests.
 
 ## List and status of deliverables.
 Furkan Nane
