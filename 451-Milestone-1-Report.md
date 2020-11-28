@@ -16,6 +16,19 @@ We focused on the requirements we had for this milestone and kept additional fun
 * Clarifying product to picture matching on trending products page.
 * Redesigning customer profile and producs pages
 
+### Implemented Android Features
+* Post requests to the login endpoint
+* Active initial screen
+* Navigation between different layouts, e.g. From home to category page where the the products are horizontally listed in which subcategory and all subcategories of the category  are laid horizontally
+* Profile page adjusting according to the user type
+* Shopping cart and the special design for the products in it
+* Favorites and the unique design for the products in it
+* Quick buy and add to favorites features
+* Bottom toolbar showing fundemantal scheme of the app
+* Recycler view that provides the efficient scrolling and listing for products and subcategories
+* Customized icons for not only representing categories in the home page but also for the symbolization for the structure of the app at tool bar
+* Design of the login page that is similar to the trending apps
+
 ## List and status of deliverables.
 Furkan Nane
 
