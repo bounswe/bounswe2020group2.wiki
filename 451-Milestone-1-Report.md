@@ -123,6 +123,7 @@ I would like to thank Özdeniz Dolu for working closely with me on CI/CD setup a
 Furkan Nane
 
 ## Design documents. You should highlight and reason all changes that you have done in the CMPE451 semester.
+Although our Use-Case diagram was properly designed, I prefered to add some details to it while adhering to the requirements. I added enter name case to create list, setting alarm for price and stock change case, reason of cancellation on canceling orders, providing details of vendor information while opening a shop and ways of punishing the cheating vendors. These changes made our Use-Case diagram more detailed and informative.
 
 ## API documentation (Do not just put the link to your documentation. You need to document within the report.).
 
