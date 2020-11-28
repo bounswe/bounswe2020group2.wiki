@@ -1,7 +1,9 @@
 ## Executive Summary:
+
 We focused on the requirements we had for this milestone and kept additional functionalities as sketches as we worked to our goal. The project is up and running on a remote server on backend side. Our frontend and android applications are also running and properly connecting to the server in the scope of our requirements.
 
 ### Implemented Frontend Features
+
 * Customer Shopping Cart
 * Customer sign in (without Google login)
 * Customer sign up (without Google signup)
@@ -11,12 +13,15 @@ We focused on the requirements we had for this milestone and kept additional fun
 * Trending products in homepage.
 * Add to card functionality
 * Fully dockerized continuous integration.
+
 ### Planned Frontend Changes
+
 * Improving overall styling of the site
 * Clarifying product to picture matching on trending products page.
 * Redesigning customer profile and producs pages
 
 ### Implemented Android Features
+
 * Post requests to the login endpoint
 * Active initial screen
 * Navigation between different layouts, e.g. From home to category page where the the products are horizontally listed in which subcategory and all subcategories of the category  are laid horizontally
@@ -28,44 +33,55 @@ We focused on the requirements we had for this milestone and kept additional fun
 * Recycler view that provides the efficient scrolling and listing for products and subcategories
 * Customized icons for not only representing categories in the home page but also for the symbolization for the structure of the app at tool bar
 * Design of the login page that is similar to the trending apps
+
 ### Planned Android Changes
+
 * Changing login page to integrate google sign in.
 * Completing the product page.
+
 ### Implemented Backend Features
+
 * Database deployment on amazon servers
 * Login and Signup endpoints
 * Endpoints for requesting product data
 * Endpoints for requesting and changing shopping cart data
+
 ### Planned Backend Changes
+
 * Finishing the google login and sign up endpoints that were not implemented in time for the milestone.
 * Adding filtering functionality to product listing requests.
 * Search functionality and recommendation functionality 
 
 ## List and status of deliverables.
+
 Furkan Nane
 
 ## Evaluation of the status of deliverables and their impact on the plan.
+
 Furkan Nane
 
 ## A summary of coding work done by each team member (in tabular format)
 
 Everyone
+
 |         Team Member         |                        Contributions                         |
 | :-------------------------: | :----------------------------------------------------------: |
-|       A. Furkan Varol       |As a member of the frontend team, I have learned ReactJS frontend framework and Antd UI framework. I also got familiar with a design tool named Figma. I have contributed to the design of multiple pages of our web page. I implemented the login page and login form. First, I implemented them according to our designs and made them work on mock data. Then, I integrated backend communication. I also implemented the trending grid component on the home page to show trending products to users. I reviewed pull requests of my teammates in the frontend team.|
+|       A. Furkan Varol       | As a member of the frontend team, I have learned ReactJS frontend framework and Antd UI framework. I also got familiar with a design tool named Figma. I have contributed to the design of multiple pages of our web page. I implemented the login page and login form. First, I implemented them according to our designs and made them work on mock data. Then, I integrated backend communication. I also implemented the trending grid component on the home page to show trending products to users. I reviewed pull requests of my teammates in the frontend team. |
 |         Aleyna Kara         | Customized the icons of the app and designed the splash screen of the app. Created the layout for the home page consisting of categories. Tested its UX design with people out of our team. Provided necessary live data variables and functions considering object oriented principles, e.g encapsulation, after creating two fragments and their view models namely CategoryViewModel and HomeViewModel in order to follow MVVM pattern. To enhance the MVVM pattern in our app, implemented data binding into the layouts of our app to handle the click events immediately in their corresponding layouts. Implemented two classes, namely ProductViewAdapter and SubcategoryAdapter. The former is for arranging products horizontally and the latter is to list subcategories vertically. Then designed the layout for the use of by their view holders, e.g. product_card.xml which aims at serving the name, description, price and image of the product in addition to the quick buy and add to favorites button. Designed the login page after examining the current trending mobile apps and completed its functionalities for responsible user interface. Furthermore, implemented Google sign in procedure to be handy for Milestone 2. Then, created the interface namely GetflixApiService and implemented its function that sends post request to our endpoint responsible for the procedure of signing in. Also provided its necessary functions and object instance to propose smooth login process to our customers. Created mock data after gathering their images. Not only reviewed almost all pull requests except that for quick bug fixes but also provided necessary codes to be used instead of previous ones. |
 |         Aslı Aykan          | Initialized the Android subrepo as the Android subteam leader with the splash screen activity, bottom navigation bar, and five empty fragments which are for the login, home, categories, cart and profile pages by also adding the necessary navigations and dependencies. Initialized the localization of our app with English and Turkish options. Created ProductModel, CategoryModel and SubcategoryModel class. Joined the team lead meetings, and created a poll to decide on a color palette for mobile and web. Shared Android and coroutine tutorials in Kotlin with our subteam, and tried to answer their questions about git & opening the subrepo on Android Studio via Zoom. Studied the MVVM pattern to use it on our app. Reviewed all the Android pull requests and also the first frontend pull request. Created an expandable recycler view for the categories page and also a recycler view for cart fragment. Added the favorites page with recycler view. Added the toolbar. Tried to make our code to follow the MVVM pattern, so created the necessary view models for the favorites and cart page. Edited Hande's code for the cart page to use data binding and the necessary view model. Created a horizontal product layout for the cart and favorites page. Tried to resolve all the navigation bugs on the app and my friends' conflicts while merging. Added the register page with different options for the vendor and customer. Added the “continue as a guest” option to the login page and added the check function for empty edit texts on the register page, made the necessary changes on the profile page(different visibilities & button names for the guest and logged user) and added the necessary navigation to login/logout on the profile page. Tried to help our subteam while connecting to the backend. Added the product endpoint but postponed it to Milestone 2 to integrate it to our app more accurately instead of adding it at the last minute. |
 |         Burak Çetin         | Setting up the Google API on google development console for backend usage. Coding the google login endpoint, token parsing and confirmation and google login system for backend. Helping frontend implement the google login system. Helping out with the milestone report. |
 |         Furkan Nane         | Coded couple of model classes. Coded a serializer in order to send data in JSON format. Coded the /products/homepage/{numberOfProducts} end point which returns "numberOfProducts" products. Created 20 products and 15 brands in the database to use them during the presentation. Also attended the backend team meetings and helped the creation of the database structure. |
-|        Hande Şirikçi        | As a member of Android team, I have learned Kotlin basics by following tutorials and improved my Kotlin skills each week as required. I studied MVVM pattern to use in our app. Attended all meetings of android and also one of the  backend meetings which is for understanding the database structure.  Designed and implemented three classes and two xml pages: the horizontal product cart view, first version of the login page, cart page with its adapter and profile page. Created structural variables in order to make code adaptable for different cases.  Designed and implemented necessary static variables to control the app according to the user type.  After connecting android version to the end points, tested the code and detected errors by debugging. Designed the user scenario for demo.                                                             |
+|        Hande Şirikçi        | As a member of Android team, I have learned Kotlin basics by following tutorials and improved my Kotlin skills each week as required. I studied MVVM pattern to use in our app. Attended all meetings of android and also one of the  backend meetings which is for understanding the database structure.  Designed and implemented three classes and two xml pages: the horizontal product cart view, first version of the login page, cart page with its adapter and profile page. Created structural variables in order to make code adaptable for different cases.  Designed and implemented necessary static variables to control the app according to the user type.  After connecting android version to the end points, tested the code and detected errors by debugging. Designed the user scenario for demo. |
 | Mehdi Saffar (Communicator) | Initialize frontend subrepo. Initiate multiple team lead meetings to agree on a few important things (git branching scheme, pull request templates, color palette for mobile and web, where to have the api doc, folder structure...). Setup husky pipeline to enforce code style automatically with a git pre-commit hook. Write Dockerfile for frontend. Open figma document to work on the design of the website collaboratively in real time. Have a tutorial/q&a zoom meeting to explain how react works, and how we will distribute the coding tasks. Explain how to use git command line and why we want to squash and merge instead of regular merge for the PR in order to have a cleaner git history and avoid pitfalls of last semester. Create the EC2 instances of backend frontend and database and setup docker, security groups etc. Work on CI/CD from beginning to end with testing and creating the related scripts (for example to encrypt secrets). PRs on initial layout (header content and footer) in react, global state management, page routing, show customer info when logged in, attaching request interceptor to add authorization header and storing token in localStorage, implement search page with multiple filters, sort by, pagination which use query params in url and refreshes properly, improve home page design, show cart button in header, and various last minute fixes and making sure everything works on the website before the demo. Reviewed all frontend PRs and a couple ones from backend. Rewrote the Dockerfile of backend to make it work and accept db params from environment. Helped members of my team multiple time by going through their code in Zoom sessions and debugging. Worked on fixing CORS problem between frontend and backend. |
 |      Mehmet Umut Öksüz      | Initializing backend subrepo and setting up environment (packages, db connection etc.). Creating endpoint documentation at Swagger. Creating folder structure and base classes for backend. Setting up JWT Authentication mechanism and permission classes. As backend team lead, I set up two meetings for database design and creation of model classes and as the team we designed db structure and implemented required model classes. I also worked on distributing tasks and following statuses of tasks. I have implemented regular login that is login via username and password no Google login, regular signup and token validation endpoints. I was a reviewer, for each pull request of backend team. |
 |      Ömer Faruk Deniz       |                                                              |
-|        Özdeniz Dolu         |                                                              |
+|        Özdeniz Dolu         | I am a member of the frontend team. Firstly, I have learned React, AntD and how to setup my local environment to work on the project.  We had a team-only meeting after the casual meeting to create a design for the first pages that we are going to deliver on Milestone 1. We used Figma, which has a simultaneous edit feature. After we designed the pages, we assigned everyone in the team some of the parts. Since then, I have created the signup form, signup page, improvements on category bar, left half of the shopping cart page. I also have written the code to make signup page communicate with the backend. I have also done many minor adjustments and corrections on the components above. Other than the frontend code itself, I also had many meetings with Mehdi and others on how to make CI work properly.  I did the frontend presentation in Milestone 1 customer meeting. I have taken ordinary meeting notes twice and frontend meeting notes twice. I have made PR reviews for many PR's on Frontend. |
 |       Abdullah Yıldız       | I am a member of the frontend team. I have learned React and Antd UI framework until Milestone. I have contributed to the design process of our application in Figma. I took part in the shopping cart design, functionality and integration of multiple components with each other and also with the backend. I took part in creating product page. I created a component for url search bar. I reviewed most of the Pull requests. |
 |     Murat Can Bayraktar     |                                                              |
 |       Bekir Yıldırım        |                                                              |
+
 ## A detailed explanation of the challenges you met during the deployment, dockerizing, and CI/CD processes. (by Mehdi Saffar)
+
 In order to facilitate deployments, and following the advice given in the course, we decided to work on a CI/CD solution. In the past practice app we didn't have time to work on CI/CD so deploying was a hassle. We wanted to do CI/CD to be able to ship features and fix bugs quickly, keeping both the team and the client happy. It reduces deployments to simple git pushes to the remote repo, and doesn't make anyone dependent on a single person to build the apps and deploy them. Also, Github offers a free CI/CD solution called Github Actions, so why not benefit from it?
 
 According to the requirements, we had to use EC2 instances and dockerize all of backend, frontend and database using Docker containers. Amazon also offers managed ECR instance specifically made to handle deployments with Docker but as far as we know that is also not allowed.
@@ -87,6 +103,7 @@ In order not to be dependent on TAs to add/remove Github Secrets I made my own '
 The benefit is that all secrets depend on only one `GPG_PASSWORD`. Once set as a Github Secret, any other secrets can be added/removed safely without the need for external intervention.
 
 We met more challenges such as:
+
 - Whenever an instance is stopped or crashes, Amazon assigns a new public IP address to it. This makes our workflow files brittle as anytime the IP address changes, someone has to update the IP and push a new commit just for editing those files. The solution was to associate a name tag to each instance (like backend, frontend, database) and ask the AWS CLI for the IP. For example, frontend need to have the IP of the backend to send REST requests, and backend needs IP of database for CRUD operations.
 - Decide on a branching scheme. Ideally we would have master being the `deploy` branch and have another `development` branch for frequent commits. Since git is already confusing for many people we decided not to ask people to change the "main" branch they merge their PRs to but instead keep the current branching scheme and just have an extra branch called `deploy`. Whenever enough fixes/features have been added, it would take a simple merge to trigger the builds.
 - Builds can take a long time, and it a stressful wait, so I created a new channel called `deployment`. Whenever a deployment is done, our `Deploy Guy` bot would send a notification with a happy message and a link to the frontend or backend.
@@ -102,11 +119,15 @@ Now that we have a working CI/CD, deploying is a breeze and can be relied upon.
 I would like to thank Özdeniz Dolu for working closely with me on CI/CD setup and troubleshooting the biggest problems, and Mehmet Umut Öksüz, Ömer Faruk Deniz, Bekir Yıldırım who helped me with setting up the deployment pipeline for the backend as well.
 
 ## Requirements. You should highlight and reason all changes that you have done in the CMPE451 semester.
+
 Furkan Nane
+
 ## Design documents. You should highlight and reason all changes that you have done in the CMPE451 semester.
 
 ## API documentation (Do not just put the link to your documentation. You need to document within the report.).
+
 Furkan Nane
+
 ## Project plan (in tabular format; you may omit Gantt timelines and display dates/durations/assignees/predecessors only as a text for readability. Unreadable plans will NOT be graded.).
 
 ## User scenarios you presented during the milestone presentation
@@ -175,6 +196,7 @@ We have imported a color palette, that we decided to use in our project, into Fi
 coding, Figma design let us visualize our components' internals. It made the coding part easier.
 
 ### Postman (by Umut Öksüz)
+
 Postman is an application that we used for testing purposes. Postman provides a set of tools by which one can document API, automate testing, send different kinds of requests and get responses. Since our documentation was in Swagger, we used Postman to only test our endpoints by sending different kind of requests before unit testing phase. Postman makes customising a request easy, it allows you to put any kind of authorization headers, body data, etc. That's why we decided to use Postman.
 
 ## Assessment of the customer presentation. What did you learn from your interaction about the status and direction of your project? Also, did you learn anything about presenting? Difficulties? What went well, what needs improvement for next time.
