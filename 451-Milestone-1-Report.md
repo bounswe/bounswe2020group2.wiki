@@ -123,7 +123,14 @@ I would like to thank Özdeniz Dolu for working closely with me on CI/CD setup a
 Furkan Nane
 
 ## Design documents. You should highlight and reason all changes that you have done in the CMPE451 semester.(by Ömer Faruk Deniz)
-Although our Use-Case diagram was properly designed, I prefered to add some details to it while adhering to the requirements. I added enter name case to create list, setting alarm for price and stock change case, reason of cancellation on canceling orders, providing details of vendor information while opening a shop and ways of punishing the cheating vendors. These changes made our Use-Case diagram more detailed and informative.
+Although our Use-Case Diagram was properly designed, I prefered to add some details to it while adhering to the requirements. Some cases are detailed to represent the cases' in-depth functionalities. Changes made to the Use-Case Diagram are given below:
+
+* "Create List" is extended with "Enter name".
+* "Set Alarm" is extended with "Set alarm for price going down a threshold" instead of "stock availability change" since this was not then wanted to be included in the product and not entered into the requirements.
+* "Add vendor information" is detailed by including "Enter name" and "Enter description" and extending "Adding picture".
+* Vendor's "Cancel Order" case is included "Enter reason of cancellation" since Vendor has to specify the reason, while custome has not.
+* Added "Directly Message with Vendors" case for Admins.
+* "Punish cheating vendors" is extended with "Warn the vendor" and "Ban the vendor".
 
 ## API documentation (Do not just put the link to your documentation. You need to document within the report.).
 
