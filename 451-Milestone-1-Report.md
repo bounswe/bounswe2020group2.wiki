@@ -1,3 +1,9 @@
+Final CMPE451 Milestone 1 report PDF can be found here: [PDF report](https://github.com/bounswe/bounswe2020group2/blob/master/deliverables/CMPE451%20Reports/CMPE%20451%20M%201%20Report.pdf)
+
+---
+
+# DRAFT
+
 ## Executive Summary:
 
 We focused on the requirements we had for this milestone and kept additional functionalities as sketches as we worked to our goal. The project is up and running on a remote server on backend side. Our frontend and android applications are also running and properly connecting to the server in the scope of our requirements.

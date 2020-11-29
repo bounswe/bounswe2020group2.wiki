@@ -40,30 +40,31 @@
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2020group2/wiki/Sequence-Diagrams)
 ### 📆 Meeting Notes
 #### CMPE352 Meeting notes
-* [Meeting Notes #1(13.02.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-%231)
-* [Meeting Notes #2(20.02.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-2)
-* [Meeting Notes #3(26.02.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-3)
-* [Meeting Notes #4(04.03.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-%234)
-* [Meeting Notes #5(11.03.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-%235)
-* [Meeting Notes #6(16.04.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-%236)
-* [Meeting Notes #7(23.04.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-%237)
-* [Meeting Notes #8(30.04.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-8)
-* [Meeting Notes #9(07.05.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-%239-(07.05.2020))
-* [Meeting Notes #10(14.05.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-10)
+* [Meeting Notes #1 (13.02.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-%231)
+* [Meeting Notes #2 (20.02.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-2)
+* [Meeting Notes #3 (26.02.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-3)
+* [Meeting Notes #4 (04.03.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-%234)
+* [Meeting Notes #5 (11.03.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-%235)
+* [Meeting Notes #6 (16.04.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-%236)
+* [Meeting Notes #7 (23.04.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-%237)
+* [Meeting Notes #8 (30.04.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-8)
+* [Meeting Notes #9 (07.05.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-%239-(07.05.2020))
+* [Meeting Notes #10 (14.05.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-10)
 #### CMPE451 Meeting notes
-* [Meeting Notes #11(22.10.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-11)
-* [Meeting Notes #12(27.10.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-12)
-* [Meeting Notes #13(03.11.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-%2313)
-* [Meeting Notes #14(10.11.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-%2314)
-* [Meeting Notes #15(17.11.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-%2315(17.11.2020))
-* [(Frontend) Meeting Notes #1(11.11.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Frontend-Meeting-Notes-%231)
-* [(Frontend) Meeting Notes #2(17.11.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Frontend-Meeting-Notes-%232)
-* [(Frontend) Meeting Notes #3(21.11.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Frontend-Meeting-Notes-%2318)
+* [Meeting Notes #11 (22.10.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-11)
+* [Meeting Notes #12 (27.10.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-12)
+* [Meeting Notes #13 (03.11.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-%2313)
+* [Meeting Notes #14 (10.11.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-%2314)
+* [Meeting Notes #15 (17.11.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-%2315(17.11.2020))
+* [(Frontend) Meeting Notes #1 (11.11.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Frontend-Meeting-Notes-%231)
+* [(Frontend) Meeting Notes #2 (17.11.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Frontend-Meeting-Notes-%232)
+* [(Frontend) Meeting Notes #3 (21.11.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Frontend-Meeting-Notes-%2318)
 
 ### 📈 Milestones
 
-* [Milestone 1](https://github.com/bounswe/bounswe2020group2/wiki/Milestone-1-Report)
-* [Milestone 2](https://github.com/bounswe/bounswe2020group2/wiki/Milestone-2-Report)
+* [CMPE352 Milestone 1](https://github.com/bounswe/bounswe2020group2/wiki/Milestone-1-Report)
+* [CMPE352 Milestone 2](https://github.com/bounswe/bounswe2020group2/wiki/Milestone-2-Report)
+* [CMPE451 Milestone 1](https://github.com/bounswe/bounswe2020group2/wiki/451-Milestone-1-Report)
 
 ### 📜 Assignments
 
@@ -77,5 +78,3 @@
 
 ### * [Api Documentation](https://app.swaggerhub.com/apis/cmpe-451-2002-g2/ecommerce/1.0.0#/)
 ### * [Database Schema](https://github.com/bounswe/bounswe2020group2/blob/master/images/db%20design.png)
-
-### * [CMPE451 Milestone 1 Report](https://github.com/bounswe/bounswe2020group2/wiki/451-Milestone-1-Report)
