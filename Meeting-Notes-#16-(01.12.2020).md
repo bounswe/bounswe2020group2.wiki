@@ -34,7 +34,7 @@ __Time:__ 15:00 - 17:00
 
 **3.1** Which parts of tasks which could lead to fail of the project until Milestone1 and how we will prevent them while working on Milestone 2
 
-**3.2** The idea of the project management in a buttom-up manner via Project section of Github, e.g. To-do list for each subteam of the team which enables us to elaborate both what we should in the progress to complete necessities for both the team and out of the team.
+**3.2** The idea of the project management in a bottom-up manner via Project section of Github, e.g. To-do list for each subteam of the team which enables us to elaborate both what we should in the progress to complete necessities for both the team and out of the team.
 
 **3.3** Discussion on the presentation with our TA. The topics that are focused are the followings:
 
