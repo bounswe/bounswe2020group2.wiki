@@ -90,6 +90,6 @@ __Time:__ 15:00 - 17:00
 
 ​				**3.4.4.4** Email verification 
 
-​				**3.4.4.5** The orders that are given by customers 
+​				**3.4.4.5** Order history of the customers 
 
 
