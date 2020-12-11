@@ -2,7 +2,7 @@
 
 This is a meeting only done between the Android team.
 
-__Date:__ 11 November 2020
+__Date:__ 11 December 2020
 
 __Location:__ Zoom Meeting
 
