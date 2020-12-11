@@ -45,4 +45,4 @@ __Time:__ 21:00-21:30
 | 1    | **Aleyna Kara** | 1. Home/Category Fragment improvements <br /> 2. Connecting pages to the related endpoint functions <br /> 3. Google sign in/sign up research | 15.12.2020 Tuesday @11.59 |          |
 | 2    | **Aslı Aykan**    | 1. Filter products design <br /> 2. Dialog class <br /> 3. Google sign in/sign up research| 15.12.2020 Tuesday @11.59 |          |
 | 3    | **Hande Şirikçi**    | 1. Profile page improvements <br /> 2. Payment fragment                       | 15.12.2020 Tuesday @11.59 |          |
-| 4    | **Muratcan Bayraktar**    | 1. Product layouts & product page layout improvements <br /> 2. Product fragment                         | 15.12.2020 Tuesday @11.59 |          |
+| 4    | **Murat Can Bayraktar**    | 1. Product layouts & product page layout improvements <br /> 2. Product fragment                         | 15.12.2020 Tuesday @11.59 |          |
