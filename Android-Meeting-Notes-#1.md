@@ -1,6 +1,6 @@
 ## 1. Details :
 
-This is a meeting only done between the Android team.
+This is a meeting only done between the Android team members.
 
 __Date:__ 11 December 2020
 
