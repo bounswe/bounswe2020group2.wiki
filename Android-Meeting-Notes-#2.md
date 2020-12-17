@@ -44,5 +44,5 @@ __Time:__ 18:15-18:45
 | ---- | ------------------- | ------------------------------------------------------------ | -------------------------- | -------- |
 | 1    | **Aleyna Kara** | 1. Home & User Info fragment improvements <br /> 2. Product page redesign <br /> | 21.12.2020 Monday @23.59 |          |
 | 2    | **Aslı Aykan**    | 1. Connecting endpoints <br /> 2. Vendor design <br /> 3. Home fragment improvements| 21.12.2020 Monday @23.59 |          |
-| 3    | **Hande Şirikçi**    | 1. Cart & Address List fragments with adapters&viewmodels <br /> 2. Payment fragment improvements                       | 21.12.2020 Monday @23.59 |          |
-| 4    | **Murat Can Bayraktar**    | 1. Empty cart/favorites fragments <br /> 2. Cart fragment improvements                         | 21.12.2020 Tuesday @23.59 |   
+| 3    | **Hande Şirikçi**    | 1. Cart & Address List fragments with adapters&viewmodels <br /> 2. Payment & Cart fragment improvements                       | 21.12.2020 Monday @23.59 |          |
+| 4    | **Murat Can Bayraktar**    | 1. Empty cart/favorites fragments <br /> 2. Product layout improvements                        | 21.12.2020 Tuesday @23.59 |   
