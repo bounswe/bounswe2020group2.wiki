@@ -51,6 +51,7 @@
 * [Meeting Notes #9 (07.05.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-%239-(07.05.2020))
 * [Meeting Notes #10 (14.05.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-10)
 #### CMPE451 Meeting notes
+
 * [Meeting Notes #11 (22.10.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-11)
 * [Meeting Notes #12 (27.10.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-12)
 * [Meeting Notes #13 (03.11.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-%2313)
@@ -59,6 +60,7 @@
 * [Meeting Notes #16 (01.12.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-%2316-(01.12.2020))
 * [Meeting Notes #17 (08.12.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-%2317-(08.12.2020))
 * [Meeting Notes #18 (15.12.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-%2318-(15.12.2020))
+* [Meeting Notes #19 (22.12.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-22.12.2020)
 * [(Frontend) Meeting Notes #1 (11.11.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Frontend-Meeting-Notes-%231)
 * [(Frontend) Meeting Notes #2 (17.11.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Frontend-Meeting-Notes-%232)
 * [(Frontend) Meeting Notes #3 (21.11.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Frontend-Meeting-Notes-%2318)
