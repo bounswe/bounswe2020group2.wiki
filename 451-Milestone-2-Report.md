@@ -10,4 +10,3 @@
 # 10-Evaluation of tools and managing the project.
 # 11-A summary of coding work done by each team member
 # 12-Each team member should explain the unit tests committed by him/her by referring to the commit SHA 
-# 
