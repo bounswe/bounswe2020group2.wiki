@@ -2,7 +2,15 @@
 
 # 2 - List and status of deliverables
 
-# 3 - Evaluation of the status of deliverables
+# 3 - Evaluation of the status of deliverables (by Abdullah Yıldız)
+* **Web Interface:** The frontend application of our project was flawless in the presentation. We have showcased multiple components without any bugs and problems. Planning and implementation are designed by taking user experience into account as discussed in the lectures and lab hours. The functionalities that are presented were in line with our customer's needs. 
+* **Android Interface:** Android application of our project was ready and fully functional in the presentation. Previous technical difficulties with the emulator are solved in this milestone. Components in the Android application were in sync with the Web Interface in terms of design and functionality. 
+* **Database and endpoints:** Database and endpoints worked as intended during the presentation. We have created data to be used in the presentation specifically for our scenario. We have also formed a test database in case things go out of control with the original database. For once during the presentation, the backend team manually changed the status of an order from the database such that the frontend can present the 'Orders' page and can post a review of a product to complement our scenario.
+* **Requirements:** Requirements were already cleared and updated in Milestone 1 so there was no need for any other change for this milestone. A link to requirements can be found in our 
+[Wiki page](https://github.com/bounswe/bounswe2020group2/wiki/Project-Requirements)
+* **API documentation:** API documentation is being updated by the backend team regularly as they add new endpoints or change models. This way, Android and Frontend teams could work without constant need for the Backend team. 
+* **Project plan:** Our project plan is ready and can be found on our wiki page. The project plan has been a directive in planning our work, distributing tasks, and completing the aforementioned deliverables.
+* **User scenarios:** User scenarios that we used in the presentation can be found in the report. The scenarios for Frontend and Android teams are arranged by the team leaders and got approved by all team members. Scenarios are arranged to be in line with each other and to complement the flow of the presentation.
 
 # 4 - A detailed explanation of the challenges you met during the development, deployment, dockerizing, and CI/CD processes. (By Mehdi Saffar)
 
