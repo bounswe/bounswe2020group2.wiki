@@ -42,4 +42,22 @@ This not only made it easier to deploy but also to quickly share environment var
 
 # 11 - A summary of coding work done by each team member
 
+
+|         Team Member         | Contributions |
+| :-------------------------: | :-----------: |
+|       A. Furkan Varol       |               |
+|         Aleyna Kara         |               |
+|         Aslı Aykan          |               |
+|         Burak Çetin         |               |
+|         Furkan Nane         |               |
+|        Hande Şirikçi        |               |
+| Mehdi Saffar (Communicator) |               |
+|      Mehmet Umut Öksüz      |               |
+|      Ömer Faruk Deniz       |               |
+|        Özdeniz Dolu         |               |
+|       Abdullah Yıldız       |               |
+|     Murat Can Bayraktar     |               |
+|       Bekir Yıldırım        |               |
+
+
 # 12 - Each team member should explain the unit tests committed by him/her by referring to the commit SHA 
