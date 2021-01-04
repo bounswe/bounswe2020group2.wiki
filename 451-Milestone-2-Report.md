@@ -44,6 +44,34 @@ This not only made it easier to deploy but also to quickly share environment var
 
 # 8 - the code structure and group process should be documented
 
+
+In this project we are using the following git branching scheme:
+
+- `master` is our main development branch. All accepted PRs merge to it.
+
+- `deploy` is the deployment branch. Whenever we want to deploy our newest changes in `master` we merge from `master` to `deploy` and two Github Actions, one for deploying frontend and one for backend, get triggered automatically. The database is manually deployed.
+
+- All other branches are feature branches. We have agreed that each feature branch should be named as `{team}-{feature-description}` where `team` can be `F` for frontend, `B` for backend and `A` for android, and `feature-description` is a short description of the purpose of the branch. Example name: `F-add-login-form`, `B-fix-CORS` or `A-products-recycler-view`.
+
+  Ideally, each feature branch is to be used by a single developer, and should not be merged-from or merge to other feature branch. It strictly branches from `master` and merges back to it. Sometimes, intervention by another member is required so commits from multiple people on the same branch can happen. 
+
+The code work flow is like this:
+
+- In a subteam meeting we discuss the current state of the project and check what things need to be done. Then we try to distribute the tasks fairly among members.
+- Each person either opens an issue or directly opens a branch and starts coding
+- Once the person feels that they have done most of the work, they can open a PR and assign reviewers.
+- When opening a PR, a template is automatically used and is filled by the person. The template can be found inside the `.github` folder in the repository.
+- The reviewers take their time to thoroughly review each line of code and run the branch version on their local machine to test if it works as intended.
+- The reviewer makes comments on a few code parts and decides if the PR is accepted or requires more changes.
+- The person keeps making commits until most reviewers accept the PR.
+- The person Squash and Merges the branch to `master` and deletes their branch since it is no longer needed.
+
+Once enough changes are integrated to `master`, we deploy the new app by merging `master` to `deploy`, and once the app is (hopefully) deployed, everyone in our Slack workspace receives a notification from our `Deploy Guy` bot!
+
+So far, 161 PRs have been opened since the beginning of the project.
+
+_PS: Mostly taken from previous milestone report since the workflow didn't change_
+
 # 9 - Assessment of the customer presentation. What did you learn from your interaction about the status and direction of your project?
 
 # 10 - Evaluation of tools and managing the project.
