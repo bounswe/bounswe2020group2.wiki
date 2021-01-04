@@ -56,7 +56,7 @@ This not only made it easier to deploy but also to quickly share environment var
 |       A. Furkan Varol       |               |
 |         Aleyna Kara         |               |
 |         Aslı Aykan          |               |
-|         Burak Çetin         |               |
+|         Burak Çetin         |  Implemented search/products, search/vendors, search/brands endpoints. Helped with changes to database models that were required for these endpoints.             |
 |         Furkan Nane         |               |
 |        Hande Şirikçi        |               |
 | Mehdi Saffar (Communicator) |               |
