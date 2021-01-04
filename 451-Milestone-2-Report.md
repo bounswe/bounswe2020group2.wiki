@@ -223,3 +223,6 @@ _PS: Mostly taken from previous milestone report since the workflow didn't chang
   - Adding multiple reviews to a vendor purchased from (expected to return insuccessful) (Same customer can review a vendor only once)
   - Deleting a review owned by user (expected to return successful)
 
+3. Commit SHA: 40bb9b4eefe78139b60377f948da9fedcfa81fa1
+- Tests for search endpoints
+  - Adding a review to a previously purchased product (expected to return successful)
