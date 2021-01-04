@@ -1,5 +1,111 @@
 # 1 - Executive Summary
 
+For milestone 2, we planned our scenario after milestone 1 and implemented our functionalities according to our scenario. We focused on completing major functioanlities for customers and vendors (Purchasing a product, reviews, managing orders and products for vendor, etc). And planned to implement remaining functionalities we specified in requirements at milestone 3. Backend team have completed majority of coding one week earlier than deadline to buy other teams time for integrating to endpoints. Thanks to our effective collaboration and feedbacks at last week, frontend and Android teams have successfully integrated their code with backend endpoints. So, as Getflix team, we have provided all features we planned to have in milestone 2 demo.
+
+### Frontend
+Implemented Frontend Functionalities
+- manage credits cards
+- manage addresses
+- full checkout process
+- make search products work
+- remove trending products and replace it with horizontal list of best sellers in each category
+- move search bar in header bar, move category under header bar
+- add profile page with tabs for (edit, cards, messages, addresses)
+- fix all kinds of bugs (routing, race conditions, product card...)
+- add product detail page
+- add user reviews
+- review a product when delivered
+- change signup form to take full addresses
+- add email verification
+- add loading page when doing init
+- better token management and injection into http headers
+- add mock proxy server for faster development
+- add list functionality (only mock)
+
+Planned Frontend Functionalities
+- vendor and admin pages
+- ability of vendor to:
+  - manage products
+  - manage orders
+- add messaging functionality
+- allow reviews during at_cargo order status
+- (maybe) improve filters in search panel
+  - show list of vendors
+  - allow select more than 1 thing...
+- implement notification feature for price changes
+- integrate lists with backend
+- ability of admin to:
+  - confirm product adds of vendors
+  - manage products (can remove bad products for example)
+
+### Android
+Implemented Android Functionalities
+- manage credit cards (add, update, delete)
+- manage addresses (add, update, delete)
+- list of orders for customer
+- full checkout process
+- add different dialog types
+- add fragment animations
+- add subcategory page
+- fixed all the bugs related to toolbar and navigation
+- add product page with detailed info and reviews
+- add loading animation
+- add filter options page
+- add necessary viewmodels and adapters for customer option
+- add four vendor pages with necessary viewmodels and adapters(vendor profile, vendor orders, vendor messages and vendor home)
+- list and update products for vendor
+- redesigned the profile page with more options on it
+- redesigned the home page for a better UX with many realistic adapters on it
+- redesigned the minimal product layouts on cart, subcategory and home pages
+
+Planned Android Functionalities
+- add admin pages
+- add more endpoint connections to vendor pages
+- add message functionality
+- make all the filter options work
+- make search products work
+- post review
+- add email verification
+- add ability of admin to:
+ - confirm product adds of vendors
+ - manage products
+- change signup form to take full addresses
+- implement notification feature for price changes
+
+### Backend
+Implemented Backend Functionalities
+- Vendor Functionalities
+  - Vendor login and signup
+  - Add update and delete products
+  - See orders with details
+  - Manage status of orders
+- Customer Functionalities
+  - Add, update, delete and see credit cards
+  - Add, update, delete and see credit addresses
+  - Searching and filtering products
+  - Reviewing a product and seeing reviews of other users
+  - See checkout details (price, delivery price, discount)
+  - Purchase a products
+  - Get past orders 
+  - Cancel an order
+- Email verification
+
+Planned Backend Functionalities
+- Admin
+  - Login functionality for admin
+  - Managing products
+- Customer 
+  - Creating lists for products
+  - Adding & deleting products for lists
+  - Account management (updating profile and changing password)
+- Vendor
+  - Account management (updating profile and changing password)
+- Messaging system
+- Notification system
+- Completing Google signup and signin functionalities and integrating with frontend and Android
+
+
+
 # 2 - List and status of deliverables
 
 # 3 - Evaluation of the status of deliverables (by Abdullah Yıldız)
