@@ -203,3 +203,23 @@ _PS: Mostly taken from previous milestone report since the workflow didn't chang
 |       Bekir Yıldırım        |                                                              |
 
 # 12 - Each team member should explain the unit tests committed by him/her by referring to the commit SHA 
+
+### Mehmet Umut Öksüz
+1. Commit SHA: 17d4633a0cf52a5d1e0697dcf009203f7583fe08
+- 2 tests for vendor signup, one with a valid request and one with a missing address field at the request body. 
+- 4 tests for vendor managing products.
+  - Adding a valid product to system
+  - Updating product with a valid request
+  - Trying to update other vendor's product (expected to fail and return 403 FORBIDDEN)
+  - Deleting a product
+
+2. Commit SHA: 76f7dae9686bae29856b75c9f9cc1bfa7966d5e7
+- Tests for reviewing system
+  - Adding a review to a previously purchased product (expected to return successful)
+  - Adding a review to a product that is not purchased (expected to return insuccessful)
+  - Adding multiple reviews to a previously purchased product (expected to return insuccessful)(Same customer can review a product only once)
+  - Adding a review to a vendor purchased from (expected to return successful)
+  - Adding a review to a vendor not purchsed from (expected to return insuccessful)
+  - Adding multiple reviews to a vendor purchased from (expected to return insuccessful) (Same customer can review a vendor only once)
+  - Deleting a review owned by user (expected to return successful)
+
