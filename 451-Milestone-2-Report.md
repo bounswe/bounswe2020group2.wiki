@@ -223,17 +223,17 @@ This not only made it easier to deploy but also to quickly share environment var
 | Implementing Notification-Alarm       | 7 days 12/23/20 8:00 AM                    | 12/31/20 5:00 PM              |
 | Deployment                            | 1 day 12/30/20 8:00 AM                     | 12/30/20 5:00 PM              |
 | **Milestone 2**                       | 0 days 12/30/20 8:00 AM                    | 12/30/20 8:00 AM              |
-| **Backend**                           | 22 days 1/4/21 8:00 AM                     | 2/2/21 5:00 PM                |
-| Implementing Recommendation Mechanism | 14 days 1/4/21 8:00 AM                     | 1/21/21 5:00 PM               |
-| Annotation                            | 14 days 1/14/21 8:00 AM                    | 2/2/21 5:00 PM                |
-| **Frontend**                          | 22 days 1/4/21 8:00 AM                     | 2/2/21 5:00 PM                |
-| Implementing Recommendation Mechanism | 14 days 1/4/21 8:00 AM                     | 1/21/21 5:00 PM               |
-| Implementing Vendor Functionalities | 14 days 1/28/21 8:00 AM                     | 2/16/21 5:00 PM               |
-| Annotation                            | 14 days 1/14/21 8:00 AM                    | 2/2/21 5:00 PM                |
-| **Android**                           | 22 days 1/4/21 8:00 AM                     | 2/2/21 5:00 PM                |
-| Implementing Recommendation Mechanism | 14 days 1/4/21 8:00 AM                     | 1/21/21 5:00 PM               |
-| Annotation                            | 14 days 1/14/21 8:00 AM                    | 2/2/21 5:00 PM                |
-| Test Deployment           | 1 day 2/1/21 8:00 AM | 2/1/21 5:00 PM |
+| **Backend**                           | 9 days 1/6/21 8:00 AM                     | 1/15/21 5:00 PM                |
+| Implementing Recommendation Mechanism | 9 days 1/6/21 8:00 AM                     | 1/15/21 5:00 PM               |
+| Annotation                            | 9 days 1/6/21 8:00 AM                    | 1/15/21 5:00 PM                |
+| **Frontend**                          | 9 days 1/6/21 8:00 AM                     | 1/15/21 5:00 PM                |
+| Implementing Recommendation Mechanism | 9 days 1/6/21 8:00 AM                     | 1/15/21 5:00 PM               |
+| Implementing Vendor Functionalities | 9 days 1/6/21 8:00 AM                     | 1/15/21 5:00 PM               |
+| Annotation                            | 9 days 1/6/21 8:00 AM                    | 1/15/21 5:00 PM                |
+| **Android**                           | 9 days 1/6/21 8:00 AM                     | 1/15/21 5:00 PM                |
+| Implementing Recommendation Mechanism | 9 days 1/6/21 8:00 AM                     | 1/15/21 5:00 PM               |
+| Annotation                            | 9 days 1/6/21 8:00 AM                    | 1/15/21 5:00 PM                |
+| Test Deployment           | 1 day 1/18/21 8:00 AM | 1/18/21 5:00 PM |
 | Milestone 3 | 0 days 1/19/21 8:00 AM | 1/19/21 8:00 AM |
 
 # 7 - User scenarios you presented during the milestone presentation.
