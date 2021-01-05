@@ -231,7 +231,6 @@ This not only made it easier to deploy but also to quickly share environment var
 | Implementing Lists                    | 9 days 1/6/21 8:00 AM                     | 1/15/21 5:00 PM               |
 | Implementing Notification-Alarm       | 9 days 1/6/21 8:00 AM                     | 1/15/21 5:00 PM               |
 | Implementing Recommendation Mechanism | 9 days 1/6/21 8:00 AM                     | 1/15/21 5:00 PM               |
-
 | Test Deployment           | 1 day 1/18/21 8:00 AM | 1/18/21 5:00 PM |
 | Milestone 3 | 0 days 1/19/21 8:00 AM | 1/19/21 8:00 AM |
 
