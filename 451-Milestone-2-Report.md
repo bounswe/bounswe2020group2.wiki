@@ -228,6 +228,7 @@ This not only made it easier to deploy but also to quickly share environment var
 | Annotation                            | 14 days 1/14/21 8:00 AM                    | 2/2/21 5:00 PM                |
 | **Frontend**                          | 22 days 1/4/21 8:00 AM                     | 2/2/21 5:00 PM                |
 | Implementing Recommendation Mechanism | 14 days 1/4/21 8:00 AM                     | 1/21/21 5:00 PM               |
+| Implementing Vendor Functionalities | 14 days 1/28/21 8:00 AM                     | 2/16/21 5:00 PM               |
 | Annotation                            | 14 days 1/14/21 8:00 AM                    | 2/2/21 5:00 PM                |
 | **Android**                           | 22 days 1/4/21 8:00 AM                     | 2/2/21 5:00 PM                |
 | Implementing Recommendation Mechanism | 14 days 1/4/21 8:00 AM                     | 1/21/21 5:00 PM               |
