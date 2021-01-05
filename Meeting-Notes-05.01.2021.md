@@ -31,7 +31,7 @@ __Time:__ 15:00 - 17:00
 
 ## 3. Discussion
 
-**3.1** Talked about the plans for milestone 3.
+**3.1** Talked about the plans for milestone 3
 
 **3.2** Discussed about crucial points and mostly necessary features of final milestone, decided on these features:
 
