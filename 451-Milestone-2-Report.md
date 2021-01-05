@@ -183,6 +183,17 @@ _PS: Mostly taken from previous milestone report since the workflow didn't chang
 # 9 - Assessment of the customer presentation. What did you learn from your interaction about the status and direction of your project?
 
 # 10 - Evaluation of tools and managing the project.
+## Mock Service Worker (by Özdeniz Dolu)
+
+During milestone 2 process, as the frontend team we have decided to use this react library called Mock Service Worker. It is a API mocking service that intercepts the requests we are doing to the backend and answers them with mock data that we have specified beforehand in a JS file. We have activated this library only for development so it is not activated on production in the remote. We have find this library really useful for our progress due to following reasons:
+
+- If related backend endpoints have not yet been implemented but we have finished a page in the frontend, we can still write code "as if" the backend is working and mock the data. This way, we don't need a new PR for integrating backend. When the backend is ready, our code is already working. We can finish it in a single PR.
+- Our database and backend generally do not send or contain faulty data. Therefore, to test how our frontend reacts with problematic responses, we can just mock those responses to see how our frontend reacts to it. Therefore, it is helpful for testing purposes.
+- Even if the backend is integrated, we do not delete the mock data that we created. This mock data is reusable in many cases other than what it was primarily created for. Having a single JS file that contains many mock data that can be useful is helpful throughout the development progress.
+
+## Github Projects (by Özdeniz Dolu)
+
+As group 2, we have decided to use GitHub Projects to manage our progress/issues/PRs in milestone 2. GitHub projects allows us to create a dashboard with different column labels such as "to do", "in progress", "review in progress", "review approved" and "done". Using these cards, we can track the progress easily. Since it is integrated in the GitHub, it allows us to access everything about our project status in a single page therefore it is convenient. Since it is automated, we also do not have to manually track which PR's and issues are closed as they are automatically put into the "Done" section after they are closed. As a group, we have decided to create 3 GitHub projects called m2-frontend, m2-backend and m2-android in order to separately track each team's progress. As for the frontend team, we have been really satisfied with this tool. We are probably going to use it for milestone 3.
 
 # 11 - A summary of coding work done by each team member
 
