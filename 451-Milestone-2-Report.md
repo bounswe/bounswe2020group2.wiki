@@ -249,3 +249,16 @@ As group 2, we have decided to use GitHub Projects to manage our progress/issues
     - Check if all vendors are returned under no filtering
     - Check subcategory filtering
     - Check brand filtering
+
+### Bekir Yıldırım
+1. Commit SHA: cbde99642a7e6d22ba3d435339f9459e5d5e3862
+2. Commit SHA: 6e54a426f5bca60723c4164fb0c659d36da10047
+- Tests for checkout and customer order
+    - Check checkout summary prices
+    - Check non-verified user behaviour for payment
+    - Check payment endpoint 
+    - Check cancel order enpoint
+    - Check purchase table not includes deleted product
+    - Check customer order enpoint
+
+
