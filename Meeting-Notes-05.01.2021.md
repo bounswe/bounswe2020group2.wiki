@@ -33,14 +33,14 @@ __Time:__ 15:00 - 17:00
 
 **3.1** Talked about the plans for milestone 3.
 
-**3.2** Discussed about crucial points and mostly necessary features of final milestone
+**3.2** Discussed about crucial points and mostly necessary features of final milestone, decided on these features:
 
-**3.3** Examining the project plan
-
-**3.4** Choosing the most effective features to implement
-
-
+1. Direct Messaging  
+2. Vendor Related Pages and Features
+3. Basic Personalized Recommendation System
+4. product list
+5. Notification
 
 | Id   | Who              | Task                                          | Deadline                 | Issue(s)                                                     |
 | ---- | ---------------- | --------------------------------------------- | ------------------------ | ------------------------------------------------------------ |
-| 1    | Leaders of subgroups  | Deciding on user scenario | 11.01.2021 @23.59 |  |                                                       |
+| 1    | Subgroups | Arranging meetings and organizing for milestone | 11.01.2021 @23.59 |  |                                                       |
