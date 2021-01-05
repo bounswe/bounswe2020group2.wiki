@@ -198,39 +198,39 @@ This not only made it easier to deploy but also to quickly share environment var
 | Implementing Search-Sort Mechanism    | 4 days 11/30/20 8:00 AM                    | 12/3/20 5:00 PM               |
 | Detailed Product and User Profiles    | 4 days 11/30/20 8:00 AM                    | 12/3/20 5:00 PM               |
 | Implementing Comment Mechanism        | 6 days 12/3/20 8:00 AM                     | 12/10/20 5:00 PM              |
-| Implementing Direct Message Mechanism | 2 days 12/9/20 8:00 AM                     | 12/10/20 5:00 PM              |
 | Implementing Shopping Cart            | 5 days 12/10/20 8:00 AM                    | 12/16/20 5:00 PM              |
-| Implementing Lists                    | 3 days 12/15/20 8:00 AM                    | 12/17/20 5:00 PM              |
 | Implementing Order Mechanism          | 5 days 12/18/20 8:00 AM                    | 12/24/20 5:00 PM              |
-| Implementing Notification-Alarm       | 7 days 12/23/20 8:00 AM                    | 12/31/20 5:00 PM              |
 | **Android**                           | 24 days 11/30/20 8:00 AM                   | 12/31/20 5:00 PM              |
 | Implementing Search-Sort Mechanism    | 4 days 11/30/20 8:00 AM                    | 12/3/20 5:00 PM               |
 | Detailed Product and User Profiles    | 4 days 11/30/20 8:00 AM                    | 12/3/20 5:00 PM               |
 | Implementing Comment Mechanism        | 6 days 12/3/20 8:00 AM                     | 12/10/20 5:00 PM              |
-| Implementing Direct Message Mechanism | 2 days 12/9/20 8:00 AM                     | 12/10/20 5:00 PM              |
 | Implementing Shopping Cart            | 5 days 12/10/20 8:00 AM                    | 12/16/20 5:00 PM              |
-| Implementing Lists                    | 3 days 12/15/20 8:00 AM                    | 12/17/20 5:00 PM              |
 | Implementing Order Mechanism          | 5 days 12/18/20 8:00 AM                    | 12/24/20 5:00 PM              |
-| Implementing Notification-Alarm       | 7 days 12/23/20 8:00 AM                    | 12/31/20 5:00 PM              |
 | **Frontend**                          | 24 days 11/30/20 8:00 AM                   | 12/31/20 5:00 PM              |
 | Implementing Search-Sort Mechanism    | 4 days 11/30/20 8:00 AM                    | 12/3/20 5:00 PM               |
 | Detailed Product and User Profiles    | 4 days 11/30/20 8:00 AM                    | 12/3/20 5:00 PM               |
 | Implementing Comment Mechanism        | 6 days 12/3/20 8:00 AM                     | 12/10/20 5:00 PM              |
-| Implementing Direct Message Mechanism | 2 days 12/9/20 8:00 AM                     | 12/10/20 5:00 PM              |
 | Implementing Shopping Cart            | 5 days 12/10/20 8:00 AM                    | 12/16/20 5:00 PM              |
-| Implementing Lists                    | 3 days 12/15/20 8:00 AM                    | 12/17/20 5:00 PM              |
 | Implementing Order Mechanism          | 5 days 12/18/20 8:00 AM                    | 12/24/20 5:00 PM              |
-| Implementing Notification-Alarm       | 7 days 12/23/20 8:00 AM                    | 12/31/20 5:00 PM              |
 | Deployment                            | 1 day 12/30/20 8:00 AM                     | 12/30/20 5:00 PM              |
 | **Milestone 2**                       | 0 days 12/30/20 8:00 AM                    | 12/30/20 8:00 AM              |
 | **Backend**                           | 9 days 1/6/21 8:00 AM                     | 1/15/21 5:00 PM                |
+| Implementing Direct Message Mechanism | 9 days 1/6/21 8:00 AM                     | 1/15/21 5:00 PM               |
+| Implementing Lists                    | 9 days 1/6/21 8:00 AM                     | 1/15/21 5:00 PM               |
+| Implementing Notification-Alarm       | 9 days 1/6/21 8:00 AM                     | 1/15/21 5:00 PM               |
 | Implementing Recommendation Mechanism | 9 days 1/6/21 8:00 AM                     | 1/15/21 5:00 PM               |
 | Annotation                            | 9 days 1/6/21 8:00 AM                    | 1/15/21 5:00 PM                |
 | **Frontend**                          | 9 days 1/6/21 8:00 AM                     | 1/15/21 5:00 PM                |
-| Implementing Recommendation Mechanism | 9 days 1/6/21 8:00 AM                     | 1/15/21 5:00 PM               |
 | Implementing Vendor Functionalities | 9 days 1/6/21 8:00 AM                     | 1/15/21 5:00 PM               |
+| Implementing Direct Message Mechanism | 9 days 1/6/21 8:00 AM                     | 1/15/21 5:00 PM               |
+| Implementing Lists                    | 9 days 1/6/21 8:00 AM                     | 1/15/21 5:00 PM               |
+| Implementing Notification-Alarm       | 9 days 1/6/21 8:00 AM                     | 1/15/21 5:00 PM               |
+| Implementing Recommendation Mechanism | 9 days 1/6/21 8:00 AM                     | 1/15/21 5:00 PM               |
 | Annotation                            | 9 days 1/6/21 8:00 AM                    | 1/15/21 5:00 PM                |
 | **Android**                           | 9 days 1/6/21 8:00 AM                     | 1/15/21 5:00 PM                |
+| Implementing Direct Message Mechanism | 9 days 1/6/21 8:00 AM                     | 1/15/21 5:00 PM               |
+| Implementing Lists                    | 9 days 1/6/21 8:00 AM                     | 1/15/21 5:00 PM               |
+| Implementing Notification-Alarm       | 9 days 1/6/21 8:00 AM                     | 1/15/21 5:00 PM               |
 | Implementing Recommendation Mechanism | 9 days 1/6/21 8:00 AM                     | 1/15/21 5:00 PM               |
 | Annotation                            | 9 days 1/6/21 8:00 AM                    | 1/15/21 5:00 PM                |
 | Test Deployment           | 1 day 1/18/21 8:00 AM | 1/18/21 5:00 PM |
