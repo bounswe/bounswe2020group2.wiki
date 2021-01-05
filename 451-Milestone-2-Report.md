@@ -282,6 +282,11 @@ During milestone 2 process, as the frontend team we have decided to use this rea
 
 As group 2, we have decided to use GitHub Projects to manage our progress/issues/PRs in milestone 2. GitHub projects allows us to create a dashboard with different column labels such as "to do", "in progress", "review in progress", "review approved" and "done". Using these cards, we can track the progress easily. Since it is integrated in the GitHub, it allows us to access everything about our project status in a single page therefore it is convenient. Since it is automated, we also do not have to manually track which PR's and issues are closed as they are automatically put into the "Done" section after they are closed. As a group, we have decided to create 3 GitHub projects called m2-frontend, m2-backend and m2-android in order to separately track each team's progress. As for the frontend team, we have been really satisfied with this tool. We are probably going to use it for milestone 3.
 
+## Android Studio (by Murat Can Bayraktar)
+
+Android Team has used Android studio throughout semester. Android Studio is the official IDE developed by Google and later collaborated with JetBrains. Android Studio has a built-in Version Control System(VCS) and this helps the project to be up-to-date for all team members simultaneously. Android Studio also has a built-in emulator which we can choose which APK and Android phone model to run the code and visualize the app. The emulator also makes recording and sharing small feature implementations easier. The records could be attached to the related issue and the issue owner gets opportunity to serve the actual footage to the whole team. 
+
+
 # 11 - A summary of coding work done by each team member
 
 |         Team Member         | Contributions                                                |
