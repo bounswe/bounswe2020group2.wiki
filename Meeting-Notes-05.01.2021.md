@@ -38,7 +38,7 @@ __Time:__ 15:00 - 17:00
 1. Direct Messaging  
 2. Vendor Related Pages and Features
 3. Basic Personalized Recommendation System
-4. product list
+4. Product List
 5. Notification
 
 | Id   | Who              | Task                                          | Deadline                 | Issue(s)                                                     |
