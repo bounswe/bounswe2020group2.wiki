@@ -43,4 +43,4 @@ __Time:__ 15:00 - 17:00
 
 | Id   | Who              | Task                                          | Deadline                 | Issue(s)                                                     |
 | ---- | ---------------- | --------------------------------------------- | ------------------------ | ------------------------------------------------------------ |
-| 1    | Leaders of subgroups  | Deciding on user scnario | 11.01.2021 @23.59 |  |                                                       |
+| 1    | Leaders of subgroups  | Deciding on user scenario | 11.01.2021 @23.59 |  |                                                       |
