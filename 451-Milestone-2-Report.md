@@ -151,7 +151,7 @@ This not only made it easier to deploy but also to quickly share environment var
 
 | Name                                                         | Duration Start                                 | Finish                            |
 | ------------------------------------------------------------ | ---------------------------------------------- | --------------------------------- |
-| **Assigned to Backend Team**                            | 16 days? 11/3/20 8:00 AM                       | 11/24/20 5:00 PM                  |
+| **Assigned to Backend Team**                            | 16 days 11/3/20 8:00 AM                       | 11/24/20 5:00 PM                  |
 | Creating initial architecture of Django App (folder structure, core classes and configuration) | 11 days 11/3/20 8:00 AM                        | 11/17/20 5:00 PM                  |
 | Setting up JWT authentication                                | 11 days 11/3/20 8:00 AM                        | 11/17/20 5:00 PM                  |
 | Database design                                              | 11 days 11/3/20 8:00 AM                        | 11/17/20 5:00 PM                  |
