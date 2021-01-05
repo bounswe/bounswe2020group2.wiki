@@ -261,4 +261,19 @@ As group 2, we have decided to use GitHub Projects to manage our progress/issues
     - Check purchase table not includes deleted product
     - Check customer order enpoint
 
+### Ömer Faruk Deniz
+1. Commit SHA: 5ca71df06dbd8fc7b537a2bd556fada161f58bc2
+
+- 5 tests for all of the Address operations: GET, GET ALL, POST, PUT, DELETE
+- 5 tests for all of the Card operations: GET, GET ALL, POST, PUT, DELETE
+- 5 tests for all of the Shopping Cart Item operations: GET, GET ALL, POST, PUT, DELETE
+
+2. Commit SHA: b25d614fe213e480f1adc832953caec2b7cb83ac
+
+- Added detailed comments for the Address endpoint
+3. Commit SHA: ba7f715f41e6329f8419925e9fdda30ed7c1e6aa
+- Added detailed comments for the Card endpoint
+
+4. Commit SHA: 853a39d3364a8685536d1f108da14f305a89a5a1
+- Added detailed comments for the Shopping Cart Item endpoint
 
