@@ -20,6 +20,7 @@
 * [Bekir Yıldırım](https://github.com/bounswe/bounswe2020group2/wiki/Bekir-Y%C4%B1ld%C4%B1r%C4%B1m)
 
 ### Practice App
+
 * [Practice App Documentation](https://github.com/bounswe/bounswe2020group2/wiki/Practice-App-Documentation)
 
 ### 💻 Project
@@ -30,16 +31,25 @@
 * [RAM](https://github.com/bounswe/bounswe2020group2/wiki/RAM)
 * #### User Scenarios
   + [User Scenario #1: Tracking](https://github.com/bounswe/bounswe2020group2/wiki/User-Scenario-%231)
+
        + [Mockup](https://github.com/bounswe/bounswe2020group2/wiki/Tracking-Scenario-Mockup)
+
   + [User Scenario #2: Purchasing](https://github.com/bounswe/bounswe2020group2/wiki/User-Scenario-%232---Purchase)
+
        + [Mockup](https://github.com/bounswe/bounswe2020group2/wiki/Purchasing-Scenario-Mockup)
+
   + [User Scenario #3: Searching](https://github.com/bounswe/bounswe2020group2/wiki/User-Scenario-%233:-Searching)
+
        + [Mockup](https://github.com/bounswe/bounswe2020group2/wiki/Searching-Scenario-Mockup)
+
 * [Use-Case Diagram](https://github.com/bounswe/bounswe2020group2/wiki/Use-Case-Diagram)
 * [Class Diagram](https://github.com/bounswe/bounswe2020group2/wiki/Class-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2020group2/wiki/Sequence-Diagrams)
+
 ### 📆 Meeting Notes
+
 #### CMPE352 Meeting notes
+
 * [Meeting Notes #1 (13.02.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-%231)
 * [Meeting Notes #2 (20.02.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-2)
 * [Meeting Notes #3 (26.02.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-3)
@@ -50,6 +60,7 @@
 * [Meeting Notes #8 (30.04.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-8)
 * [Meeting Notes #9 (07.05.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-%239-(07.05.2020))
 * [Meeting Notes #10 (14.05.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-10)
+
 #### CMPE451 Meeting notes
 
 * [Meeting Notes #11 (22.10.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Meeting-Notes-11)
@@ -67,6 +78,7 @@
 * [(Frontend) Meeting Notes #2 (17.11.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Frontend-Meeting-Notes-%232)
 * [(Frontend) Meeting Notes #3 (21.11.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Frontend-Meeting-Notes-%2318)
 * [(Frontend) Meeting Notes #4 (05.01.2021)](https://github.com/bounswe/bounswe2020group2/wiki/(Frontend)-Meeting-Notes-%234)
+* [(Frontend) Meeting Notes #5 (14.01.2021)](https://github.com/bounswe/bounswe2020group2/wiki/Frontend-Meeting-Notes-14.01.2021)
 * [(Android) Meeting Notes #1 (11.12.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Android-Meeting-Notes-%231)
 * [(Android) Meeting Notes #2 (17.12.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Android-Meeting-Notes-%232)
 * [(Backend) Meeting Notes #3 (20.12.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Backend-Meeting-%233-(20.12.2020))
@@ -89,4 +101,5 @@
 ### 📞 [Communication Plan](https://github.com/bounswe/bounswe2020group2/wiki/Communication-Plan)
 
 ### * [Api Documentation](https://app.swaggerhub.com/apis/Getflix1/GetflixDoc/1.0.0)
+
 ### * [Database Schema](https://github.com/bounswe/bounswe2020group2/blob/master/images/db%20design.png)
