@@ -83,6 +83,7 @@
 * [(Android) Meeting Notes #2 (17.12.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Android-Meeting-Notes-%232)
 * [(Backend) Meeting Notes #3 (20.12.2020)](https://github.com/bounswe/bounswe2020group2/wiki/Backend-Meeting-%233-(20.12.2020))
 * [(Backend) Meeting Notes #4 (07.01.2021)](https://github.com/bounswe/bounswe2020group2/wiki/Backend-Meeting-%234-(07.01.2021))
+* [(Backend) Meeting Notes #5 (19.01.2021)](https://github.com/bounswe/bounswe2020group2/wiki/(Backend)-Meeting-Notes-%235-(19.01.2021))
 
 
 ### 📈 Milestones
