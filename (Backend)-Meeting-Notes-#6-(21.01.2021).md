@@ -12,8 +12,6 @@ __Time:__ 17:00 - 18:00
 
 * [x] Bekir Yıldırım
 
-* [x] Mehmet Umut Öksüz
-
 * [x] Ömer Faruk Deniz
 
 * [x] Furkan Nane
