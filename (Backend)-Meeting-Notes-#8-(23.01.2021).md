@@ -2,11 +2,11 @@
 
 ## 1. Details : 
 
-__Date:__ 21.01.2021
+__Date:__ 23.01.2021
 
 __Location:__ Zoom Meeting 
 
-__Time:__ 21:15 - 21:45
+__Time:__ 17:00 - 18:30
 
 ### Attendees
 
