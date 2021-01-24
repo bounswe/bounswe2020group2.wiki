@@ -86,7 +86,7 @@
 * [(Backend) Meeting Notes #5 (19.01.2021)](https://github.com/bounswe/bounswe2020group2/wiki/(Backend)-Meeting-Notes-%235-(19.01.2021))
 * [(Backend) Meeting Notes #6 (21.01.2021)](https://github.com/bounswe/bounswe2020group2/wiki/(Backend)-Meeting-Notes-%236-(21.01.2021))
 * [(Backend) Meeting Notes #7 (21.01.2021)](https://github.com/bounswe/bounswe2020group2/wiki/(Backend)-Meeting-Notes-%237-(21.01.2021))
-* [(Backend) Meeting Notes #7 (23.01.2021)](https://github.com/bounswe/bounswe2020group2/wiki/(Backend)-Meeting-Notes-%238-(23.01.2021))
+* [(Backend) Meeting Notes #8 (23.01.2021)](https://github.com/bounswe/bounswe2020group2/wiki/(Backend)-Meeting-Notes-%238-(23.01.2021))
 
 ### 📈 Milestones
 
