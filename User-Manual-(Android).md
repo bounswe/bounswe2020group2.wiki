@@ -1,8 +1,10 @@
 # 1 Customer
 ## 1.1 Login
+### Google Login
+### Forgot Password?
 ## 1.2 Registration
 ### Email Verification
-### Google SignUp
+### Google Signup
 ## 1.3 Homepage
 ### Product
 ### Search
