@@ -84,17 +84,24 @@
 # 2 Vendor
 ## 2.1 Login
 ![Login](https://github.com/bounswe/bounswe2020group2/blob/master/images/User%20Manual%20-%20Android/Login.png)
+* To log in GetFlix, you need to enter your username and password.
 ## 2.2 Registration
 ![Registration](https://github.com/bounswe/bounswe2020group2/blob/master/images/User%20Manual%20-%20Android%20/Vendor/Registration.png)
+* To register in GetFlix, you need to choose the Vendor tab and fill the form correctly. 
 ## 2.3 Homepage
 ![Homepage](https://github.com/bounswe/bounswe2020group2/blob/master/images/User%20Manual%20-%20Android%20/Vendor/homepage.png)
+* This is vendor homepage. You can see your categories and the products on this screen.
 ## 2.4 Messages
 ![Messages](https://github.com/bounswe/bounswe2020group2/blob/master/images/User%20Manual%20-%20Android%20/Vendor/Messages.png)
 ![Messages Detail](https://github.com/bounswe/bounswe2020group2/blob/master/images/User%20Manual%20-%20Android%20/Vendor/Messages%20detail.png)
+* Customer messages are listed in Messages screen. You can click any message to see the past messages and continue to communicate with the customer.
 ## 2.5 Orders
 ![Orders](https://github.com/bounswe/bounswe2020group2/blob/master/images/User%20Manual%20-%20Android%20/Vendor/Orders.png)
 ![Order Update](https://github.com/bounswe/bounswe2020group2/blob/master/images/User%20Manual%20-%20Android%20/Vendor/Orders%20Status%20Change.png)
+* Orders you serve are listed here. You can change the status of any order by clicking dropdown menu next to the Status and chosing the new status. 
 ![Order Details 1](https://github.com/bounswe/bounswe2020group2/blob/master/images/User%20Manual%20-%20Android%20/Vendor/Orders%20Detail.png)
 ![Order Details 2](https://github.com/bounswe/bounswe2020group2/blob/master/images/User%20Manual%20-%20Android%20/Vendor/Orders%20Detail%202.png)
+* To see an order in detail, you can click the order and encounter this screen. You can view all details about the product and the delivery process here.
 ## 2.6 Profile
 ![Profile](https://github.com/bounswe/bounswe2020group2/blob/master/images/User%20Manual%20-%20Android%20/Vendor/Profile.png)
+* In the Profile screen, you can view the statistics of your vendor profile. You can also see the rating of your profile below the statistics.
