@@ -9,3 +9,21 @@
 # 5- User manual
 
 # 6- System manual
+
+# 7 - A summary of coding work done by each team member
+
+|         Team Member         | Contributions                                                |
+| :-------------------------: |:----------------------------------------------------------- |
+|       A. Furkan Varol       |                                                              |
+|         Aleyna Kara         |                                                              |
+|         Aslı Aykan          |                                                              |
+|         Burak Çetin         |                                                              |
+|         Furkan Nane         |                                                              |
+|        Hande Şirikçi        |                                                              |
+| Mehdi Saffar (Communicator) |                                                              |
+|      Mehmet Umut Öksüz      |                                                              |
+|      Ömer Faruk Deniz       |                                                              |
+|        Özdeniz Dolu         |                                                              |
+|       Abdullah Yıldız       |                                                              |
+|     Murat Can Bayraktar     |                                                              |
+|       Bekir Yıldırım        |                                                              |
