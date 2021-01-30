@@ -28,11 +28,12 @@ Teams were confident in their acquired skills obtained through milestones 1 and 
 Previous milestones were focusing on components from the customer’s point of view. However, for the final milestone, we focus more on vendor-related pages and components. 
 
 The functionalities we have implemented are as follows: 
-We have started using personalized product recommendation system, this is the first time we have included data science into our system. We have displayed these recommended products on our homepage. 
-We have created a notifications section on the profile page to let customers know about the change in their order status and any price change of products that are added to the wishlist. 
-We have created a vendor page to display fundamental vendor information like title, description, image, and rating. Also, the page displays the main products of the vendor in a grid-based view. The page is designed for both customers and vendors so it normally shows vendor’s info but it enables the vendor owner of the page to edit it. The owner can add new products, edit existing products, edit its basic information in place, etc. To edit and add products, we have prioritized the user experience. A pop-up modal is shown and fills the information automatically from the clicked product.
-Messaging system that enables customers and vendors to connect and share information. Messaging functionality modal made accessible via Orders section and Vendor’s page. Previous messages can be accessed on the Profile page.
-Created an Orders page for Vendors that shows the current status of orders and it comes with functionality to change the status of orders.
+* We have started using personalized product recommendation system, this is the first time we have included data science into our system. We have displayed these recommended products on our homepage. 
+* We have created a notifications section on the profile page to let customers know about the change in their order status and any price change of products that are added to the wishlist. 
+* We have created a vendor page to display fundamental vendor information like title, description, image, and rating. Also, the page displays the main products of the vendor in a grid-based view. The page is designed for both customers and vendors so it normally shows vendor’s info but it enables the vendor owner of the page to edit it. The owner can add new products, edit existing products, edit its basic information in place, etc. 
+* To edit and add products, we have prioritized the user experience. A pop-up modal is shown and fills the information automatically from the clicked product.
+* Messaging system that enables customers and vendors to connect and share information. Messaging functionality modal made accessible via Orders section and Vendor’s page. Previous messages can be accessed on the Profile page.
+* Created an Orders page for Vendors that shows the current status of orders and it comes with functionality to change the status of orders.
 
 Overall, we spent such a productive and amazing semester since we have practiced teamwork, realized the importance of communication, gained knowledge about software best practices, and obtained hands-on experience in many latest technologies.
 
