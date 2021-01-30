@@ -94,6 +94,7 @@
 * [CMPE352 Milestone 2](https://github.com/bounswe/bounswe2020group2/wiki/Milestone-2-Report)
 * [CMPE451 Milestone 1](https://github.com/bounswe/bounswe2020group2/wiki/451-Milestone-1-Report)
 * [CMPE451 Milestone 2](https://github.com/bounswe/bounswe2020group2/wiki/451-Milestone-2-Report)
+* [CMPE451 Milestone 3](https://github.com/bounswe/bounswe2020group2/wiki/451-Milestone-3-Report)
 
 ### 📜 Assignments
 
