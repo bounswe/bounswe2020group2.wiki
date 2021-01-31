@@ -45,7 +45,7 @@
 * [Use-Case Diagram](https://github.com/bounswe/bounswe2020group2/wiki/Use-Case-Diagram)
 * [Class Diagram](https://github.com/bounswe/bounswe2020group2/wiki/Class-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2020group2/wiki/Sequence-Diagrams)
-* [Android User Manual](https://github.com/bounswe/bounswe2020group2/wiki/User-Manual-(Android))
+* [User Manual](https://github.com/bounswe/bounswe2020group2/wiki/User-Manual-(Android))
 * [System Manual](https://github.com/bounswe/bounswe2020group2/wiki/System-manual)
 ### 📆 Meeting Notes
 
