@@ -191,13 +191,13 @@ docker run --name frontend --net=host frontend
 
 1. Tests of the Password Change Endpoint
 
-- test for password change (successful) --> 8b348a4a551ebb967c3cfdd3cc0e0e5d60aefd96
+- test for password change --> 8b348a4a551ebb967c3cfdd3cc0e0e5d60aefd96
 - test for password change with wrong current password --> b4930d301a18528df92b30af38179c00bbf5cf73
 - test for password change without logging in --> 19198e743ba7513396defcf45ec0f66223e8cd94
 
 2. Tests of the Send Message Endpoint
 
-- test for sending message (successful) --> 1da3c3286e99a08087eff525a2a9aac536bc0070
+- test for sending message --> 1da3c3286e99a08087eff525a2a9aac536bc0070
 - test for sending message without login --> 4c17a891b4fe51a9f481bf6d3c970365156746d1
 - test for sending message with invalid data --> d1153266ce1266e8400168a083312977ed059120
 
