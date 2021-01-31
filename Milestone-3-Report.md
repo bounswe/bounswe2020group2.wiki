@@ -171,3 +171,18 @@ docker run --name frontend --net=host frontend
 |       Abdullah Yıldız       | Created a notification system where customers are getting a message about a price change in their wishlist and any order status change. Designed a page to display notifications in vertical list format. Designed notification’s layout to show image, link, title, date and description message. I kept in coordination with Android team to keep in harmony. I created a common message description template for both price change and order status changes and shared with Android team. I created buttons to mark notifications and mark specific notification seen. Created Vendor’s page to display fundamental information of vendors. Designed the page editable according to current signed in user. Changed product cards editable to work with vendor’s page. Designed the Vendor Splash page, arranged the layout, selected a background color. I created Vendor’s Main products page in grid based view by getting help from our previous components. I created Vendor Reviews page from our previous User Reviews component in case we can display different information. I have integrated Adding product and Editing product modals with my Vendor page.|
 |     Murat Can Bayraktar     |                                                              |
 |       Bekir Yıldırım        |                                                              |
+
+# 8 - Each team member should explain the unit tests committed by him/her by referring to the commit SHA 
+
+### Mehmet Umut Öksüz
+1. Commit SHA: b107198f9c05a195beee72d662253d8f82341a19
+- test for make all notifications seen
+- test for make single notification seen
+- test for single notification seen with invalid token
+
+2. Commit SHA: ed92c3975d4c9deed2c113fc6b417d924689b468
+- test for price change notifications
+- test for price change notifications (same price no notification tested)
+
+3. Commit SHA: d1b16496618eab622e748934f0662e509fb9af21
+- test for order status change notifications
