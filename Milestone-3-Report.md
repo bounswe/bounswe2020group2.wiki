@@ -37,7 +37,14 @@ The functionalities we have implemented are as follows:
 
 Overall, we spent such a productive and amazing semester since we have practiced teamwork, realized the importance of communication, gained knowledge about software best practices, and obtained hands-on experience in many latest technologies.
 
-# 2- Status of deliverables and evaluation of the deliverables
+# 2- Status and evaluation of the deliverables(by A. Furkan Varol)
+* **Web Interface:** The frontend application of our project was flawless in the presentation. We have showcased multiple components without any bugs and problems. Planning and implementation are designed by taking user experience into account as discussed in the lectures and lab hours. The functionalities that are presented were in line with our customer's needs. 
+* **Android Interface:** Android application of our project was ready and fully functional in the presentation. Components in the Android application were in sync with the Web Interface in terms of design and functionality. 
+* **Database and endpoints:** Database and endpoints worked as intended during the presentation. We have created data, such as some orders and reviews, to be used in the presentation specifically for our scenario.
+* **Requirements:** Requirements were already cleared and updated in Milestone 1 so there was no need for any other change. A link to requirements can be found in our [Wiki page](https://github.com/bounswe/bounswe2020group2/wiki/Project-Requirements)
+* **API Documentation:** API documentation is up to date with all the endpoints. Thus, Android and Frontend teams had been working without the constant need for the Backend team. 
+* **Project Plan:** Our project plan is ready and can be found on our [Wiki page](https://github.com/bounswe/bounswe2020group2/wiki/Project-Plan). The project plan has been a directive in planning our work, distributing tasks, and completing the aforementioned deliverables.
+* **User Scenarios:** User scenarios that we used in the presentation can be found in the report. The scenarios for Frontend and Android teams are arranged by the team leaders and got approved by all team members. Scenarios are arranged to be in line with each other and to complement the flow of the presentation and present the most important features we have implemented.
 
 # 3- Activity stream implementation & W3C standard compliance
 
