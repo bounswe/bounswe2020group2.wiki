@@ -203,7 +203,7 @@ docker run --name frontend --net=host frontend
 
 3. Tests of the Get Conversations Endpoint
 
-- test for getting all conversations of a logged in user --> c62b6a718d13cfcd4d4c2ca9193c14fd92a642f1
+- test for getting all conversations --> c62b6a718d13cfcd4d4c2ca9193c14fd92a642f1
 - test for getting all conversations without logging in --> 1a6c0e0d98942294d9792ca422dab4a7df1ce5ee
 
 4. Tests of the Semantic Search Endpoint
