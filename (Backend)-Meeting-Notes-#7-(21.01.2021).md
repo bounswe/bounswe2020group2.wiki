@@ -16,7 +16,7 @@ __Time:__ 21:15 - 21:45
 
 ## 2. Agenda
 
-**2.1** Discussion of the password change endpoint as Ömer the creator of it and Umut creator of the Authentication mechanism
+**2.1** Discussion of the password change endpoint
 
 ## 3. Discussion
 
