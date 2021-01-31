@@ -209,3 +209,27 @@ docker run --name frontend --net=host frontend
 4. Tests of the Semantic Search Endpoint
 
 - test for reading from Database API for similar queries --> d184c47c7cb8bd0b6d4c4c2f5e2cf9c225b6be61
+
+### Bekir Yıldırım
+
+1. Tests of the Create List Endpoint
+
+- test for create list --> 676a57424b46a9abd0c3c8a6391fc1065f4eb7bc
+- test for duplicate list name error --> 3140b9c15bb13b680d2173d658640c4284fd0211
+
+2. Tests of the Get List Endpoint
+
+- test for getting list  --> 2fc1d2931f8c990671d0870b3931bb97ea1f5326
+
+3. Tests of the Delete List Endpoint
+
+- test for deleting list --> c96181d5f52ce98913035aa57b15e140262c34dc
+
+4. Tests of the Add Product to List Endpoint
+
+- test for adding product to list --> 596cf79cda83bab682c5c583151d7e702f404100
+- test for adding duplicate product to list --> c8463c5c97477c260966a207af86715aae97ecfe
+
+5. Tests of the Delete Product from List Endpoint
+
+- test for deleting product from list --> b44653225c04f0f04047b82e0e5a8fc84c648c33
