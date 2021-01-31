@@ -48,7 +48,7 @@ Overall, we spent such a productive and amazing semester since we have practiced
 
 # 3- Activity stream implementation & W3C standard compliance
 
-We didn't implement W3C standards in our project. 
+We didn't strictly apply ot the ActivityStreams protocol in GetFlix. GetFlix is also have no strict compliance with W3C Standards. However the platform behaves in similar patterns with these standards. Notification, messaging, and the other features are instinctually implemented coherent to these protocols and standards.
 
 # 4- API documentation
 
