@@ -48,6 +48,8 @@ Overall, we spent such a productive and amazing semester since we have practiced
 
 # 3- Activity stream implementation & W3C standard compliance
 
+We didn't implement W3C standards in our project. 
+
 # 4- API documentation
 
 # 5- User manual
