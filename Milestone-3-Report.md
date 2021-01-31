@@ -186,3 +186,26 @@ docker run --name frontend --net=host frontend
 
 3. Commit SHA: d1b16496618eab622e748934f0662e509fb9af21
 - test for order status change notifications
+
+### Ömer Faruk Deniz
+
+1. Tests of the Password Change Endpoint
+
+- test for password change (successful) --> Commit SHA: 8b348a4a551ebb967c3cfdd3cc0e0e5d60aefd96
+- test for password change with wrong current password --> Commit SHA: b4930d301a18528df92b30af38179c00bbf5cf73
+- test for password change without logging in --> Commit SHA: 19198e743ba7513396defcf45ec0f66223e8cd94
+
+2. Tests of the Send Message Endpoint
+
+- test for sending message (successful) --> Commit SHA: 1da3c3286e99a08087eff525a2a9aac536bc0070
+- test for sending message without login --> Commit SHA: 4c17a891b4fe51a9f481bf6d3c970365156746d1
+- test for sending message with invalid data --> Commit SHA: d1153266ce1266e8400168a083312977ed059120
+
+3. Tests of the Get Conversations Endpoint
+
+- test for getting all conversations of a logged in user --> Commit SHA: c62b6a718d13cfcd4d4c2ca9193c14fd92a642f1
+- test for getting all conversations without logging in --> Commit SHA: 1a6c0e0d98942294d9792ca422dab4a7df1ce5ee
+
+4. Tests of the Semantic Search Endpoint
+
+- test for reading from Database API for similar queries --> Commit SHA: d184c47c7cb8bd0b6d4c4c2f5e2cf9c225b6be61
